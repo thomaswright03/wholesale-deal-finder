@@ -353,17 +353,6 @@
       "tier": "A"
     },
     {
-      "address": "329 Stanley Ave, Cincinnati, OH 45226",
-      "street": "329 Stanley Ave",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45226",
-      "folder": "photos/329-Stanley-Ave-Cincinnati-OH-45226",
-      "hasPhotos": false,
-      "rated": false,
-      "tier": "A"
-    },
-    {
       "address": "3135 Durrell Ave, Cincinnati, OH 45207",
       "street": "3135 Durrell Ave",
       "city": "Cincinnati",
@@ -1365,23 +1354,23 @@
       "tier": "B"
     },
     {
-      "address": "1875 Knox St, Cincinnati, OH 45214",
-      "street": "1875 Knox St",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45214",
-      "folder": "photos/1875-Knox-St-Cincinnati-OH-45214",
-      "hasPhotos": false,
-      "rated": false,
-      "tier": "B"
-    },
-    {
       "address": "1108 Morado Dr, Cincinnati, OH 45238",
       "street": "1108 Morado Dr",
       "city": "Cincinnati",
       "state": "OH",
       "zip": "45238",
       "folder": "photos/1108-Morado-Dr-Cincinnati-OH-45238",
+      "hasPhotos": false,
+      "rated": false,
+      "tier": "B"
+    },
+    {
+      "address": "1875 Knox St, Cincinnati, OH 45214",
+      "street": "1875 Knox St",
+      "city": "Cincinnati",
+      "state": "OH",
+      "zip": "45214",
+      "folder": "photos/1875-Knox-St-Cincinnati-OH-45214",
       "hasPhotos": false,
       "rated": false,
       "tier": "B"
@@ -1970,17 +1959,6 @@
       "tier": "C"
     },
     {
-      "address": "2560 Hackberry St, Cincinnati, OH 45206",
-      "street": "2560 Hackberry St",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45206",
-      "folder": "photos/2560-Hackberry-St-Cincinnati-OH-45206",
-      "hasPhotos": false,
-      "rated": false,
-      "tier": "C"
-    },
-    {
       "address": "1767 Fairmount Ave, Cincinnati, OH 45214",
       "street": "1767 Fairmount Ave",
       "city": "Cincinnati",
@@ -1989,6 +1967,17 @@
       "folder": "photos/1767-Fairmount-Ave-Cincinnati-OH-45214",
       "hasPhotos": true,
       "rated": true,
+      "tier": "C"
+    },
+    {
+      "address": "2560 Hackberry St, Cincinnati, OH 45206",
+      "street": "2560 Hackberry St",
+      "city": "Cincinnati",
+      "state": "OH",
+      "zip": "45206",
+      "folder": "photos/2560-Hackberry-St-Cincinnati-OH-45206",
+      "hasPhotos": false,
+      "rated": false,
       "tier": "C"
     },
     {
@@ -2124,6 +2113,17 @@
       "tier": "C"
     },
     {
+      "address": "2082 Harrison Ave, Cincinnati, OH 45214",
+      "street": "2082 Harrison Ave",
+      "city": "Cincinnati",
+      "state": "OH",
+      "zip": "45214",
+      "folder": "photos/2082-Harrison-Ave-Cincinnati-OH-45214",
+      "hasPhotos": true,
+      "rated": true,
+      "tier": "C"
+    },
+    {
       "address": "2154 Staebler St, Cincinnati, OH 45204",
       "street": "2154 Staebler St",
       "city": "Cincinnati",
@@ -2152,17 +2152,6 @@
       "state": "OH",
       "zip": "45205",
       "folder": "photos/3217-W-Eighth-St-Cincinnati-OH-45205",
-      "hasPhotos": true,
-      "rated": true,
-      "tier": "C"
-    },
-    {
-      "address": "2082 Harrison Ave, Cincinnati, OH 45214",
-      "street": "2082 Harrison Ave",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45214",
-      "folder": "photos/2082-Harrison-Ave-Cincinnati-OH-45214",
       "hasPhotos": true,
       "rated": true,
       "tier": "C"
@@ -2284,6 +2273,28 @@
       "state": "OH",
       "zip": "45216",
       "folder": "photos/43-Parkway-Ave-Cincinnati-OH-45216",
+      "hasPhotos": false,
+      "rated": false,
+      "tier": "C"
+    },
+    {
+      "address": "5645 Colerain Ave, Cincinnati, OH 45239",
+      "street": "5645 Colerain Ave",
+      "city": "Cincinnati",
+      "state": "OH",
+      "zip": "45239",
+      "folder": "photos/5645-Colerain-Ave-Cincinnati-OH-45239",
+      "hasPhotos": false,
+      "rated": false,
+      "tier": "C"
+    },
+    {
+      "address": "329 Stanley Ave, Cincinnati, OH 45226",
+      "street": "329 Stanley Ave",
+      "city": "Cincinnati",
+      "state": "OH",
+      "zip": "45226",
+      "folder": "photos/329-Stanley-Ave-Cincinnati-OH-45226",
       "hasPhotos": false,
       "rated": false,
       "tier": "C"
