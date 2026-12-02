@@ -353,6 +353,17 @@
       "tier": "A"
     },
     {
+      "address": "329 Stanley Ave, Cincinnati, OH 45226",
+      "street": "329 Stanley Ave",
+      "city": "Cincinnati",
+      "state": "OH",
+      "zip": "45226",
+      "folder": "photos/329-Stanley-Ave-Cincinnati-OH-45226",
+      "hasPhotos": false,
+      "rated": false,
+      "tier": "A"
+    },
+    {
       "address": "3135 Durrell Ave, Cincinnati, OH 45207",
       "street": "3135 Durrell Ave",
       "city": "Cincinnati",
@@ -683,17 +694,6 @@
       "tier": "A"
     },
     {
-      "address": "6014 Bramble Ave, Cincinnati, OH 45227",
-      "street": "6014 Bramble Ave",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45227",
-      "folder": "photos/6014-Bramble-Ave-Cincinnati-OH-45227",
-      "hasPhotos": true,
-      "rated": true,
-      "tier": "A"
-    },
-    {
       "address": "127 W Sixty Fourth St, Cincinnati, OH 45216",
       "street": "127 W Sixty Fourth St",
       "city": "Cincinnati",
@@ -702,6 +702,17 @@
       "folder": "photos/127-W-Sixty-Fourth-St-Cincinnati-OH-45216",
       "hasPhotos": false,
       "rated": false,
+      "tier": "A"
+    },
+    {
+      "address": "6014 Bramble Ave, Cincinnati, OH 45227",
+      "street": "6014 Bramble Ave",
+      "city": "Cincinnati",
+      "state": "OH",
+      "zip": "45227",
+      "folder": "photos/6014-Bramble-Ave-Cincinnati-OH-45227",
+      "hasPhotos": true,
+      "rated": true,
       "tier": "A"
     },
     {
@@ -804,17 +815,6 @@
       "tier": "B"
     },
     {
-      "address": "222 Klotter Ave, Cincinnati, OH 45219",
-      "street": "222 Klotter Ave",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45219",
-      "folder": "photos/222-Klotter-Ave-Cincinnati-OH-45219",
-      "hasPhotos": false,
-      "rated": false,
-      "tier": "B"
-    },
-    {
       "address": "620 Riddle Rd, Cincinnati, OH 45220",
       "street": "620 Riddle Rd",
       "city": "Cincinnati",
@@ -823,6 +823,17 @@
       "folder": "photos/620-Riddle-Rd-Cincinnati-OH-45220",
       "hasPhotos": true,
       "rated": true,
+      "tier": "B"
+    },
+    {
+      "address": "222 Klotter Ave, Cincinnati, OH 45219",
+      "street": "222 Klotter Ave",
+      "city": "Cincinnati",
+      "state": "OH",
+      "zip": "45219",
+      "folder": "photos/222-Klotter-Ave-Cincinnati-OH-45219",
+      "hasPhotos": false,
+      "rated": false,
       "tier": "B"
     },
     {
@@ -991,17 +1002,6 @@
       "tier": "B"
     },
     {
-      "address": "4526 Clearview Ave, Cincinnati, OH 45205",
-      "street": "4526 Clearview Ave",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45205",
-      "folder": "photos/4526-Clearview-Ave-Cincinnati-OH-45205",
-      "hasPhotos": true,
-      "rated": true,
-      "tier": "B"
-    },
-    {
       "address": "6221 Bona Vista Pl, Cincinnati, OH 45213",
       "street": "6221 Bona Vista Pl",
       "city": "Cincinnati",
@@ -1010,6 +1010,17 @@
       "folder": "photos/6221-Bona-Vista-Pl-Cincinnati-OH-45213",
       "hasPhotos": false,
       "rated": false,
+      "tier": "B"
+    },
+    {
+      "address": "4526 Clearview Ave, Cincinnati, OH 45205",
+      "street": "4526 Clearview Ave",
+      "city": "Cincinnati",
+      "state": "OH",
+      "zip": "45205",
+      "folder": "photos/4526-Clearview-Ave-Cincinnati-OH-45205",
+      "hasPhotos": true,
+      "rated": true,
       "tier": "B"
     },
     {
@@ -1030,17 +1041,6 @@
       "state": "OH",
       "zip": "45227",
       "folder": "photos/7011-Britton-Ave-Cincinnati-OH-45227",
-      "hasPhotos": false,
-      "rated": false,
-      "tier": "B"
-    },
-    {
-      "address": "2282 Baltimore Ave, Cincinnati, OH 45225",
-      "street": "2282 Baltimore Ave",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45225",
-      "folder": "photos/2282-Baltimore-Ave-Cincinnati-OH-45225",
       "hasPhotos": false,
       "rated": false,
       "tier": "B"
@@ -1085,6 +1085,17 @@
       "state": "OH",
       "zip": "45205",
       "folder": "photos/1013-Rapid-Ave-Cincinnati-OH-45205",
+      "hasPhotos": false,
+      "rated": false,
+      "tier": "B"
+    },
+    {
+      "address": "2282 Baltimore Ave, Cincinnati, OH 45225",
+      "street": "2282 Baltimore Ave",
+      "city": "Cincinnati",
+      "state": "OH",
+      "zip": "45225",
+      "folder": "photos/2282-Baltimore-Ave-Cincinnati-OH-45225",
       "hasPhotos": false,
       "rated": false,
       "tier": "B"
@@ -1343,28 +1354,6 @@
       "tier": "B"
     },
     {
-      "address": "1694 Ashbrook Dr, Cincinnati, OH 45238",
-      "street": "1694 Ashbrook Dr",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45238",
-      "folder": "photos/1694-Ashbrook-Dr-Cincinnati-OH-45238",
-      "hasPhotos": true,
-      "rated": true,
-      "tier": "B"
-    },
-    {
-      "address": "1108 Morado Dr, Cincinnati, OH 45238",
-      "street": "1108 Morado Dr",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45238",
-      "folder": "photos/1108-Morado-Dr-Cincinnati-OH-45238",
-      "hasPhotos": false,
-      "rated": false,
-      "tier": "B"
-    },
-    {
       "address": "1875 Knox St, Cincinnati, OH 45214",
       "street": "1875 Knox St",
       "city": "Cincinnati",
@@ -1387,12 +1376,34 @@
       "tier": "B"
     },
     {
+      "address": "1694 Ashbrook Dr, Cincinnati, OH 45238",
+      "street": "1694 Ashbrook Dr",
+      "city": "Cincinnati",
+      "state": "OH",
+      "zip": "45238",
+      "folder": "photos/1694-Ashbrook-Dr-Cincinnati-OH-45238",
+      "hasPhotos": true,
+      "rated": true,
+      "tier": "B"
+    },
+    {
       "address": "6522 Palmetto St, Cincinnati, OH 45227",
       "street": "6522 Palmetto St",
       "city": "Cincinnati",
       "state": "OH",
       "zip": "45227",
       "folder": "photos/6522-Palmetto-St-Cincinnati-OH-45227",
+      "hasPhotos": false,
+      "rated": false,
+      "tier": "B"
+    },
+    {
+      "address": "1108 Morado Dr, Cincinnati, OH 45238",
+      "street": "1108 Morado Dr",
+      "city": "Cincinnati",
+      "state": "OH",
+      "zip": "45238",
+      "folder": "photos/1108-Morado-Dr-Cincinnati-OH-45238",
       "hasPhotos": false,
       "rated": false,
       "tier": "B"
@@ -1959,17 +1970,6 @@
       "tier": "C"
     },
     {
-      "address": "1767 Fairmount Ave, Cincinnati, OH 45214",
-      "street": "1767 Fairmount Ave",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45214",
-      "folder": "photos/1767-Fairmount-Ave-Cincinnati-OH-45214",
-      "hasPhotos": true,
-      "rated": true,
-      "tier": "C"
-    },
-    {
       "address": "2560 Hackberry St, Cincinnati, OH 45206",
       "street": "2560 Hackberry St",
       "city": "Cincinnati",
@@ -1978,6 +1978,17 @@
       "folder": "photos/2560-Hackberry-St-Cincinnati-OH-45206",
       "hasPhotos": false,
       "rated": false,
+      "tier": "C"
+    },
+    {
+      "address": "1767 Fairmount Ave, Cincinnati, OH 45214",
+      "street": "1767 Fairmount Ave",
+      "city": "Cincinnati",
+      "state": "OH",
+      "zip": "45214",
+      "folder": "photos/1767-Fairmount-Ave-Cincinnati-OH-45214",
+      "hasPhotos": true,
+      "rated": true,
       "tier": "C"
     },
     {
@@ -2091,17 +2102,6 @@
       "tier": "C"
     },
     {
-      "address": "2129 Colerain Ave, Cincinnati, OH 45214",
-      "street": "2129 Colerain Ave",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45214",
-      "folder": "photos/2129-Colerain-Ave-Cincinnati-OH-45214",
-      "hasPhotos": true,
-      "rated": true,
-      "tier": "C"
-    },
-    {
       "address": "1223 Mckeone Ave, Cincinnati, OH 45205",
       "street": "1223 Mckeone Ave",
       "city": "Cincinnati",
@@ -2113,12 +2113,12 @@
       "tier": "C"
     },
     {
-      "address": "2082 Harrison Ave, Cincinnati, OH 45214",
-      "street": "2082 Harrison Ave",
+      "address": "2129 Colerain Ave, Cincinnati, OH 45214",
+      "street": "2129 Colerain Ave",
       "city": "Cincinnati",
       "state": "OH",
       "zip": "45214",
-      "folder": "photos/2082-Harrison-Ave-Cincinnati-OH-45214",
+      "folder": "photos/2129-Colerain-Ave-Cincinnati-OH-45214",
       "hasPhotos": true,
       "rated": true,
       "tier": "C"
@@ -2152,6 +2152,17 @@
       "state": "OH",
       "zip": "45205",
       "folder": "photos/3217-W-Eighth-St-Cincinnati-OH-45205",
+      "hasPhotos": true,
+      "rated": true,
+      "tier": "C"
+    },
+    {
+      "address": "2082 Harrison Ave, Cincinnati, OH 45214",
+      "street": "2082 Harrison Ave",
+      "city": "Cincinnati",
+      "state": "OH",
+      "zip": "45214",
+      "folder": "photos/2082-Harrison-Ave-Cincinnati-OH-45214",
       "hasPhotos": true,
       "rated": true,
       "tier": "C"
@@ -2256,17 +2267,6 @@
       "tier": "C"
     },
     {
-      "address": "17 Forest Ave, Cincinnati, OH 45220",
-      "street": "17 Forest Ave",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45220",
-      "folder": "photos/17-Forest-Ave-Cincinnati-OH-45220",
-      "hasPhotos": false,
-      "rated": false,
-      "tier": "C"
-    },
-    {
       "address": "43 Parkway Ave, Cincinnati, OH 45216",
       "street": "43 Parkway Ave",
       "city": "Cincinnati",
@@ -2278,23 +2278,12 @@
       "tier": "C"
     },
     {
-      "address": "5645 Colerain Ave, Cincinnati, OH 45239",
-      "street": "5645 Colerain Ave",
+      "address": "17 Forest Ave, Cincinnati, OH 45220",
+      "street": "17 Forest Ave",
       "city": "Cincinnati",
       "state": "OH",
-      "zip": "45239",
-      "folder": "photos/5645-Colerain-Ave-Cincinnati-OH-45239",
-      "hasPhotos": false,
-      "rated": false,
-      "tier": "C"
-    },
-    {
-      "address": "329 Stanley Ave, Cincinnati, OH 45226",
-      "street": "329 Stanley Ave",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45226",
-      "folder": "photos/329-Stanley-Ave-Cincinnati-OH-45226",
+      "zip": "45220",
+      "folder": "photos/17-Forest-Ave-Cincinnati-OH-45220",
       "hasPhotos": false,
       "rated": false,
       "tier": "C"
