@@ -485,17 +485,6 @@
       "tier": "A"
     },
     {
-      "address": "2268 Rice St, Cincinnati, OH 45219",
-      "street": "2268 Rice St",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45219",
-      "folder": "photos/2268-Rice-St-Cincinnati-OH-45219",
-      "hasPhotos": true,
-      "rated": true,
-      "tier": "A"
-    },
-    {
       "address": "1011 Mcpherson Ave, Cincinnati, OH 45205",
       "street": "1011 Mcpherson Ave",
       "city": "Cincinnati",
@@ -515,6 +504,17 @@
       "folder": "photos/5608-Abbottsford-St-Cincinnati-OH-45212",
       "hasPhotos": false,
       "rated": false,
+      "tier": "A"
+    },
+    {
+      "address": "2268 Rice St, Cincinnati, OH 45219",
+      "street": "2268 Rice St",
+      "city": "Cincinnati",
+      "state": "OH",
+      "zip": "45219",
+      "folder": "photos/2268-Rice-St-Cincinnati-OH-45219",
+      "hasPhotos": true,
+      "rated": true,
       "tier": "A"
     },
     {
@@ -595,17 +595,6 @@
       "tier": "A"
     },
     {
-      "address": "3566 Vine St, Cincinnati, OH 45220",
-      "street": "3566 Vine St",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45220",
-      "folder": "photos/3566-Vine-St-Cincinnati-OH-45220",
-      "hasPhotos": true,
-      "rated": true,
-      "tier": "A"
-    },
-    {
       "address": "1839 Hewitt Ave, Cincinnati, OH 45207",
       "street": "1839 Hewitt Ave",
       "city": "Cincinnati",
@@ -647,6 +636,17 @@
       "folder": "photos/2040-Hewitt-Ave-Cincinnati-OH-45207",
       "hasPhotos": false,
       "rated": false,
+      "tier": "A"
+    },
+    {
+      "address": "3566 Vine St, Cincinnati, OH 45220",
+      "street": "3566 Vine St",
+      "city": "Cincinnati",
+      "state": "OH",
+      "zip": "45220",
+      "folder": "photos/3566-Vine-St-Cincinnati-OH-45220",
+      "hasPhotos": true,
+      "rated": true,
       "tier": "A"
     },
     {
@@ -702,17 +702,6 @@
       "folder": "photos/127-W-Sixty-Fourth-St-Cincinnati-OH-45216",
       "hasPhotos": false,
       "rated": false,
-      "tier": "A"
-    },
-    {
-      "address": "6014 Bramble Ave, Cincinnati, OH 45227",
-      "street": "6014 Bramble Ave",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45227",
-      "folder": "photos/6014-Bramble-Ave-Cincinnati-OH-45227",
-      "hasPhotos": true,
-      "rated": true,
       "tier": "A"
     },
     {
@@ -804,17 +793,6 @@
       "tier": "B"
     },
     {
-      "address": "2156 W Clifton Ave, Cincinnati, OH 45219",
-      "street": "2156 W Clifton Ave",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45219",
-      "folder": "photos/2156-W-Clifton-Ave-Cincinnati-OH-45219",
-      "hasPhotos": false,
-      "rated": false,
-      "tier": "B"
-    },
-    {
       "address": "620 Riddle Rd, Cincinnati, OH 45220",
       "street": "620 Riddle Rd",
       "city": "Cincinnati",
@@ -823,6 +801,17 @@
       "folder": "photos/620-Riddle-Rd-Cincinnati-OH-45220",
       "hasPhotos": true,
       "rated": true,
+      "tier": "B"
+    },
+    {
+      "address": "2156 W Clifton Ave, Cincinnati, OH 45219",
+      "street": "2156 W Clifton Ave",
+      "city": "Cincinnati",
+      "state": "OH",
+      "zip": "45219",
+      "folder": "photos/2156-W-Clifton-Ave-Cincinnati-OH-45219",
+      "hasPhotos": false,
+      "rated": false,
       "tier": "B"
     },
     {
@@ -870,23 +859,23 @@
       "tier": "B"
     },
     {
-      "address": "1027 Winfield Ave, Cincinnati, OH 45205",
-      "street": "1027 Winfield Ave",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45205",
-      "folder": "photos/1027-Winfield-Ave-Cincinnati-OH-45205",
-      "hasPhotos": true,
-      "rated": true,
-      "tier": "B"
-    },
-    {
       "address": "2307 Vine St, Cincinnati, OH 45219",
       "street": "2307 Vine St",
       "city": "Cincinnati",
       "state": "OH",
       "zip": "45219",
       "folder": "photos/2307-Vine-St-Cincinnati-OH-45219",
+      "hasPhotos": true,
+      "rated": true,
+      "tier": "B"
+    },
+    {
+      "address": "1027 Winfield Ave, Cincinnati, OH 45205",
+      "street": "1027 Winfield Ave",
+      "city": "Cincinnati",
+      "state": "OH",
+      "zip": "45205",
+      "folder": "photos/1027-Winfield-Ave-Cincinnati-OH-45205",
       "hasPhotos": true,
       "rated": true,
       "tier": "B"
@@ -1035,17 +1024,6 @@
       "tier": "B"
     },
     {
-      "address": "7011 Britton Ave, Cincinnati, OH 45227",
-      "street": "7011 Britton Ave",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45227",
-      "folder": "photos/7011-Britton-Ave-Cincinnati-OH-45227",
-      "hasPhotos": false,
-      "rated": false,
-      "tier": "B"
-    },
-    {
       "address": "1015 Purcell Ave, Cincinnati, OH 45205",
       "street": "1015 Purcell Ave",
       "city": "Cincinnati",
@@ -1085,6 +1063,17 @@
       "state": "OH",
       "zip": "45205",
       "folder": "photos/1013-Rapid-Ave-Cincinnati-OH-45205",
+      "hasPhotos": false,
+      "rated": false,
+      "tier": "B"
+    },
+    {
+      "address": "7011 Britton Ave, Cincinnati, OH 45227",
+      "street": "7011 Britton Ave",
+      "city": "Cincinnati",
+      "state": "OH",
+      "zip": "45227",
+      "folder": "photos/7011-Britton-Ave-Cincinnati-OH-45227",
       "hasPhotos": false,
       "rated": false,
       "tier": "B"
@@ -1142,6 +1131,17 @@
       "folder": "photos/1779-Elmore-St-Cincinnati-OH-45223",
       "hasPhotos": false,
       "rated": false,
+      "tier": "B"
+    },
+    {
+      "address": "6014 Bramble Ave, Cincinnati, OH 45227",
+      "street": "6014 Bramble Ave",
+      "city": "Cincinnati",
+      "state": "OH",
+      "zip": "45227",
+      "folder": "photos/6014-Bramble-Ave-Cincinnati-OH-45227",
+      "hasPhotos": true,
+      "rated": true,
       "tier": "B"
     },
     {
@@ -1376,17 +1376,6 @@
       "tier": "B"
     },
     {
-      "address": "1694 Ashbrook Dr, Cincinnati, OH 45238",
-      "street": "1694 Ashbrook Dr",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45238",
-      "folder": "photos/1694-Ashbrook-Dr-Cincinnati-OH-45238",
-      "hasPhotos": true,
-      "rated": true,
-      "tier": "B"
-    },
-    {
       "address": "6522 Palmetto St, Cincinnati, OH 45227",
       "street": "6522 Palmetto St",
       "city": "Cincinnati",
@@ -1395,6 +1384,17 @@
       "folder": "photos/6522-Palmetto-St-Cincinnati-OH-45227",
       "hasPhotos": false,
       "rated": false,
+      "tier": "B"
+    },
+    {
+      "address": "1694 Ashbrook Dr, Cincinnati, OH 45238",
+      "street": "1694 Ashbrook Dr",
+      "city": "Cincinnati",
+      "state": "OH",
+      "zip": "45238",
+      "folder": "photos/1694-Ashbrook-Dr-Cincinnati-OH-45238",
+      "hasPhotos": true,
+      "rated": true,
       "tier": "B"
     },
     {
@@ -1585,34 +1585,12 @@
       "tier": "B"
     },
     {
-      "address": "969 Mansion Ave, Cincinnati, OH 45205",
-      "street": "969 Mansion Ave",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45205",
-      "folder": "photos/969-Mansion-Ave-Cincinnati-OH-45205",
-      "hasPhotos": true,
-      "rated": true,
-      "tier": "B"
-    },
-    {
       "address": "532 York St, Cincinnati, OH 45214",
       "street": "532 York St",
       "city": "Cincinnati",
       "state": "OH",
       "zip": "45214",
       "folder": "photos/532-York-St-Cincinnati-OH-45214",
-      "hasPhotos": true,
-      "rated": true,
-      "tier": "B"
-    },
-    {
-      "address": "5128 Blaesi St, Cincinnati, OH 45227",
-      "street": "5128 Blaesi St",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45227",
-      "folder": "photos/5128-Blaesi-St-Cincinnati-OH-45227",
       "hasPhotos": true,
       "rated": true,
       "tier": "B"
@@ -1659,6 +1637,17 @@
       "folder": "photos/1634-Quebec-Rd-Cincinnati-OH-45205",
       "hasPhotos": false,
       "rated": false,
+      "tier": "B"
+    },
+    {
+      "address": "969 Mansion Ave, Cincinnati, OH 45205",
+      "street": "969 Mansion Ave",
+      "city": "Cincinnati",
+      "state": "OH",
+      "zip": "45205",
+      "folder": "photos/969-Mansion-Ave-Cincinnati-OH-45205",
+      "hasPhotos": true,
+      "rated": true,
       "tier": "B"
     },
     {
@@ -1756,17 +1745,6 @@
       "state": "OH",
       "zip": "45239",
       "folder": "photos/2717-W-North-Bend-Rd-Cincinnati-OH-45239",
-      "hasPhotos": true,
-      "rated": true,
-      "tier": "B"
-    },
-    {
-      "address": "922 Fairbanks Ave, Cincinnati, OH 45205",
-      "street": "922 Fairbanks Ave",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45205",
-      "folder": "photos/922-Fairbanks-Ave-Cincinnati-OH-45205",
       "hasPhotos": true,
       "rated": true,
       "tier": "B"
@@ -1948,6 +1926,17 @@
       "tier": "C"
     },
     {
+      "address": "5128 Blaesi St, Cincinnati, OH 45227",
+      "street": "5128 Blaesi St",
+      "city": "Cincinnati",
+      "state": "OH",
+      "zip": "45227",
+      "folder": "photos/5128-Blaesi-St-Cincinnati-OH-45227",
+      "hasPhotos": true,
+      "rated": true,
+      "tier": "C"
+    },
+    {
       "address": "4228 Red Bud Pl, Cincinnati, OH 45229",
       "street": "4228 Red Bud Pl",
       "city": "Cincinnati",
@@ -1981,6 +1970,17 @@
       "tier": "C"
     },
     {
+      "address": "922 Fairbanks Ave, Cincinnati, OH 45205",
+      "street": "922 Fairbanks Ave",
+      "city": "Cincinnati",
+      "state": "OH",
+      "zip": "45205",
+      "folder": "photos/922-Fairbanks-Ave-Cincinnati-OH-45205",
+      "hasPhotos": true,
+      "rated": true,
+      "tier": "C"
+    },
+    {
       "address": "1767 Fairmount Ave, Cincinnati, OH 45214",
       "street": "1767 Fairmount Ave",
       "city": "Cincinnati",
@@ -2009,17 +2009,6 @@
       "state": "OH",
       "zip": "45211",
       "folder": "photos/3116-Mchenry-Ave-Cincinnati-OH-45211",
-      "hasPhotos": true,
-      "rated": true,
-      "tier": "C"
-    },
-    {
-      "address": "3622 Laclede Ave, Cincinnati, OH 45205",
-      "street": "3622 Laclede Ave",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45205",
-      "folder": "photos/3622-Laclede-Ave-Cincinnati-OH-45205",
       "hasPhotos": true,
       "rated": true,
       "tier": "C"
@@ -2069,6 +2058,17 @@
       "tier": "C"
     },
     {
+      "address": "3622 Laclede Ave, Cincinnati, OH 45205",
+      "street": "3622 Laclede Ave",
+      "city": "Cincinnati",
+      "state": "OH",
+      "zip": "45205",
+      "folder": "photos/3622-Laclede-Ave-Cincinnati-OH-45205",
+      "hasPhotos": true,
+      "rated": true,
+      "tier": "C"
+    },
+    {
       "address": "573 Flatt Ter, Cincinnati, OH 45232",
       "street": "573 Flatt Ter",
       "city": "Cincinnati",
@@ -2113,17 +2113,6 @@
       "tier": "C"
     },
     {
-      "address": "2129 Colerain Ave, Cincinnati, OH 45214",
-      "street": "2129 Colerain Ave",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45214",
-      "folder": "photos/2129-Colerain-Ave-Cincinnati-OH-45214",
-      "hasPhotos": true,
-      "rated": true,
-      "tier": "C"
-    },
-    {
       "address": "2154 Staebler St, Cincinnati, OH 45204",
       "street": "2154 Staebler St",
       "city": "Cincinnati",
@@ -2157,12 +2146,12 @@
       "tier": "C"
     },
     {
-      "address": "2082 Harrison Ave, Cincinnati, OH 45214",
-      "street": "2082 Harrison Ave",
+      "address": "2129 Colerain Ave, Cincinnati, OH 45214",
+      "street": "2129 Colerain Ave",
       "city": "Cincinnati",
       "state": "OH",
       "zip": "45214",
-      "folder": "photos/2082-Harrison-Ave-Cincinnati-OH-45214",
+      "folder": "photos/2129-Colerain-Ave-Cincinnati-OH-45214",
       "hasPhotos": true,
       "rated": true,
       "tier": "C"
@@ -2245,12 +2234,12 @@
       "tier": "C"
     },
     {
-      "address": "9161 Trelawney Ct, Cincinnati, OH 45251",
-      "street": "9161 Trelawney Ct",
+      "address": "2082 Harrison Ave, Cincinnati, OH 45214",
+      "street": "2082 Harrison Ave",
       "city": "Cincinnati",
       "state": "OH",
-      "zip": "45251",
-      "folder": "photos/9161-Trelawney-Ct-Cincinnati-OH-45251",
+      "zip": "45214",
+      "folder": "photos/2082-Harrison-Ave-Cincinnati-OH-45214",
       "hasPhotos": true,
       "rated": true,
       "tier": "C"
@@ -2278,14 +2267,14 @@
       "tier": "C"
     },
     {
-      "address": "17 Forest Ave, Cincinnati, OH 45220",
-      "street": "17 Forest Ave",
+      "address": "9161 Trelawney Ct, Cincinnati, OH 45251",
+      "street": "9161 Trelawney Ct",
       "city": "Cincinnati",
       "state": "OH",
-      "zip": "45220",
-      "folder": "photos/17-Forest-Ave-Cincinnati-OH-45220",
-      "hasPhotos": false,
-      "rated": false,
+      "zip": "45251",
+      "folder": "photos/9161-Trelawney-Ct-Cincinnati-OH-45251",
+      "hasPhotos": true,
+      "rated": true,
       "tier": "C"
     }
   ]
