@@ -815,23 +815,23 @@
       "tier": "B"
     },
     {
-      "address": "222 Klotter Ave, Cincinnati, OH 45219",
-      "street": "222 Klotter Ave",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45219",
-      "folder": "photos/222-Klotter-Ave-Cincinnati-OH-45219",
-      "hasPhotos": false,
-      "rated": false,
-      "tier": "B"
-    },
-    {
       "address": "5423 Stewart Ave, Cincinnati, OH 45227",
       "street": "5423 Stewart Ave",
       "city": "Cincinnati",
       "state": "OH",
       "zip": "45227",
       "folder": "photos/5423-Stewart-Ave-Cincinnati-OH-45227",
+      "hasPhotos": false,
+      "rated": false,
+      "tier": "B"
+    },
+    {
+      "address": "222 Klotter Ave, Cincinnati, OH 45219",
+      "street": "222 Klotter Ave",
+      "city": "Cincinnati",
+      "state": "OH",
+      "zip": "45219",
+      "folder": "photos/222-Klotter-Ave-Cincinnati-OH-45219",
       "hasPhotos": false,
       "rated": false,
       "tier": "B"
@@ -958,23 +958,23 @@
       "tier": "B"
     },
     {
-      "address": "3320 Glenway Ave, Cincinnati, OH 45205",
-      "street": "3320 Glenway Ave",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45205",
-      "folder": "photos/3320-Glenway-Ave-Cincinnati-OH-45205",
-      "hasPhotos": true,
-      "rated": true,
-      "tier": "B"
-    },
-    {
       "address": "1729 Pulte St, Cincinnati, OH 45225",
       "street": "1729 Pulte St",
       "city": "Cincinnati",
       "state": "OH",
       "zip": "45225",
       "folder": "photos/1729-Pulte-St-Cincinnati-OH-45225",
+      "hasPhotos": true,
+      "rated": true,
+      "tier": "B"
+    },
+    {
+      "address": "3320 Glenway Ave, Cincinnati, OH 45205",
+      "street": "3320 Glenway Ave",
+      "city": "Cincinnati",
+      "state": "OH",
+      "zip": "45205",
+      "folder": "photos/3320-Glenway-Ave-Cincinnati-OH-45205",
       "hasPhotos": true,
       "rated": true,
       "tier": "B"
@@ -1640,17 +1640,6 @@
       "tier": "B"
     },
     {
-      "address": "969 Mansion Ave, Cincinnati, OH 45205",
-      "street": "969 Mansion Ave",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45205",
-      "folder": "photos/969-Mansion-Ave-Cincinnati-OH-45205",
-      "hasPhotos": true,
-      "rated": true,
-      "tier": "B"
-    },
-    {
       "address": "3072 Bracken Woods Ln, Cincinnati, OH 45211",
       "street": "3072 Bracken Woods Ln",
       "city": "Cincinnati",
@@ -1668,6 +1657,17 @@
       "state": "OH",
       "zip": "45238",
       "folder": "photos/3040-Boudinot-Ave-Cincinnati-OH-45238",
+      "hasPhotos": true,
+      "rated": true,
+      "tier": "B"
+    },
+    {
+      "address": "969 Mansion Ave, Cincinnati, OH 45205",
+      "street": "969 Mansion Ave",
+      "city": "Cincinnati",
+      "state": "OH",
+      "zip": "45205",
+      "folder": "photos/969-Mansion-Ave-Cincinnati-OH-45205",
       "hasPhotos": true,
       "rated": true,
       "tier": "B"
@@ -2058,17 +2058,6 @@
       "tier": "C"
     },
     {
-      "address": "3622 Laclede Ave, Cincinnati, OH 45205",
-      "street": "3622 Laclede Ave",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45205",
-      "folder": "photos/3622-Laclede-Ave-Cincinnati-OH-45205",
-      "hasPhotos": true,
-      "rated": true,
-      "tier": "C"
-    },
-    {
       "address": "573 Flatt Ter, Cincinnati, OH 45232",
       "street": "573 Flatt Ter",
       "city": "Cincinnati",
@@ -2099,6 +2088,17 @@
       "folder": "photos/603-Hawthorne-Ave-Cincinnati-OH-45205",
       "hasPhotos": false,
       "rated": false,
+      "tier": "C"
+    },
+    {
+      "address": "3622 Laclede Ave, Cincinnati, OH 45205",
+      "street": "3622 Laclede Ave",
+      "city": "Cincinnati",
+      "state": "OH",
+      "zip": "45205",
+      "folder": "photos/3622-Laclede-Ave-Cincinnati-OH-45205",
+      "hasPhotos": true,
+      "rated": true,
       "tier": "C"
     },
     {
