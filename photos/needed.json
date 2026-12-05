@@ -2234,6 +2234,17 @@
       "tier": "C"
     },
     {
+      "address": "9161 Trelawney Ct, Cincinnati, OH 45251",
+      "street": "9161 Trelawney Ct",
+      "city": "Cincinnati",
+      "state": "OH",
+      "zip": "45251",
+      "folder": "photos/9161-Trelawney-Ct-Cincinnati-OH-45251",
+      "hasPhotos": true,
+      "rated": true,
+      "tier": "A"
+    },
+    {
       "address": "2082 Harrison Ave, Cincinnati, OH 45214",
       "street": "2082 Harrison Ave",
       "city": "Cincinnati",
@@ -2264,17 +2275,6 @@
       "folder": "photos/43-Parkway-Ave-Cincinnati-OH-45216",
       "hasPhotos": false,
       "rated": false,
-      "tier": "C"
-    },
-    {
-      "address": "9161 Trelawney Ct, Cincinnati, OH 45251",
-      "street": "9161 Trelawney Ct",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45251",
-      "folder": "photos/9161-Trelawney-Ct-Cincinnati-OH-45251",
-      "hasPhotos": true,
-      "rated": true,
       "tier": "C"
     }
   ]
