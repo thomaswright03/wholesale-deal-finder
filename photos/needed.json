@@ -221,28 +221,6 @@
       "tier": "A"
     },
     {
-      "address": "7222 Catalpa Rd, Cincinnati, OH 45233",
-      "street": "7222 Catalpa Rd",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45233",
-      "folder": "photos/7222-Catalpa-Rd-Cincinnati-OH-45233",
-      "hasPhotos": false,
-      "rated": false,
-      "tier": "A"
-    },
-    {
-      "address": "3003 W Eighth St, Cincinnati, OH 45205",
-      "street": "3003 W Eighth St",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45205",
-      "folder": "photos/3003-W-Eighth-St-Cincinnati-OH-45205",
-      "hasPhotos": false,
-      "rated": false,
-      "tier": "A"
-    },
-    {
       "address": "785 Delta Ave, Cincinnati, OH 45226",
       "street": "785 Delta Ave",
       "city": "Cincinnati",
@@ -326,17 +304,6 @@
       "state": "OH",
       "zip": "45207",
       "folder": "photos/1620-Brewster-Ave-Cincinnati-OH-45207",
-      "hasPhotos": false,
-      "rated": false,
-      "tier": "A"
-    },
-    {
-      "address": "1624 Jonathan Ave, Cincinnati, OH 45207",
-      "street": "1624 Jonathan Ave",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45207",
-      "folder": "photos/1624-Jonathan-Ave-Cincinnati-OH-45207",
       "hasPhotos": false,
       "rated": false,
       "tier": "A"
@@ -502,6 +469,17 @@
       "state": "OH",
       "zip": "45212",
       "folder": "photos/5608-Abbottsford-St-Cincinnati-OH-45212",
+      "hasPhotos": false,
+      "rated": false,
+      "tier": "A"
+    },
+    {
+      "address": "3635 W Liberty St, Cincinnati, OH 45205",
+      "street": "3635 W Liberty St",
+      "city": "Cincinnati",
+      "state": "OH",
+      "zip": "45205",
+      "folder": "photos/3635-W-Liberty-St-Cincinnati-OH-45205",
       "hasPhotos": false,
       "rated": false,
       "tier": "A"
@@ -1189,6 +1167,17 @@
       "tier": "B"
     },
     {
+      "address": "4638 Kirby Ave, Cincinnati, OH 45223",
+      "street": "4638 Kirby Ave",
+      "city": "Cincinnati",
+      "state": "OH",
+      "zip": "45223",
+      "folder": "photos/4638-Kirby-Ave-Cincinnati-OH-45223",
+      "hasPhotos": false,
+      "rated": false,
+      "tier": "B"
+    },
+    {
       "address": "3487 Harvey Ave, Cincinnati, OH 45229",
       "street": "3487 Harvey Ave",
       "city": "Cincinnati",
@@ -1222,6 +1211,17 @@
       "tier": "B"
     },
     {
+      "address": "1624 Brewster Ave, Cincinnati, OH 45207",
+      "street": "1624 Brewster Ave",
+      "city": "Cincinnati",
+      "state": "OH",
+      "zip": "45207",
+      "folder": "photos/1624-Brewster-Ave-Cincinnati-OH-45207",
+      "hasPhotos": false,
+      "rated": false,
+      "tier": "B"
+    },
+    {
       "address": "1616 Brewster Ave, Cincinnati, OH 45207",
       "street": "1616 Brewster Ave",
       "city": "Cincinnati",
@@ -1233,12 +1233,12 @@
       "tier": "B"
     },
     {
-      "address": "1624 Brewster Ave, Cincinnati, OH 45207",
-      "street": "1624 Brewster Ave",
+      "address": "4683 Hamilton Ave, Cincinnati, OH 45223",
+      "street": "4683 Hamilton Ave",
       "city": "Cincinnati",
       "state": "OH",
-      "zip": "45207",
-      "folder": "photos/1624-Brewster-Ave-Cincinnati-OH-45207",
+      "zip": "45223",
+      "folder": "photos/4683-Hamilton-Ave-Cincinnati-OH-45223",
       "hasPhotos": false,
       "rated": false,
       "tier": "B"
@@ -1307,17 +1307,6 @@
       "folder": "photos/3072-Bracken-Woods-Ln-Cincinnati-OH-45211",
       "hasPhotos": true,
       "rated": true,
-      "tier": "B"
-    },
-    {
-      "address": "1613 Otte Ave, Cincinnati, OH 45223",
-      "street": "1613 Otte Ave",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45223",
-      "folder": "photos/1613-Otte-Ave-Cincinnati-OH-45223",
-      "hasPhotos": false,
-      "rated": false,
       "tier": "B"
     },
     {
@@ -1453,17 +1442,6 @@
       "tier": "B"
     },
     {
-      "address": "1714 Monterey Ct, Cincinnati, OH 45223",
-      "street": "1714 Monterey Ct",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45223",
-      "folder": "photos/1714-Monterey-Ct-Cincinnati-OH-45223",
-      "hasPhotos": true,
-      "rated": true,
-      "tier": "B"
-    },
-    {
       "address": "4938 Plainville Rd, Cincinnati, OH 45227",
       "street": "4938 Plainville Rd",
       "city": "Cincinnati",
@@ -1525,6 +1503,17 @@
       "state": "OH",
       "zip": "45213",
       "folder": "photos/3000-Mapleleaf-Ave-Cincinnati-OH-45213",
+      "hasPhotos": false,
+      "rated": false,
+      "tier": "C"
+    },
+    {
+      "address": "115 Parker St, Cincinnati, OH 45219",
+      "street": "115 Parker St",
+      "city": "Cincinnati",
+      "state": "OH",
+      "zip": "45219",
+      "folder": "photos/115-Parker-St-Cincinnati-OH-45219",
       "hasPhotos": false,
       "rated": false,
       "tier": "C"
@@ -1690,17 +1679,6 @@
       "state": "OH",
       "zip": "45204",
       "folder": "photos/660-Steiner-Ave-Cincinnati-OH-45204",
-      "hasPhotos": false,
-      "rated": false,
-      "tier": "C"
-    },
-    {
-      "address": "3996 Beavercreek Cir, Cincinnati, OH 45241",
-      "street": "3996 Beavercreek Cir",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45241",
-      "folder": "photos/3996-Beavercreek-Cir-Cincinnati-OH-45241",
       "hasPhotos": false,
       "rated": false,
       "tier": "C"

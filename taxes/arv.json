@@ -16810,5 +16810,185 @@
   "radiusFt": 2640,
   "checked": "2026-12-12",
   "found": true
+ },
+ "115-Parker-St-Cincinnati-OH-45219": {
+  "arv": 407000,
+  "comps": 10,
+  "ppsf": 154,
+  "low": 84500,
+  "high": 383000,
+  "top": [
+   {
+    "parcel": "100-0002-0327-00",
+    "address": "225 BOSLEY ST",
+    "sqft": 1876,
+    "built": 1910,
+    "date": "07/15/2026",
+    "price": 325000
+   },
+   {
+    "parcel": "094-0006-0263-00",
+    "address": "210 DORSEY ST",
+    "sqft": 1885,
+    "built": 1885,
+    "date": "11/17/2026",
+    "price": 315000
+   },
+   {
+    "parcel": "100-0001-0102-00",
+    "address": "2373 STRATFORD AVE",
+    "sqft": 1982,
+    "built": 1915,
+    "date": "05/15/2026",
+    "price": 325000
+   }
+  ],
+  "radiusFt": 2640,
+  "checked": "2026-12-13",
+  "found": true
+ },
+ "4638-Kirby-Ave-Cincinnati-OH-45223": {
+  "arv": 193000,
+  "comps": 17,
+  "ppsf": 221,
+  "low": 45000,
+  "high": 237500,
+  "top": [
+   {
+    "parcel": "200-0047-0136-00",
+    "address": "1539 BARVAC AVE",
+    "sqft": 849,
+    "built": 1930,
+    "date": "10/06/2026",
+    "price": 219000
+   },
+   {
+    "parcel": "197-0039-0007-00",
+    "address": "1750 SCHNEIDER AVE",
+    "sqft": 768,
+    "built": 1938,
+    "date": "09/04/2026",
+    "price": 194000
+   },
+   {
+    "parcel": "199-0042-0194-00",
+    "address": "4575 INNES AVE",
+    "sqft": 960,
+    "built": 1924,
+    "date": "12/29/2025",
+    "price": 237500
+   }
+  ],
+  "radiusFt": 2640,
+  "checked": "2026-12-13",
+  "found": true
+ },
+ "3635-W-Liberty-St-Cincinnati-OH-45205": {
+  "arv": 12830000,
+  "comps": 32,
+  "ppsf": 7273,
+  "low": 50000,
+  "high": 10500000,
+  "top": [
+   {
+    "parcel": "204-0017-0051-00",
+    "address": "1529 BEECH AVE",
+    "sqft": 1280,
+    "built": 1910,
+    "date": "09/04/2026",
+    "price": 10500000
+   },
+   {
+    "parcel": "174-0007-0032-00",
+    "address": "1026 ROSS AVE",
+    "sqft": 1322,
+    "built": 1892,
+    "date": "09/04/2026",
+    "price": 10500000
+   },
+   {
+    "parcel": "174-0009-0019-00",
+    "address": "1115 ELBERON AVE",
+    "sqft": 1325,
+    "built": 1926,
+    "date": "09/04/2026",
+    "price": 10500000
+   }
+  ],
+  "radiusFt": 2640,
+  "checked": "2026-12-13",
+  "found": true
+ },
+ "2866-Morningview-Ln-Cincinnati-OH-45211": {
+  "arv": 337000,
+  "comps": 19,
+  "ppsf": 189,
+  "low": 90000,
+  "high": 400000,
+  "top": [
+   {
+    "parcel": "208-0062-0102-00",
+    "address": "2654 OCOSTA AVE",
+    "sqft": 1484,
+    "built": 1926,
+    "date": "06/17/2026",
+    "price": 305000
+   },
+   {
+    "parcel": "208-0068-0101-00",
+    "address": "2739 QUEENSWOOD DR",
+    "sqft": 1600,
+    "built": 1990,
+    "date": "06/08/2026",
+    "price": 327500
+   },
+   {
+    "parcel": "208-0067-0180-00",
+    "address": "2751 WESTBROOK DR",
+    "sqft": 1769,
+    "built": 1974,
+    "date": "06/18/2026",
+    "price": 355000
+   }
+  ],
+  "radiusFt": 2640,
+  "checked": "2026-12-13",
+  "found": true
+ },
+ "4683-Hamilton-Ave-Cincinnati-OH-45223": {
+  "arv": 275000,
+  "comps": 18,
+  "ppsf": 187,
+  "low": 95000,
+  "high": 375000,
+  "top": [
+   {
+    "parcel": "200-0046-0015-00",
+    "address": "1649 ROBINSON CR",
+    "sqft": 1724,
+    "built": 1932,
+    "date": "07/29/2026",
+    "price": 375000
+   },
+   {
+    "parcel": "197-0036-0145-00",
+    "address": "4427 INNES AVE",
+    "sqft": 1104,
+    "built": 1924,
+    "date": "05/11/2026",
+    "price": 217750
+   },
+   {
+    "parcel": "199-0042-0241-00",
+    "address": "1708 MARTHA AVE",
+    "sqft": 1812,
+    "built": 2010,
+    "date": "12/17/2025",
+    "price": 341900
+   }
+  ],
+  "radiusFt": 2640,
+  "checked": "2026-12-13",
+  "found": true
  }
 }

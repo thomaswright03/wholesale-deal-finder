@@ -6734,5 +6734,70 @@
   "marketValue": 219050,
   "checked": "2026-12-12",
   "found": true
+ },
+ "115-Parker-St-Cincinnati-OH-45219": {
+  "tax": 6906,
+  "billed": 6170,
+  "rate": 69.23536,
+  "foreclosure": false,
+  "delinquent": false,
+  "taxYear": "2025 Payable 2026",
+  "parcel": "095-0004-0028-00",
+  "assessed": 99750,
+  "marketValue": 285000,
+  "checked": "2026-12-13",
+  "found": true
+ },
+ "4638-Kirby-Ave-Cincinnati-OH-45223": {
+  "tax": 1575,
+  "billed": 1369,
+  "rate": 69.23536,
+  "foreclosure": false,
+  "delinquent": false,
+  "taxYear": "2025 Payable 2026",
+  "parcel": "200-0046-0046-00",
+  "assessed": 22750,
+  "marketValue": 65000,
+  "checked": "2026-12-13",
+  "found": true
+ },
+ "3635-W-Liberty-St-Cincinnati-OH-45205": {
+  "tax": 2423,
+  "billed": 2154,
+  "rate": 69.23536,
+  "foreclosure": false,
+  "delinquent": false,
+  "taxYear": "2025 Payable 2026",
+  "parcel": "174-0004-0138-00",
+  "assessed": 35000,
+  "marketValue": 100000,
+  "checked": "2026-12-13",
+  "found": true
+ },
+ "2866-Morningview-Ln-Cincinnati-OH-45211": {
+  "tax": 4861,
+  "billed": 4320,
+  "rate": 69.23536,
+  "foreclosure": false,
+  "delinquent": false,
+  "taxYear": "2025 Payable 2026",
+  "parcel": "208-0065-0153-00",
+  "assessed": 70210,
+  "marketValue": 200610,
+  "checked": "2026-12-13",
+  "found": true
+ },
+ "4683-Hamilton-Ave-Cincinnati-OH-45223": {
+  "tax": 1909,
+  "billed": 1644,
+  "rate": 69.23536,
+  "foreclosure": false,
+  "delinquent": false,
+  "taxYear": "2025 Payable 2026",
+  "parcel": "200-0047-0064-00",
+  "assessed": 27570,
+  "marketValue": 78770,
+  "checked": "2026-12-13",
+  "found": true
  }
 }
