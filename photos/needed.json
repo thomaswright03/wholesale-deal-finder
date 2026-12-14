@@ -12,17 +12,6 @@
       "tier": "A"
     },
     {
-      "address": "3445 Cardiff Ave, Cincinnati, OH 45209",
-      "street": "3445 Cardiff Ave",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45209",
-      "folder": "photos/3445-Cardiff-Ave-Cincinnati-OH-45209",
-      "hasPhotos": false,
-      "rated": false,
-      "tier": "A"
-    },
-    {
       "address": "4024 Marburg Ave, Cincinnati, OH 45209",
       "street": "4024 Marburg Ave",
       "city": "Cincinnati",
@@ -914,17 +903,6 @@
       "tier": "B"
     },
     {
-      "address": "2282 Baltimore Ave, Cincinnati, OH 45225",
-      "street": "2282 Baltimore Ave",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45225",
-      "folder": "photos/2282-Baltimore-Ave-Cincinnati-OH-45225",
-      "hasPhotos": false,
-      "rated": false,
-      "tier": "B"
-    },
-    {
       "address": "1602 John St, Cincinnati, OH 45214",
       "street": "1602 John St",
       "city": "Cincinnati",
@@ -1046,28 +1024,6 @@
       "tier": "B"
     },
     {
-      "address": "3206 Gilbert Ave, Cincinnati, OH 45207",
-      "street": "3206 Gilbert Ave",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45207",
-      "folder": "photos/3206-Gilbert-Ave-Cincinnati-OH-45207",
-      "hasPhotos": false,
-      "rated": false,
-      "tier": "B"
-    },
-    {
-      "address": "11980 Wincanton Dr, Cincinnati, OH 45231",
-      "street": "11980 Wincanton Dr",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45231",
-      "folder": "photos/11980-Wincanton-Dr-Cincinnati-OH-45231",
-      "hasPhotos": false,
-      "rated": false,
-      "tier": "B"
-    },
-    {
       "address": "3238 Gilbert Ave, Cincinnati, OH 45207",
       "street": "3238 Gilbert Ave",
       "city": "Cincinnati",
@@ -1118,28 +1074,6 @@
       "state": "OH",
       "zip": "45227",
       "folder": "photos/5810-Elder-St-Cincinnati-OH-45227",
-      "hasPhotos": false,
-      "rated": false,
-      "tier": "B"
-    },
-    {
-      "address": "2826 Werk Rd, Cincinnati, OH 45211",
-      "street": "2826 Werk Rd",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45211",
-      "folder": "photos/2826-Werk-Rd-Cincinnati-OH-45211",
-      "hasPhotos": false,
-      "rated": false,
-      "tier": "B"
-    },
-    {
-      "address": "1946 Hewitt Ave, Cincinnati, OH 45207",
-      "street": "1946 Hewitt Ave",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45207",
-      "folder": "photos/1946-Hewitt-Ave-Cincinnati-OH-45207",
       "hasPhotos": false,
       "rated": false,
       "tier": "B"
@@ -1200,17 +1134,6 @@
       "tier": "B"
     },
     {
-      "address": "1626 Brewster Ave, Cincinnati, OH 45207",
-      "street": "1626 Brewster Ave",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45207",
-      "folder": "photos/1626-Brewster-Ave-Cincinnati-OH-45207",
-      "hasPhotos": true,
-      "rated": true,
-      "tier": "B"
-    },
-    {
       "address": "1624 Brewster Ave, Cincinnati, OH 45207",
       "street": "1624 Brewster Ave",
       "city": "Cincinnati",
@@ -1228,6 +1151,17 @@
       "state": "OH",
       "zip": "45207",
       "folder": "photos/1616-Brewster-Ave-Cincinnati-OH-45207",
+      "hasPhotos": true,
+      "rated": true,
+      "tier": "B"
+    },
+    {
+      "address": "1626 Brewster Ave, Cincinnati, OH 45207",
+      "street": "1626 Brewster Ave",
+      "city": "Cincinnati",
+      "state": "OH",
+      "zip": "45207",
+      "folder": "photos/1626-Brewster-Ave-Cincinnati-OH-45207",
       "hasPhotos": true,
       "rated": true,
       "tier": "B"
