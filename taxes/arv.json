@@ -1,19 +1,11 @@
 {
  "2120-Pogue-Ave-Cincinnati-OH-45208": {
-  "arv": 308000,
-  "comps": 39,
-  "ppsf": 233,
-  "low": 70590,
+  "arv": 303000,
+  "comps": 32,
+  "ppsf": 229,
+  "low": 78000,
   "high": 445000,
   "top": [
-   {
-    "parcel": "053-0004-0204-00",
-    "address": "3011 PAUL ST",
-    "sqft": 1102,
-    "built": 1920,
-    "date": "11/24/2025",
-    "price": 349000
-   },
    {
     "parcel": "042-0005-0078-00",
     "address": "2242 IVY AVE",
@@ -29,10 +21,18 @@
     "built": 1912,
     "date": "08/05/2026",
     "price": 343900
+   },
+   {
+    "parcel": "042-0A07-0020-00",
+    "address": "2185 CRANE AVE",
+    "sqft": 1476,
+    "built": 1928,
+    "date": "03/04/2026",
+    "price": 445000
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "1015-Purcell-Ave-Cincinnati-OH-45205": {
@@ -212,7 +212,7 @@
    }
   ],
   "radiusFt": 5280,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "1637-Waverly-Ave-Cincinnati-OH-45214": {
@@ -320,12 +320,12 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "1839-Hewitt-Ave-Cincinnati-OH-45207": {
   "arv": 291000,
-  "comps": 49,
+  "comps": 48,
   "ppsf": 195,
   "low": 65000,
   "high": 485000,
@@ -356,13 +356,13 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "3765-Iona-Ave-Cincinnati-OH-45213": {
-  "arv": 275000,
-  "comps": 45,
-  "ppsf": 241,
+  "arv": 263000,
+  "comps": 44,
+  "ppsf": 231,
   "low": 50000,
   "high": 410000,
   "top": [
@@ -392,7 +392,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "990-Burton-Ave-Cincinnati-OH-45229": {
@@ -428,7 +428,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "3206-Gilbert-Ave-Cincinnati-OH-45207": {
@@ -468,9 +468,9 @@
   "found": true
  },
  "238-Helen-St-Cincinnati-OH-45219": {
-  "arv": 418000,
-  "comps": 15,
-  "ppsf": 229,
+  "arv": 441000,
+  "comps": 13,
+  "ppsf": 241,
   "low": 120000,
   "high": 10500000,
   "top": [
@@ -500,12 +500,12 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "4399-Virginia-Ave-Cincinnati-OH-45223": {
   "arv": 297000,
-  "comps": 35,
+  "comps": 33,
   "ppsf": 211,
   "low": 45000,
   "high": 10500000,
@@ -536,7 +536,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "3439-Mcfadden-Ave-Cincinnati-OH-45211": {
@@ -576,10 +576,10 @@
   "found": true
  },
  "1011-Mcpherson-Ave-Cincinnati-OH-45205": {
-  "arv": 12971000,
-  "comps": 42,
-  "ppsf": 7194,
-  "low": 40000,
+  "arv": 12976000,
+  "comps": 41,
+  "ppsf": 7197,
+  "low": 50000,
   "high": 10500000,
   "top": [
    {
@@ -608,13 +608,13 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "5015-Casa-Loma-Blvd-Cincinnati-OH-45238": {
-  "arv": 226000,
-  "comps": 30,
-  "ppsf": 179,
+  "arv": 229000,
+  "comps": 29,
+  "ppsf": 182,
   "low": 70000,
   "high": 297500,
   "top": [
@@ -644,7 +644,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "2923-Lehman-Rd-Cincinnati-OH-45204": {
@@ -680,13 +680,13 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "603-Hawthorne-Ave-Cincinnati-OH-45205": {
-  "arv": 348000,
-  "comps": 14,
-  "ppsf": 143,
+  "arv": 379000,
+  "comps": 12,
+  "ppsf": 156,
   "low": 40000,
   "high": 407000,
   "top": [
@@ -716,13 +716,13 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "2956-Henshaw-Ave-Cincinnati-OH-45225": {
-  "arv": 241000,
-  "comps": 30,
-  "ppsf": 227,
+  "arv": 246000,
+  "comps": 28,
+  "ppsf": 231,
   "low": 34500,
   "high": 382600,
   "top": [
@@ -752,24 +752,16 @@
    }
   ],
   "radiusFt": 5280,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "765-Mcmakin-Ave-Cincinnati-OH-45232": {
-  "arv": 217000,
-  "comps": 12,
-  "ppsf": 137,
+  "arv": 205000,
+  "comps": 13,
+  "ppsf": 129,
   "low": 90000,
-  "high": 287000,
+  "high": 257000,
   "top": [
-   {
-    "parcel": "219-0053-0009-00",
-    "address": "4528 CIRCLE AVE",
-    "sqft": 1620,
-    "built": 1912,
-    "date": "11/21/2025",
-    "price": 287000
-   },
    {
     "parcel": "219-0051-0081-00",
     "address": "717 HAND AVE",
@@ -785,16 +777,24 @@
     "built": 1927,
     "date": "11/05/2026",
     "price": 192000
+   },
+   {
+    "parcel": "220-0056-0040-00",
+    "address": "527 FLATT TE",
+    "sqft": 1760,
+    "built": 1930,
+    "date": "11/16/2026",
+    "price": 257000
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "1027-Winfield-Ave-Cincinnati-OH-45205": {
   "arv": 208000,
-  "comps": 24,
-  "ppsf": 99,
+  "comps": 22,
+  "ppsf": 100,
   "low": 41495,
   "high": 10500000,
   "top": [
@@ -824,7 +824,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "2129-Colerain-Ave-Cincinnati-OH-45214": {
@@ -936,7 +936,7 @@
   "found": true
  },
  "1011-Foraker-Ave-Cincinnati-OH-45206": {
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": false
  },
  "119-Woolper-Ave-Cincinnati-OH-45220": {
@@ -1084,9 +1084,9 @@
   "found": true
  },
  "3753-Washington-Ave-Cincinnati-OH-45229": {
-  "arv": 419000,
+  "arv": 432000,
   "comps": 14,
-  "ppsf": 210,
+  "ppsf": 217,
   "low": 40000,
   "high": 10500000,
   "top": [
@@ -1116,13 +1116,13 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "738-Enright-Ave-Cincinnati-OH-45205": {
-  "arv": 9680000,
-  "comps": 27,
-  "ppsf": 7192,
+  "arv": 9674000,
+  "comps": 29,
+  "ppsf": 7187,
   "low": 55000,
   "high": 10500000,
   "top": [
@@ -1152,17 +1152,49 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "5776-Panama-St-Cincinnati-OH-45230": {
-  "checked": "2026-11-14",
-  "found": false
+  "arv": 211000,
+  "comps": 3,
+  "ppsf": 152,
+  "low": 110300,
+  "high": 190000,
+  "top": [
+   {
+    "parcel": "008-0002-0209-00",
+    "address": "153 WAITS AVE",
+    "sqft": 1008,
+    "built": 1930,
+    "date": "09/14/2026",
+    "price": 190000
+   },
+   {
+    "parcel": "008-0001-0032-00",
+    "address": "5850 BERTE ST",
+    "sqft": 1000,
+    "built": 1976,
+    "date": "09/09/2026",
+    "price": 116380
+   },
+   {
+    "parcel": "009-0003-0101-00",
+    "address": "5811 KELLOGG AVE",
+    "sqft": 1248,
+    "built": 1923,
+    "date": "11/19/2026",
+    "price": 110300
+   }
+  ],
+  "radiusFt": 2640,
+  "checked": "2026-12-15",
+  "found": true
  },
  "2484-Montana-Ave-Cincinnati-OH-45211": {
-  "arv": 258000,
-  "comps": 10,
-  "ppsf": 193,
+  "arv": 274000,
+  "comps": 11,
+  "ppsf": 205,
   "low": 55000,
   "high": 275000,
   "top": [
@@ -1192,7 +1224,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "634-Tafel-St-Cincinnati-OH-45225": {
@@ -1340,9 +1372,9 @@
   "found": true
  },
  "2563-Trevor-Pl-Cincinnati-OH-45225": {
-  "arv": 163000,
-  "comps": 19,
-  "ppsf": 106,
+  "arv": 111000,
+  "comps": 20,
+  "ppsf": 72,
   "low": 34500,
   "high": 203900,
   "top": [
@@ -1372,7 +1404,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "2154-Staebler-St-Cincinnati-OH-45204": {
@@ -1484,11 +1516,11 @@
   "found": true
  },
  "2784-Losantiville-Ave-Cincinnati-OH-45213": {
-  "arv": 501000,
-  "comps": 31,
-  "ppsf": 268,
+  "arv": 493000,
+  "comps": 30,
+  "ppsf": 264,
   "low": 90000,
-  "high": 625000,
+  "high": 537500,
   "top": [
    {
     "parcel": "520-0281-0212-00",
@@ -1499,24 +1531,24 @@
     "price": 515000
    },
    {
-    "parcel": "122-0001-0337-00",
-    "address": "2834 CORTELYOU PL",
-    "sqft": 1944,
-    "built": 2024,
-    "date": "12/03/2025",
-    "price": 625000
-   },
-   {
     "parcel": "520-0281-0196-00",
     "address": "2722 RIDGEWOOD AVE",
     "sqft": 1502,
     "built": 1941,
     "date": "07/13/2026",
     "price": 480000
+   },
+   {
+    "parcel": "122-0001-0383-00",
+    "address": "2824 CORTELYOU PL",
+    "sqft": 1364,
+    "built": 1948,
+    "date": "02/20/2026",
+    "price": 401000
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "1246-Quebec-Rd-Cincinnati-OH-45205": {
@@ -1592,10 +1624,10 @@
   "found": true
  },
  "1510-Merrimac-St-Cincinnati-OH-45207": {
-  "arv": 371000,
-  "comps": 38,
-  "ppsf": 211,
-  "low": 82500,
+  "arv": 382000,
+  "comps": 35,
+  "ppsf": 218,
+  "low": 70000,
   "high": 615000,
   "top": [
    {
@@ -1624,13 +1656,13 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "2105-W-Clifton-Ave-Cincinnati-OH-45219": {
-  "arv": 217000,
-  "comps": 20,
-  "ppsf": 197,
+  "arv": 220000,
+  "comps": 18,
+  "ppsf": 199,
   "low": 50000,
   "high": 349000,
   "top": [
@@ -1660,7 +1692,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "1714-Monterey-Ct-Cincinnati-OH-45223": {
@@ -1700,9 +1732,9 @@
   "found": true
  },
  "1846-First-Ave-Cincinnati-OH-45205": {
-  "arv": 11684000,
-  "comps": 42,
-  "ppsf": 8019,
+  "arv": 12189000,
+  "comps": 38,
+  "ppsf": 8366,
   "low": 56000,
   "high": 10500000,
   "top": [
@@ -1732,14 +1764,14 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "4530-Whetsel-Ave-Cincinnati-OH-45227": {
-  "arv": 382000,
-  "comps": 63,
-  "ppsf": 251,
-  "low": 105000,
+  "arv": 386000,
+  "comps": 60,
+  "ppsf": 253,
+  "low": 125000,
   "high": 599000,
   "top": [
    {
@@ -1768,7 +1800,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "3746-Anioton-Ct-Cincinnati-OH-45227": {
@@ -1808,9 +1840,9 @@
   "found": true
  },
  "1602-John-St-Cincinnati-OH-45214": {
-  "arv": 463000,
-  "comps": 9,
-  "ppsf": 163,
+  "arv": 450000,
+  "comps": 10,
+  "ppsf": 158,
   "low": 30000,
   "high": 450000,
   "top": [
@@ -1840,12 +1872,12 @@
    }
   ],
   "radiusFt": 5280,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "2455-Nova-Ave-Cincinnati-OH-45238": {
   "arv": 272000,
-  "comps": 28,
+  "comps": 29,
   "ppsf": 198,
   "low": 70000,
   "high": 325000,
@@ -1876,19 +1908,19 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "5818-Croslin-St-Cincinnati-OH-45230": {
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": false
  },
  "1626-Brewster-Ave-Cincinnati-OH-45207": {
-  "arv": 287000,
-  "comps": 37,
-  "ppsf": 179,
+  "arv": 273000,
+  "comps": 36,
+  "ppsf": 170,
   "low": 65000,
-  "high": 400000,
+  "high": 370000,
   "top": [
    {
     "parcel": "058-0005-0010-00",
@@ -1916,7 +1948,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "1616-Brewster-Ave-Cincinnati-OH-45207": {
@@ -1952,7 +1984,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "202-W-Sixty-Ninth-St-Cincinnati-OH-45216": {
@@ -1988,7 +2020,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "5406-Bluebird-Ln-Cincinnati-OH-45239": {
@@ -2028,10 +2060,10 @@
   "found": true
  },
  "1723-Ashbrook-Dr-Cincinnati-OH-45238": {
-  "arv": 193000,
-  "comps": 32,
-  "ppsf": 174,
-  "low": 80000,
+  "arv": 191000,
+  "comps": 33,
+  "ppsf": 172,
+  "low": 79900,
   "high": 280000,
   "top": [
    {
@@ -2051,22 +2083,22 @@
     "price": 255000
    },
    {
-    "parcel": "183-0002-0399-00",
-    "address": "4885 N OVERLOOK AVE",
-    "sqft": 872,
-    "built": 1938,
-    "date": "11/21/2025",
-    "price": 170000
+    "parcel": "182-0001-0125-00",
+    "address": "1737 ADMIRAL CT",
+    "sqft": 1036,
+    "built": 1956,
+    "date": "11/03/2026",
+    "price": 195000
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "3318-Gamble-Ave-Cincinnati-OH-45211": {
-  "arv": 248000,
-  "comps": 60,
-  "ppsf": 160,
+  "arv": 247000,
+  "comps": 62,
+  "ppsf": 159,
   "low": 80000,
   "high": 325000,
   "top": [
@@ -2096,13 +2128,13 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "3040-Taylor-Ave-Cincinnati-OH-45220": {
-  "arv": 285000,
-  "comps": 9,
-  "ppsf": 246,
+  "arv": 289000,
+  "comps": 8,
+  "ppsf": 250,
   "low": 124410,
   "high": 382600,
   "top": [
@@ -2132,12 +2164,12 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "564-Considine-Ave-Cincinnati-OH-45205": {
   "arv": 293000,
-  "comps": 31,
+  "comps": 30,
   "ppsf": 170,
   "low": 40000,
   "high": 10500000,
@@ -2168,13 +2200,13 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "7734-Bitteroot-Ln-Cincinnati-OH-45224": {
-  "arv": 249000,
-  "comps": 37,
-  "ppsf": 184,
+  "arv": 253000,
+  "comps": 35,
+  "ppsf": 188,
   "low": 110000,
   "high": 295000,
   "top": [
@@ -2187,24 +2219,24 @@
     "price": 275000
    },
    {
+    "parcel": "247-0006-0118-00",
+    "address": "6555 DALY RD",
+    "sqft": 980,
+    "built": 1959,
+    "date": "11/16/2026",
+    "price": 230000
+   },
+   {
     "parcel": "247-0007-0112-00",
     "address": "1005 ARCHLAND DR",
     "sqft": 1080,
     "built": 1960,
     "date": "06/25/2026",
     "price": 235000
-   },
-   {
-    "parcel": "590-0214-0052-00",
-    "address": "7909 BURGUNDY LN",
-    "sqft": 1175,
-    "built": 1955,
-    "date": "03/17/2026",
-    "price": 252900
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "1619-Powers-St-Cincinnati-OH-45223": {
@@ -2280,9 +2312,9 @@
   "found": true
  },
  "1741-Bloomingdale-Ave-Cincinnati-OH-45230": {
-  "arv": 265000,
-  "comps": 25,
-  "ppsf": 266,
+  "arv": 267000,
+  "comps": 23,
+  "ppsf": 267,
   "low": 67000,
   "high": 330000,
   "top": [
@@ -2295,24 +2327,24 @@
     "price": 325000
    },
    {
+    "parcel": "003-0008-0035-00",
+    "address": "1541 BETH LN",
+    "sqft": 800,
+    "built": 1960,
+    "date": "11/30/2026",
+    "price": 268000
+   },
+   {
     "parcel": "003-0004-0055-00",
     "address": "6038 STANHILL CT",
     "sqft": 1056,
     "built": 1962,
     "date": "08/13/2026",
     "price": 296000
-   },
-   {
-    "parcel": "004-0004-0042-00",
-    "address": "1261 WAYSIDE PL",
-    "sqft": 958,
-    "built": 1953,
-    "date": "09/11/2026",
-    "price": 268500
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "964-Seibel-Ln-Cincinnati-OH-45238": {
@@ -2352,7 +2384,7 @@
   "found": true
  },
  "1900-Colerain-Ave-Cincinnati-OH-45214": {
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": false
  },
  "4355-St-Lawrence-Ave-Cincinnati-OH-45205": {
@@ -2392,12 +2424,20 @@
   "found": true
  },
  "5107-Cleves-Warsaw-Pike-Cincinnati-OH-45238": {
-  "arv": 336000,
-  "comps": 17,
-  "ppsf": 139,
+  "arv": 346000,
+  "comps": 18,
+  "ppsf": 143,
   "low": 100000,
-  "high": 426000,
+  "high": 440000,
   "top": [
+   {
+    "parcel": "550-0041-0366-00",
+    "address": "1601 COLONIAL DR",
+    "sqft": 2419,
+    "built": 1940,
+    "date": "11/25/2026",
+    "price": 440000
+   },
    {
     "parcel": "180-0A80-0443-00",
     "address": "1141 MORADO DR",
@@ -2413,24 +2453,16 @@
     "built": 1939,
     "date": "09/01/2026",
     "price": 258000
-   },
-   {
-    "parcel": "550-0041-0450-00",
-    "address": "1398 COLONIAL DR",
-    "sqft": 2933,
-    "built": 1957,
-    "date": "01/16/2026",
-    "price": 426000
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "6718-E-Ledge-St-Cincinnati-OH-45227": {
-  "arv": 461000,
+  "arv": 477000,
   "comps": 24,
-  "ppsf": 231,
+  "ppsf": 239,
   "low": 100000,
   "high": 1100000,
   "top": [
@@ -2460,13 +2492,13 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "3417-Glenway-Ave-Cincinnati-OH-45205": {
-  "arv": 11979000,
-  "comps": 35,
-  "ppsf": 7080,
+  "arv": 12078000,
+  "comps": 34,
+  "ppsf": 7138,
   "low": 30000,
   "high": 10500000,
   "top": [
@@ -2496,14 +2528,14 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "4728-Kirby-Ave-Cincinnati-OH-45223": {
-  "arv": 182000,
-  "comps": 12,
-  "ppsf": 208,
-  "low": 75000,
+  "arv": 189000,
+  "comps": 10,
+  "ppsf": 216,
+  "low": 89000,
   "high": 237500,
   "top": [
    {
@@ -2532,7 +2564,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "4894-Oaklawn-Dr-Cincinnati-OH-45227": {
@@ -2644,9 +2676,9 @@
   "found": true
  },
  "5750-Timrick-Ct-Cincinnati-OH-45238": {
-  "arv": 272000,
-  "comps": 30,
-  "ppsf": 185,
+  "arv": 270000,
+  "comps": 33,
+  "ppsf": 183,
   "low": 95000,
   "high": 325000,
   "top": [
@@ -2676,7 +2708,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "1412-Apjones-St-Cincinnati-OH-45223": {
@@ -2752,9 +2784,9 @@
   "found": true
  },
  "785-Delta-Ave-Cincinnati-OH-45226": {
-  "arv": 525000,
-  "comps": 35,
-  "ppsf": 417,
+  "arv": 520000,
+  "comps": 37,
+  "ppsf": 412,
   "low": 221000,
   "high": 985000,
   "top": [
@@ -2784,16 +2816,24 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "2717-W-North-Bend-Rd-Cincinnati-OH-45239": {
-  "arv": 305000,
-  "comps": 24,
-  "ppsf": 189,
+  "arv": 307000,
+  "comps": 26,
+  "ppsf": 190,
   "low": 111110,
   "high": 310000,
   "top": [
+   {
+    "parcel": "550-0010-0248-00",
+    "address": "5580 FAIRWOOD RD",
+    "sqft": 1206,
+    "built": 1953,
+    "date": "11/24/2026",
+    "price": 263500
+   },
    {
     "parcel": "231-0007-0028-00",
     "address": "5228 PONDEROSA DR",
@@ -2809,24 +2849,16 @@
     "built": 1954,
     "date": "09/10/2026",
     "price": 290000
-   },
-   {
-    "parcel": "231-0003-0294-00",
-    "address": "2667 FAIRHILL DR",
-    "sqft": 1274,
-    "built": 1964,
-    "date": "05/13/2026",
-    "price": 263500
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "1803-Lawn-Ave-Cincinnati-OH-45237": {
-  "arv": 237000,
-  "comps": 28,
-  "ppsf": 145,
+  "arv": 232000,
+  "comps": 30,
+  "ppsf": 142,
   "low": 70000,
   "high": 520000,
   "top": [
@@ -2856,13 +2888,13 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "229-Dorchester-Ave-Cincinnati-OH-45219": {
-  "arv": 327000,
-  "comps": 11,
-  "ppsf": 302,
+  "arv": 348000,
+  "comps": 12,
+  "ppsf": 322,
   "low": 106000,
   "high": 10500000,
   "top": [
@@ -2892,7 +2924,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "1828-Freeman-Ave-Cincinnati-OH-45214": {
@@ -2932,10 +2964,10 @@
   "found": true
  },
  "1300-Rutledge-Ave-Cincinnati-OH-45205": {
-  "arv": 138000,
-  "comps": 9,
-  "ppsf": 179,
-  "low": 74100,
+  "arv": 135000,
+  "comps": 10,
+  "ppsf": 175,
+  "low": 65000,
   "high": 10500000,
   "top": [
    {
@@ -2964,7 +2996,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "133-Wildwood-St-Cincinnati-OH-45216": {
@@ -3040,28 +3072,12 @@
   "found": true
  },
  "540-Grand-Ave-Cincinnati-OH-45205": {
-  "arv": 291000,
-  "comps": 6,
-  "ppsf": 84,
+  "arv": 191000,
+  "comps": 4,
+  "ppsf": 55,
   "low": 100000,
-  "high": 300000,
+  "high": 173000,
   "top": [
-   {
-    "parcel": "178-0025-0132-00",
-    "address": "723 CONSIDINE AVE",
-    "sqft": 2731,
-    "built": 1880,
-    "date": "11/24/2025",
-    "price": 300000
-   },
-   {
-    "parcel": "178-0026-0064-00",
-    "address": "540 CONSIDINE AVE",
-    "sqft": 2423,
-    "built": 1905,
-    "date": "11/24/2025",
-    "price": 220000
-   },
    {
     "parcel": "176-0021-0009-00",
     "address": "3425 W EIGHTH ST",
@@ -3069,10 +3085,26 @@
     "built": 1917,
     "date": "12/31/2025",
     "price": 173000
+   },
+   {
+    "parcel": "177-0037-0031-00",
+    "address": "327 CRESTLINE AVE",
+    "sqft": 3068,
+    "built": 1936,
+    "date": "03/10/2026",
+    "price": 160000
+   },
+   {
+    "parcel": "176-0019-0206-00",
+    "address": "815 WOODLAWN AVE",
+    "sqft": 2590,
+    "built": 1917,
+    "date": "12/19/2025",
+    "price": 131000
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "7222-Catalpa-Rd-Cincinnati-OH-45233": {
@@ -3148,9 +3180,9 @@
   "found": true
  },
  "3736-High-Point-Ave-Cincinnati-OH-45211": {
-  "arv": 359000,
-  "comps": 10,
-  "ppsf": 144,
+  "arv": 355000,
+  "comps": 9,
+  "ppsf": 142,
   "low": 150000,
   "high": 339900,
   "top": [
@@ -3163,24 +3195,24 @@
     "price": 325000
    },
    {
-    "parcel": "210-0078-0080-00",
-    "address": "3732 HIGH POINT AVE",
-    "sqft": 1814,
-    "built": 1906,
-    "date": "11/20/2025",
-    "price": 285700
-   },
-   {
     "parcel": "210-0074-0007-00",
     "address": "3028 MONTCLAIR AVE",
     "sqft": 1857,
     "built": 1900,
     "date": "05/15/2026",
     "price": 267500
+   },
+   {
+    "parcel": "550-0061-0341-00",
+    "address": "4175 BOUDINOT AVE",
+    "sqft": 1808,
+    "built": 1976,
+    "date": "05/01/2026",
+    "price": 257300
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "409-Whiteman-St-Cincinnati-OH-45214": {
@@ -3216,7 +3248,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "968-Delhi-Ave-Cincinnati-OH-45204": {
@@ -3256,9 +3288,9 @@
   "found": true
  },
  "461-Warner-St-Cincinnati-OH-45219": {
-  "arv": 298000,
-  "comps": 34,
-  "ppsf": 187,
+  "arv": 308000,
+  "comps": 30,
+  "ppsf": 194,
   "low": 57500,
   "high": 349000,
   "top": [
@@ -3288,7 +3320,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "4112-Vinedale-Ave-Cincinnati-OH-45205": {
@@ -3396,14 +3428,14 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "3000-Mapleleaf-Ave-Cincinnati-OH-45213": {
-  "arv": 308000,
-  "comps": 14,
-  "ppsf": 299,
-  "low": 125000,
+  "arv": 296000,
+  "comps": 16,
+  "ppsf": 287,
+  "low": 75000,
   "high": 378000,
   "top": [
    {
@@ -3432,12 +3464,12 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "2612-Kathleen-Ct-Cincinnati-OH-45239": {
-  "arv": 306000,
-  "comps": 26,
+  "arv": 304000,
+  "comps": 27,
   "ppsf": 148,
   "low": 90428,
   "high": 318000,
@@ -3468,7 +3500,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "2335-Wheeler-St-Cincinnati-OH-45219": {
@@ -3616,10 +3648,10 @@
   "found": true
  },
  "1216-Carson-Ave-Cincinnati-OH-45205": {
-  "arv": 11928000,
-  "comps": 48,
-  "ppsf": 7273,
-  "low": 40000,
+  "arv": 12129000,
+  "comps": 46,
+  "ppsf": 7396,
+  "low": 50000,
   "high": 10500000,
   "top": [
    {
@@ -3648,7 +3680,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "1179-Atwood-Ave-Cincinnati-OH-45224": {
@@ -3684,13 +3716,13 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "1317-W-North-Bend-Rd-Cincinnati-OH-45224": {
-  "arv": 323000,
-  "comps": 30,
-  "ppsf": 195,
+  "arv": 322000,
+  "comps": 31,
+  "ppsf": 194,
   "low": 90000,
   "high": 415000,
   "top": [
@@ -3703,29 +3735,29 @@
     "price": 415000
    },
    {
+    "parcel": "247-0003-0047-00",
+    "address": "1433 TEAKWOOD AVE",
+    "sqft": 1573,
+    "built": 1952,
+    "date": "12/02/2026",
+    "price": 351275
+   },
+   {
     "parcel": "247-0004-0263-00",
     "address": "1215 HOLLYWOOD AVE",
     "sqft": 1760,
     "built": 1959,
     "date": "08/04/2026",
     "price": 385000
-   },
-   {
-    "parcel": "247-0003-0078-00",
-    "address": "1346 WITTEKIND TE",
-    "sqft": 1295,
-    "built": 1950,
-    "date": "02/09/2026",
-    "price": 270000
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "1626-Rose-Pl-Cincinnati-OH-45237": {
-  "arv": 269000,
-  "comps": 24,
+  "arv": 270000,
+  "comps": 23,
   "ppsf": 151,
   "low": 62000,
   "high": 415000,
@@ -3756,13 +3788,13 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "153-Meridian-St-Cincinnati-OH-45233": {
-  "arv": 199000,
-  "comps": 14,
-  "ppsf": 193,
+  "arv": 194000,
+  "comps": 11,
+  "ppsf": 188,
   "low": 50000,
   "high": 10500000,
   "top": [
@@ -3775,30 +3807,30 @@
     "price": 10500000
    },
    {
-    "parcel": "164-0001-0153-00",
-    "address": "138 WHIPPLE ST",
-    "sqft": 960,
-    "built": 1928,
-    "date": "11/21/2025",
-    "price": 220000
-   },
-   {
     "parcel": "164-0004-0032-00",
     "address": "120 MERIDIAN ST",
     "sqft": 1080,
     "built": 1898,
     "date": "09/09/2026",
     "price": 220000
+   },
+   {
+    "parcel": "164-0004-0031-00",
+    "address": "124 MERIDIAN ST",
+    "sqft": 960,
+    "built": 1893,
+    "date": "05/13/2026",
+    "price": 190000
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "1217-Groesbeck-Rd-Cincinnati-OH-45224": {
-  "arv": 211000,
-  "comps": 22,
-  "ppsf": 170,
+  "arv": 214000,
+  "comps": 24,
+  "ppsf": 172,
   "low": 50000,
   "high": 10500000,
   "top": [
@@ -3828,13 +3860,13 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "2307-Vine-St-Cincinnati-OH-45219": {
-  "arv": 303000,
+  "arv": 324000,
   "comps": 11,
-  "ppsf": 137,
+  "ppsf": 146,
   "low": 84500,
   "high": 325000,
   "top": [
@@ -3855,16 +3887,16 @@
     "price": 325000
    },
    {
-    "parcel": "095-0002-0175-00",
-    "address": "221 EMMING ST",
-    "sqft": 1832,
-    "built": 1916,
-    "date": "12/12/2025",
-    "price": 272000
+    "parcel": "094-0006-0263-00",
+    "address": "210 DORSEY ST",
+    "sqft": 1885,
+    "built": 1885,
+    "date": "11/17/2026",
+    "price": 315000
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "6905-Palmetto-St-Cincinnati-OH-45227": {
@@ -3936,7 +3968,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "1263-W-Galbraith-Rd-Cincinnati-OH-45231": {
@@ -3976,10 +4008,10 @@
   "found": true
  },
  "523-York-St-Cincinnati-OH-45214": {
-  "arv": 558000,
-  "comps": 4,
+  "arv": 557000,
+  "comps": 5,
   "ppsf": 162,
-  "low": 420000,
+  "low": 383000,
   "high": 650000,
   "top": [
    {
@@ -4008,7 +4040,7 @@
    }
   ],
   "radiusFt": 5280,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "6014-Bramble-Ave-Cincinnati-OH-45227": {
@@ -4080,7 +4112,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "1063-Winfield-Ave-Cincinnati-OH-45205": {
@@ -4152,7 +4184,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "737-Hawthorne-Ave-Cincinnati-OH-45205": {
@@ -4188,13 +4220,13 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "608-Orient-Ave-Cincinnati-OH-45232": {
-  "arv": 180000,
-  "comps": 8,
-  "ppsf": 149,
+  "arv": 176000,
+  "comps": 9,
+  "ppsf": 146,
   "low": 43100,
   "high": 200000,
   "top": [
@@ -4224,7 +4256,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "414-Ada-St-Cincinnati-OH-45219": {
@@ -4336,20 +4368,12 @@
   "found": true
  },
  "3058-Penrose-Pl-Cincinnati-OH-45211": {
-  "arv": 299000,
+  "arv": 297000,
   "comps": 47,
-  "ppsf": 182,
+  "ppsf": 180,
   "low": 75000,
   "high": 434000,
   "top": [
-   {
-    "parcel": "210-0073-0078-00",
-    "address": "3040 DAYTONA AVE",
-    "sqft": 1506,
-    "built": 1916,
-    "date": "12/05/2025",
-    "price": 318500
-   },
    {
     "parcel": "208-0056-0174-00",
     "address": "3230 EPWORTH AVE",
@@ -4365,10 +4389,18 @@
     "built": 1926,
     "date": "06/25/2026",
     "price": 265000
+   },
+   {
+    "parcel": "211-0070-0080-00",
+    "address": "3127 PENROSE PL",
+    "sqft": 1591,
+    "built": 1924,
+    "date": "03/26/2026",
+    "price": 325000
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "1694-Ashbrook-Dr-Cincinnati-OH-45238": {
@@ -4481,7 +4513,7 @@
  },
  "660-Steiner-Ave-Cincinnati-OH-45204": {
   "arv": 194000,
-  "comps": 7,
+  "comps": 6,
   "ppsf": 170,
   "low": 41500,
   "high": 10500000,
@@ -4512,7 +4544,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "1875-Knox-St-Cincinnati-OH-45214": {
@@ -4552,9 +4584,9 @@
   "found": true
  },
  "4370-St-Lawrence-Ave-Cincinnati-OH-45205": {
-  "arv": 195000,
-  "comps": 9,
-  "ppsf": 100,
+  "arv": 192000,
+  "comps": 10,
+  "ppsf": 99,
   "low": 75000,
   "high": 260000,
   "top": [
@@ -4584,12 +4616,12 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "1623-Jonathan-Ave-Cincinnati-OH-45207": {
   "arv": 239000,
-  "comps": 27,
+  "comps": 28,
   "ppsf": 167,
   "low": 65000,
   "high": 370000,
@@ -4620,7 +4652,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "3420-Lumardo-Ave-Cincinnati-OH-45238": {
@@ -4948,9 +4980,9 @@
   "found": true
  },
  "38-E-Clifton-Ave-Cincinnati-OH-45202": {
-  "arv": 764000,
-  "comps": 3,
-  "ppsf": 621,
+  "arv": 505000,
+  "comps": 4,
+  "ppsf": 411,
   "low": 200000,
   "high": 1500000,
   "top": [
@@ -4971,16 +5003,16 @@
     "price": 320000
    },
    {
-    "parcel": "095-0002-0107-00",
-    "address": "245 KLOTTER AVE",
-    "sqft": 1520,
-    "built": 1905,
-    "date": "09/03/2026",
+    "parcel": "096-0002-0141-00",
+    "address": "2229 STRATFORD AVE",
+    "sqft": 1462,
+    "built": 1885,
+    "date": "11/13/2026",
     "price": 200000
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "4719-Ward-St-Cincinnati-OH-45227": {
@@ -5088,13 +5120,13 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "6101-Capri-Dr-Cincinnati-OH-45224": {
-  "arv": 335000,
-  "comps": 20,
-  "ppsf": 183,
+  "arv": 337000,
+  "comps": 21,
+  "ppsf": 184,
   "low": 105000,
   "high": 354000,
   "top": [
@@ -5115,23 +5147,23 @@
     "price": 250000
    },
    {
-    "parcel": "237-0001-0184-00",
-    "address": "6045 TAHITI DR",
-    "sqft": 1377,
-    "built": 1959,
-    "date": "06/30/2026",
-    "price": 255500
+    "parcel": "590-0210-0126-00",
+    "address": "6541 GREENFIELD DR",
+    "sqft": 1595,
+    "built": 1952,
+    "date": "12/03/2026",
+    "price": 297900
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "5645-Colerain-Ave-Cincinnati-OH-45239": {
-  "arv": 277000,
-  "comps": 6,
+  "arv": 279000,
+  "comps": 3,
   "ppsf": 127,
-  "low": 175000,
+  "low": 154035,
   "high": 291000,
   "top": [
    {
@@ -5151,16 +5183,16 @@
     "price": 291000
    },
    {
-    "parcel": "550-0011-0106-00",
-    "address": "2897 BLUE ROCK RD",
-    "sqft": 2184,
-    "built": 1955,
-    "date": "02/27/2026",
-    "price": 275000
+    "parcel": "550-0011-0124-00",
+    "address": "2854 ROBERS AVE",
+    "sqft": 2571,
+    "built": 1952,
+    "date": "12/02/2026",
+    "price": 154035
    }
   ],
-  "radiusFt": 5280,
-  "checked": "2026-11-14",
+  "radiusFt": 2640,
+  "checked": "2026-12-15",
   "found": true
  },
  "4368-Eastern-Ave-Cincinnati-OH-45226": {
@@ -5168,9 +5200,9 @@
   "found": false
  },
  "4526-Clearview-Ave-Cincinnati-OH-45205": {
-  "arv": 214000,
-  "comps": 11,
-  "ppsf": 103,
+  "arv": 211000,
+  "comps": 12,
+  "ppsf": 102,
   "low": 65000,
   "high": 285000,
   "top": [
@@ -5200,7 +5232,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "2536-Bracebridge-Dr-Cincinnati-OH-45231": {
@@ -5240,10 +5272,10 @@
   "found": true
  },
  "329-Stanley-Ave-Cincinnati-OH-45226": {
-  "arv": 419000,
+  "arv": 409000,
   "comps": 23,
-  "ppsf": 285,
-  "low": 145000,
+  "ppsf": 278,
+  "low": 135000,
   "high": 495000,
   "top": [
    {
@@ -5272,13 +5304,13 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "1633-First-Ave-Cincinnati-OH-45205": {
-  "arv": 9311000,
-  "comps": 54,
-  "ppsf": 8366,
+  "arv": 9503000,
+  "comps": 48,
+  "ppsf": 8538,
   "low": 56000,
   "high": 10500000,
   "top": [
@@ -5308,7 +5340,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "735-State-Ave-Cincinnati-OH-45204": {
@@ -5344,13 +5376,13 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "1150-Anderson-Ferry-Rd-Cincinnati-OH-45238": {
-  "arv": 242000,
-  "comps": 37,
-  "ppsf": 210,
+  "arv": 241000,
+  "comps": 34,
+  "ppsf": 209,
   "low": 87500,
   "high": 287500,
   "top": [
@@ -5363,32 +5395,32 @@
     "price": 250000
    },
    {
-    "parcel": "540-0060-0260-00",
-    "address": "5435 LARIAT DR",
-    "sqft": 1026,
-    "built": 1961,
-    "date": "11/24/2025",
-    "price": 260000
-   },
-   {
     "parcel": "540-0050-0258-00",
     "address": "5153 DRESDEN CT",
     "sqft": 1068,
     "built": 1972,
     "date": "11/09/2026",
     "price": 268800
+   },
+   {
+    "parcel": "540-0060-0315-00",
+    "address": "5443 CLEANDER DR",
+    "sqft": 1026,
+    "built": 1961,
+    "date": "07/16/2026",
+    "price": 250000
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "5287-Highview-Dr-Cincinnati-OH-45238": {
-  "arv": 267000,
-  "comps": 48,
-  "ppsf": 176,
-  "low": 120000,
-  "high": 350000,
+  "arv": 257000,
+  "comps": 42,
+  "ppsf": 170,
+  "low": 110082,
+  "high": 299900,
   "top": [
    {
     "parcel": "540-0050-0258-00",
@@ -5399,30 +5431,30 @@
     "price": 268800
    },
    {
-    "parcel": "540-0051-0651-00",
-    "address": "5226 LOCUST AVE",
-    "sqft": 1516,
-    "built": 1999,
-    "date": "11/14/2025",
-    "price": 350000
-   },
-   {
     "parcel": "540-0060-0140-00",
     "address": "5328 CLEANDER DR",
     "sqft": 1260,
     "built": 1958,
     "date": "07/20/2026",
     "price": 276000
+   },
+   {
+    "parcel": "540-0051-0601-00",
+    "address": "1051 ALCLIFF LN",
+    "sqft": 1204,
+    "built": 1969,
+    "date": "05/26/2026",
+    "price": 250000
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "3168-Queen-City-Ave-Cincinnati-OH-45238": {
-  "arv": 222000,
-  "comps": 23,
-  "ppsf": 205,
+  "arv": 219000,
+  "comps": 25,
+  "ppsf": 203,
   "low": 90000,
   "high": 325000,
   "top": [
@@ -5452,12 +5484,12 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "620-Riddle-Rd-Cincinnati-OH-45220": {
   "arv": 266000,
-  "comps": 4,
+  "comps": 3,
   "ppsf": 162,
   "low": 120070,
   "high": 315000,
@@ -5488,13 +5520,13 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "118-Winkler-St-Cincinnati-OH-45219": {
-  "arv": 387000,
-  "comps": 11,
-  "ppsf": 302,
+  "arv": 412000,
+  "comps": 12,
+  "ppsf": 322,
   "low": 82500,
   "high": 500000,
   "top": [
@@ -5524,7 +5556,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "518-Linden-St-Cincinnati-OH-45216": {
@@ -5564,9 +5596,9 @@
   "found": true
  },
  "2829-Marshall-Ave-Cincinnati-OH-45225": {
-  "arv": 441000,
-  "comps": 4,
-  "ppsf": 170,
+  "arv": 455000,
+  "comps": 3,
+  "ppsf": 175,
   "low": 315000,
   "high": 480000,
   "top": [
@@ -5596,14 +5628,14 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "319-Stites-Ave-Cincinnati-OH-45226": {
-  "arv": 385000,
+  "arv": 376000,
   "comps": 18,
-  "ppsf": 248,
-  "low": 145000,
+  "ppsf": 242,
+  "low": 135000,
   "high": 600000,
   "top": [
    {
@@ -5623,16 +5655,16 @@
     "price": 600000
    },
    {
-    "parcel": "027-0006-0099-00",
-    "address": "251 MCCULLOUGH ST",
-    "sqft": 1728,
-    "built": 1905,
-    "date": "12/02/2025",
-    "price": 484900
+    "parcel": "026-0001-0092-00",
+    "address": "531 HOGE ST",
+    "sqft": 1680,
+    "built": 2000,
+    "date": "05/27/2026",
+    "price": 435000
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "6605-Windward-St-Cincinnati-OH-45227": {
@@ -5816,9 +5848,9 @@
   "found": true
  },
  "395-Elberon-Ave-Cincinnati-OH-45205": {
-  "arv": 190000,
-  "comps": 19,
-  "ppsf": 159,
+  "arv": 185000,
+  "comps": 17,
+  "ppsf": 155,
   "low": 30400,
   "high": 10500000,
   "top": [
@@ -5848,7 +5880,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "1020-Parkson-Pl-Cincinnati-OH-45204": {
@@ -5888,11 +5920,11 @@
   "found": true
  },
  "1321-Bursal-Ave-Cincinnati-OH-45230": {
-  "arv": 303000,
-  "comps": 48,
-  "ppsf": 231,
-  "low": 110000,
-  "high": 374900,
+  "arv": 306000,
+  "comps": 47,
+  "ppsf": 234,
+  "low": 144200,
+  "high": 360000,
   "top": [
    {
     "parcel": "002-0008-0048-00",
@@ -5920,7 +5952,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "6921-Windward-St-Cincinnati-OH-45227": {
@@ -6032,9 +6064,9 @@
   "found": true
  },
  "3311-Augusta-Ave-Cincinnati-OH-45211": {
-  "arv": 404000,
+  "arv": 394000,
   "comps": 6,
-  "ppsf": 162,
+  "ppsf": 158,
   "low": 59000,
   "high": 325000,
   "top": [
@@ -6055,22 +6087,22 @@
     "price": 287000
    },
    {
-    "parcel": "210-0078-0080-00",
-    "address": "3732 HIGH POINT AVE",
-    "sqft": 1814,
-    "built": 1906,
-    "date": "11/20/2025",
-    "price": 285700
+    "parcel": "550-0061-0341-00",
+    "address": "4175 BOUDINOT AVE",
+    "sqft": 1808,
+    "built": 1976,
+    "date": "05/01/2026",
+    "price": 257300
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "1773-Denham-St-Cincinnati-OH-45225": {
-  "arv": 105000,
-  "comps": 19,
-  "ppsf": 72,
+  "arv": 104000,
+  "comps": 20,
+  "ppsf": 71,
   "low": 34500,
   "high": 203900,
   "top": [
@@ -6100,7 +6132,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "6522-Palmetto-St-Cincinnati-OH-45227": {
@@ -6176,9 +6208,9 @@
   "found": true
  },
  "3236-Vittmer-Ave-Cincinnati-OH-45238": {
-  "arv": 243000,
-  "comps": 38,
-  "ppsf": 200,
+  "arv": 240000,
+  "comps": 41,
+  "ppsf": 198,
   "low": 70000,
   "high": 325000,
   "top": [
@@ -6208,24 +6240,16 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "4603-W-Mitchell-Ave-Cincinnati-OH-45232": {
-  "arv": 228000,
-  "comps": 13,
-  "ppsf": 146,
+  "arv": 222000,
+  "comps": 14,
+  "ppsf": 142,
   "low": 90000,
-  "high": 287000,
+  "high": 257000,
   "top": [
-   {
-    "parcel": "219-0053-0009-00",
-    "address": "4528 CIRCLE AVE",
-    "sqft": 1620,
-    "built": 1912,
-    "date": "11/21/2025",
-    "price": 287000
-   },
    {
     "parcel": "219-0051-0081-00",
     "address": "717 HAND AVE",
@@ -6241,10 +6265,18 @@
     "built": 1927,
     "date": "11/05/2026",
     "price": 192000
+   },
+   {
+    "parcel": "220-0056-0040-00",
+    "address": "527 FLATT TE",
+    "sqft": 1760,
+    "built": 1930,
+    "date": "11/16/2026",
+    "price": 257000
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "5866-Kennedy-Ave-Cincinnati-OH-45213": {
@@ -6284,9 +6316,9 @@
   "found": true
  },
  "1635-Hoffner-St-Cincinnati-OH-45223": {
-  "arv": 425000,
-  "comps": 38,
-  "ppsf": 207,
+  "arv": 428000,
+  "comps": 37,
+  "ppsf": 209,
   "low": 40000,
   "high": 474000,
   "top": [
@@ -6316,13 +6348,13 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "735-Elberon-Ave-Cincinnati-OH-45205": {
-  "arv": 179000,
-  "comps": 16,
-  "ppsf": 92,
+  "arv": 194000,
+  "comps": 15,
+  "ppsf": 99,
   "low": 32000,
   "high": 10500000,
   "top": [
@@ -6352,7 +6384,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "939-Venetian-Ter-Cincinnati-OH-45224": {
@@ -6392,8 +6424,8 @@
   "found": true
  },
  "3144-Durrell-Ave-Cincinnati-OH-45207": {
-  "arv": 352000,
-  "comps": 31,
+  "arv": 353000,
+  "comps": 30,
   "ppsf": 211,
   "low": 65000,
   "high": 10500000,
@@ -6424,7 +6456,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "4767-Highridge-Ave-Cincinnati-OH-45238": {
@@ -6640,7 +6672,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "2539-Ingleside-Ave-Cincinnati-OH-45206": {
@@ -6676,11 +6708,11 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "7169-Reading-Rd-Cincinnati-OH-45237": {
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": false
  },
  "4211-Kirby-Ave-Cincinnati-OH-45223": {
@@ -6721,7 +6753,7 @@
  },
  "1091-Elda-Ln-Cincinnati-OH-45224": {
   "arv": 356000,
-  "comps": 19,
+  "comps": 20,
   "ppsf": 183,
   "low": 90000,
   "high": 449900,
@@ -6752,24 +6784,16 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "1787-Townsend-St-Cincinnati-OH-45223": {
-  "arv": 252000,
+  "arv": 248000,
   "comps": 22,
-  "ppsf": 189,
+  "ppsf": 186,
   "low": 45000,
-  "high": 368000,
+  "high": 357000,
   "top": [
-   {
-    "parcel": "195-0028-0259-00",
-    "address": "4128 LAKEMAN ST",
-    "sqft": 1357,
-    "built": 1865,
-    "date": "11/18/2025",
-    "price": 368000
-   },
    {
     "parcel": "194-0011-0209-00",
     "address": "3910 CHERRY ST",
@@ -6785,10 +6809,18 @@
     "built": 1895,
     "date": "04/14/2026",
     "price": 299000
+   },
+   {
+    "parcel": "195-0028-0104-00",
+    "address": "4169 WITLER ST",
+    "sqft": 1712,
+    "built": 1910,
+    "date": "01/07/2026",
+    "price": 357000
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "1635-Tuxworth-Ave-Cincinnati-OH-45238": {
@@ -6828,9 +6860,9 @@
   "found": true
  },
  "758-Straight-St-Cincinnati-OH-45214": {
-  "arv": 341000,
-  "comps": 19,
-  "ppsf": 163,
+  "arv": 344000,
+  "comps": 18,
+  "ppsf": 165,
   "low": 72500,
   "high": 420000,
   "top": [
@@ -6851,16 +6883,16 @@
     "price": 420000
    },
    {
-    "parcel": "100-0001-0135-00",
-    "address": "2311 STRATFORD AVE",
-    "sqft": 1615,
-    "built": 1912,
-    "date": "01/23/2026",
-    "price": 297500
+    "parcel": "098-0006-0043-00",
+    "address": "413 SOUTHVIEW AVE",
+    "sqft": 1656,
+    "built": 1900,
+    "date": "11/20/2026",
+    "price": 312500
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "3519-Wabash-Ave-Cincinnati-OH-45207": {
@@ -6896,7 +6928,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "6826-Parkland-Ave-Cincinnati-OH-45233": {
@@ -6932,7 +6964,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "2865-Lafeuille-Ave-Cincinnati-OH-45211": {
@@ -6972,10 +7004,10 @@
   "found": true
  },
  "3566-Vine-St-Cincinnati-OH-45220": {
-  "arv": 290000,
-  "comps": 11,
-  "ppsf": 184,
-  "low": 60000,
+  "arv": 286000,
+  "comps": 12,
+  "ppsf": 182,
+  "low": 52980,
   "high": 377000,
   "top": [
    {
@@ -7004,13 +7036,13 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "6129-Cary-Ave-Cincinnati-OH-45224": {
-  "arv": 309000,
+  "arv": 303000,
   "comps": 39,
-  "ppsf": 197,
+  "ppsf": 193,
   "low": 102000,
   "high": 415000,
   "top": [
@@ -7040,13 +7072,13 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "2200-W-Clifton-Ave-Cincinnati-OH-45219": {
-  "arv": 306000,
-  "comps": 24,
-  "ppsf": 185,
+  "arv": 307000,
+  "comps": 22,
+  "ppsf": 186,
   "low": 57500,
   "high": 377000,
   "top": [
@@ -7076,13 +7108,13 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "5925-Glenway-Ave-Cincinnati-OH-45238": {
-  "arv": 225000,
-  "comps": 34,
-  "ppsf": 200,
+  "arv": 221000,
+  "comps": 36,
+  "ppsf": 197,
   "low": 70000,
   "high": 280000,
   "top": [
@@ -7112,14 +7144,14 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "6215-Manuel-St-Cincinnati-OH-45227": {
-  "arv": 296000,
-  "comps": 33,
-  "ppsf": 238,
-  "low": 80000,
+  "arv": 302000,
+  "comps": 30,
+  "ppsf": 243,
+  "low": 72432,
   "high": 499900,
   "top": [
    {
@@ -7148,14 +7180,14 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "3315-Bevis-Ave-Cincinnati-OH-45207": {
-  "arv": 316000,
-  "comps": 44,
-  "ppsf": 200,
-  "low": 70590,
+  "arv": 310000,
+  "comps": 41,
+  "ppsf": 196,
+  "low": 70000,
   "high": 487000,
   "top": [
    {
@@ -7184,7 +7216,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "1946-Hewitt-Ave-Cincinnati-OH-45207": {
@@ -7224,9 +7256,9 @@
   "found": true
  },
  "4851-Paddock-Rd-Cincinnati-OH-45237": {
-  "arv": 273000,
-  "comps": 17,
-  "ppsf": 134,
+  "arv": 270000,
+  "comps": 18,
+  "ppsf": 133,
   "low": 62000,
   "high": 324000,
   "top": [
@@ -7256,13 +7288,13 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "3133-Harvard-Ave-Cincinnati-OH-45207": {
-  "arv": 332000,
-  "comps": 28,
-  "ppsf": 210,
+  "arv": 333000,
+  "comps": 26,
+  "ppsf": 211,
   "low": 65000,
   "high": 485000,
   "top": [
@@ -7292,7 +7324,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "2213-Victor-St-Cincinnati-OH-45219": {
@@ -7335,8 +7367,8 @@
   "arv": 428000,
   "comps": 28,
   "ppsf": 262,
-  "low": 110500,
-  "high": 520000,
+  "low": 116300,
+  "high": 500000,
   "top": [
    {
     "parcel": "121-0001-0352-00",
@@ -7347,30 +7379,30 @@
     "price": 378000
    },
    {
-    "parcel": "121-0001-0223-00",
-    "address": "5759 DOERGER LN",
-    "sqft": 1724,
-    "built": 1927,
-    "date": "11/26/2025",
-    "price": 520000
-   },
-   {
     "parcel": "121-0001-0167-00",
     "address": "5827 LESTER RD",
     "sqft": 1545,
     "built": 1927,
     "date": "02/03/2026",
     "price": 450000
+   },
+   {
+    "parcel": "121-0001-0039-00",
+    "address": "2728 SILVERLEAF AVE",
+    "sqft": 1277,
+    "built": 1915,
+    "date": "10/22/2026",
+    "price": 360000
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "6372-Savannah-Ave-Cincinnati-OH-45224": {
-  "arv": 250000,
-  "comps": 64,
-  "ppsf": 176,
+  "arv": 248000,
+  "comps": 62,
+  "ppsf": 174,
   "low": 50000,
   "high": 10500000,
   "top": [
@@ -7400,13 +7432,13 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "2668-Queen-City-Ave-Cincinnati-OH-45238": {
-  "arv": 210000,
-  "comps": 15,
-  "ppsf": 181,
+  "arv": 209000,
+  "comps": 16,
+  "ppsf": 180,
   "low": 68500,
   "high": 285500,
   "top": [
@@ -7436,7 +7468,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "6801-Home-City-Ave-Cincinnati-OH-45233": {
@@ -7444,7 +7476,7 @@
   "comps": 13,
   "ppsf": 178,
   "low": 84000,
-  "high": 358000,
+  "high": 334412,
   "top": [
    {
     "parcel": "166-0002-0038-00",
@@ -7472,13 +7504,13 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "2640-Gehrum-Ln-Cincinnati-OH-45238": {
-  "arv": 295000,
-  "comps": 15,
-  "ppsf": 188,
+  "arv": 288000,
+  "comps": 17,
+  "ppsf": 184,
   "low": 68500,
   "high": 355000,
   "top": [
@@ -7508,13 +7540,13 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "1222-Sunset-Ave-Cincinnati-OH-45205": {
-  "arv": 251000,
-  "comps": 43,
-  "ppsf": 157,
+  "arv": 265000,
+  "comps": 41,
+  "ppsf": 166,
   "low": 50000,
   "high": 10500000,
   "top": [
@@ -7544,7 +7576,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "2885-West-Tower-Ave-Cincinnati-OH-45238": {
@@ -7584,10 +7616,10 @@
   "found": true
  },
  "2326-Gladstone-Ave-Cincinnati-OH-45202": {
-  "arv": 294000,
-  "comps": 4,
-  "ppsf": 270,
-  "low": 303000,
+  "arv": 288000,
+  "comps": 5,
+  "ppsf": 264,
+  "low": 253000,
   "high": 325000,
   "top": [
    {
@@ -7616,12 +7648,12 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "3580-Bogart-Ave-Cincinnati-OH-45229": {
-  "arv": 338000,
-  "comps": 16,
+  "arv": 340000,
+  "comps": 15,
   "ppsf": 100,
   "low": 80000,
   "high": 390000,
@@ -7652,7 +7684,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "1716-Carrahen-Ave-Cincinnati-OH-45237": {
@@ -7908,9 +7940,9 @@
   "found": true
  },
  "1910-Andina-Ave-Cincinnati-OH-45237": {
-  "arv": 263000,
-  "comps": 51,
-  "ppsf": 154,
+  "arv": 258000,
+  "comps": 53,
+  "ppsf": 152,
   "low": 34500,
   "high": 520000,
   "top": [
@@ -7940,7 +7972,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "2742-Montana-Ave-Cincinnati-OH-45211": {
@@ -8012,7 +8044,7 @@
    }
   ],
   "radiusFt": 5280,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "1103-Sunnyslope-Dr-Cincinnati-OH-45229": {
@@ -8052,9 +8084,9 @@
   "found": true
  },
  "548-Carplin-Pl-Cincinnati-OH-45229": {
-  "arv": 268000,
-  "comps": 7,
-  "ppsf": 86,
+  "arv": 276000,
+  "comps": 6,
+  "ppsf": 88,
   "low": 93000,
   "high": 372000,
   "top": [
@@ -8067,12 +8099,12 @@
     "price": 372000
    },
    {
-    "parcel": "107-0010-0074-00",
-    "address": "844 WINDHAM AVE",
-    "sqft": 2487,
-    "built": 1910,
-    "date": "12/03/2025",
-    "price": 241000
+    "parcel": "106-0003-0118-00",
+    "address": "589 BLAIR AVE",
+    "sqft": 3186,
+    "built": 1926,
+    "date": "12/08/2026",
+    "price": 295000
    },
    {
     "parcel": "065-0002-0135-00",
@@ -8084,13 +8116,13 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "127-W-Sixty-Fourth-St-Cincinnati-OH-45216": {
-  "arv": 245000,
-  "comps": 21,
-  "ppsf": 125,
+  "arv": 260000,
+  "comps": 23,
+  "ppsf": 132,
   "low": 40000,
   "high": 10500000,
   "top": [
@@ -8120,14 +8152,14 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "294-Avalon-St-Cincinnati-OH-45216": {
-  "arv": 288000,
-  "comps": 12,
-  "ppsf": 165,
-  "low": 105000,
+  "arv": 272000,
+  "comps": 13,
+  "ppsf": 156,
+  "low": 86500,
   "high": 10500000,
   "top": [
    {
@@ -8156,13 +8188,13 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "4270-Colerain-Ave-Cincinnati-OH-45223": {
-  "arv": 376000,
-  "comps": 29,
-  "ppsf": 222,
+  "arv": 374000,
+  "comps": 26,
+  "ppsf": 221,
   "low": 50000,
   "high": 10500000,
   "top": [
@@ -8183,16 +8215,16 @@
     "price": 10500000
    },
    {
-    "parcel": "195-0028-0259-00",
-    "address": "4128 LAKEMAN ST",
-    "sqft": 1357,
-    "built": 1865,
-    "date": "11/18/2025",
-    "price": 368000
+    "parcel": "195-0028-0272-00",
+    "address": "1749 JESTER ST",
+    "sqft": 1565,
+    "built": 1902,
+    "date": "02/09/2026",
+    "price": 397000
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "3156-Montana-Ave-Cincinnati-OH-45211": {
@@ -8228,14 +8260,14 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "3622-Laclede-Ave-Cincinnati-OH-45205": {
   "arv": 11612000,
   "comps": 52,
   "ppsf": 7463,
-  "low": 40000,
+  "low": 50000,
   "high": 10500000,
   "top": [
    {
@@ -8264,7 +8296,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "3230-Day-Ct-Cincinnati-OH-45238": {
@@ -8376,9 +8408,9 @@
   "found": true
  },
  "2957-Massachusetts-Ave-Cincinnati-OH-45225": {
-  "arv": 396000,
-  "comps": 3,
-  "ppsf": 156,
+  "arv": 417000,
+  "comps": 7,
+  "ppsf": 164,
   "low": 114817,
   "high": 480000,
   "top": [
@@ -8391,24 +8423,24 @@
     "price": 480000
    },
    {
-    "parcel": "101-0005-0005-00",
-    "address": "2966 DECKEBACH AVE",
-    "sqft": 2768,
-    "built": 1929,
-    "date": "12/08/2025",
-    "price": 345000
+    "parcel": "097-0001-0147-00",
+    "address": "614 KLOTTER AVE",
+    "sqft": 2289,
+    "built": 1887,
+    "date": "06/26/2026",
+    "price": 375500
    },
    {
-    "parcel": "189-0023-0057-00",
-    "address": "3078 SIDNEY AVE",
-    "sqft": 2792,
-    "built": 1895,
-    "date": "10/23/2026",
-    "price": 114817
+    "parcel": "100-0001-0102-00",
+    "address": "2373 STRATFORD AVE",
+    "sqft": 1982,
+    "built": 1915,
+    "date": "05/15/2026",
+    "price": 325000
    }
   ],
-  "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "radiusFt": 5280,
+  "checked": "2026-12-15",
   "found": true
  },
  "7844-Monterey-Ave-Cincinnati-OH-45236": {
@@ -8484,9 +8516,9 @@
   "found": true
  },
  "3317-Hildreth-Ave-Cincinnati-OH-45211": {
-  "arv": 266000,
-  "comps": 55,
-  "ppsf": 163,
+  "arv": 264000,
+  "comps": 59,
+  "ppsf": 162,
   "low": 85000,
   "high": 300000,
   "top": [
@@ -8516,12 +8548,12 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "2949-Mignon-Ave-Cincinnati-OH-45211": {
   "arv": 284000,
-  "comps": 37,
+  "comps": 35,
   "ppsf": 182,
   "low": 75000,
   "high": 377000,
@@ -8543,33 +8575,25 @@
     "price": 249900
    },
    {
-    "parcel": "210-0073-0078-00",
-    "address": "3040 DAYTONA AVE",
-    "sqft": 1506,
-    "built": 1916,
-    "date": "12/05/2025",
-    "price": 318500
+    "parcel": "208-0057-0060-00",
+    "address": "3140 EPWORTH AVE",
+    "sqft": 1552,
+    "built": 1930,
+    "date": "01/16/2026",
+    "price": 315000
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "613-E-Epworth-Ave-Cincinnati-OH-45232": {
-  "arv": 224000,
-  "comps": 13,
-  "ppsf": 146,
+  "arv": 218000,
+  "comps": 14,
+  "ppsf": 142,
   "low": 90000,
-  "high": 287000,
+  "high": 257000,
   "top": [
-   {
-    "parcel": "219-0053-0009-00",
-    "address": "4528 CIRCLE AVE",
-    "sqft": 1620,
-    "built": 1912,
-    "date": "11/21/2025",
-    "price": 287000
-   },
    {
     "parcel": "219-0051-0081-00",
     "address": "717 HAND AVE",
@@ -8585,10 +8609,18 @@
     "built": 1927,
     "date": "11/05/2026",
     "price": 192000
+   },
+   {
+    "parcel": "220-0056-0040-00",
+    "address": "527 FLATT TE",
+    "sqft": 1760,
+    "built": 1930,
+    "date": "11/16/2026",
+    "price": 257000
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "1669-Rose-Pl-Cincinnati-OH-45237": {
@@ -8628,9 +8660,9 @@
   "found": true
  },
  "4127-Flower-Ave-Cincinnati-OH-45205": {
-  "arv": 244000,
-  "comps": 46,
-  "ppsf": 160,
+  "arv": 245000,
+  "comps": 48,
+  "ppsf": 161,
   "low": 50000,
   "high": 10500000,
   "top": [
@@ -8660,13 +8692,13 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "3135-Durrell-Ave-Cincinnati-OH-45207": {
-  "arv": 541000,
-  "comps": 17,
-  "ppsf": 189,
+  "arv": 548000,
+  "comps": 15,
+  "ppsf": 192,
   "low": 90000,
   "high": 656500,
   "top": [
@@ -8696,7 +8728,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "6212-Desmond-St-Cincinnati-OH-45227": {
@@ -8732,7 +8764,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "1001-Fisk-Ave-Cincinnati-OH-45205": {
@@ -8840,15 +8872,15 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "1030-Schiff-Ave-Cincinnati-OH-45205": {
-  "arv": 243000,
-  "comps": 19,
-  "ppsf": 93,
+  "arv": 241000,
+  "comps": 14,
+  "ppsf": 92,
   "low": 75000,
-  "high": 295000,
+  "high": 285000,
   "top": [
    {
     "parcel": "179-0078-0187-00",
@@ -8876,7 +8908,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "234-Donahue-St-Cincinnati-OH-45219": {
@@ -8884,10 +8916,10 @@
   "found": false
  },
  "1274-Beech-Ave-Cincinnati-OH-45205": {
-  "arv": 11317000,
-  "comps": 36,
-  "ppsf": 5956,
-  "low": 40000,
+  "arv": 11505000,
+  "comps": 32,
+  "ppsf": 6055,
+  "low": 50000,
   "high": 10500000,
   "top": [
    {
@@ -8916,7 +8948,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "1611-Goodman-Ave-Cincinnati-OH-45239": {
@@ -8992,9 +9024,9 @@
   "found": true
  },
  "4330-Schulte-Dr-Cincinnati-OH-45205": {
-  "arv": 316000,
-  "comps": 24,
-  "ppsf": 150,
+  "arv": 323000,
+  "comps": 26,
+  "ppsf": 153,
   "low": 60000,
   "high": 400000,
   "top": [
@@ -9024,7 +9056,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "1504-Knowlton-St-Cincinnati-OH-45223": {
@@ -9132,7 +9164,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "2282-Baltimore-Ave-Cincinnati-OH-45225": {
@@ -9204,13 +9236,13 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "1166-Groesbeck-Rd-Cincinnati-OH-45224": {
-  "arv": 159000,
-  "comps": 16,
-  "ppsf": 187,
+  "arv": 162000,
+  "comps": 15,
+  "ppsf": 190,
   "low": 42500,
   "high": 225000,
   "top": [
@@ -9240,13 +9272,13 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "6021-Bramble-Ave-Cincinnati-OH-45227": {
-  "arv": 360000,
-  "comps": 58,
-  "ppsf": 264,
+  "arv": 361000,
+  "comps": 56,
+  "ppsf": 265,
   "low": 90625,
   "high": 510000,
   "top": [
@@ -9276,7 +9308,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "5441-Childs-Ave-Cincinnati-OH-45248": {
@@ -9424,9 +9456,9 @@
   "found": true
  },
  "3246-Boudinot-Ave-Cincinnati-OH-45211": {
-  "arv": 232000,
-  "comps": 41,
-  "ppsf": 189,
+  "arv": 231000,
+  "comps": 42,
+  "ppsf": 188,
   "low": 90000,
   "high": 325000,
   "top": [
@@ -9439,30 +9471,30 @@
     "price": 249900
    },
    {
-    "parcel": "210-0073-0078-00",
-    "address": "3040 DAYTONA AVE",
-    "sqft": 1506,
-    "built": 1916,
-    "date": "12/05/2025",
-    "price": 318500
-   },
-   {
     "parcel": "211-0068-0130-00",
     "address": "3115 PERSHING CT",
     "sqft": 1075,
     "built": 1948,
     "date": "10/15/2026",
     "price": 222900
+   },
+   {
+    "parcel": "212-0066-0065-00",
+    "address": "3356 DARTMOUTH DR",
+    "sqft": 1296,
+    "built": 1926,
+    "date": "06/25/2026",
+    "price": 265000
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "527-W-Sixty-third-St-Cincinnati-OH-45216": {
-  "arv": 161000,
+  "arv": 170000,
   "comps": 34,
-  "ppsf": 112,
+  "ppsf": 118,
   "low": 34000,
   "high": 10500000,
   "top": [
@@ -9492,13 +9524,13 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "2320-Victor-St-Cincinnati-OH-45219": {
-  "arv": 339000,
-  "comps": 28,
-  "ppsf": 190,
+  "arv": 349000,
+  "comps": 25,
+  "ppsf": 195,
   "low": 57500,
   "high": 389000,
   "top": [
@@ -9528,7 +9560,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "6507-Britton-Ave-Cincinnati-OH-45227": {
@@ -9564,7 +9596,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "845-Charlotte-St-Cincinnati-OH-45214": {
@@ -9600,7 +9632,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "170-Monitor-Ave-Cincinnati-OH-45233": {
@@ -9636,7 +9668,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "1538-Section-Rd-Cincinnati-OH-45237": {
@@ -9780,15 +9812,15 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "876-Hutchins-Ave-Cincinnati-OH-45229": {
-  "arv": 481000,
-  "comps": 8,
-  "ppsf": 147,
+  "arv": 584000,
+  "comps": 9,
+  "ppsf": 178,
   "low": 50000,
-  "high": 565000,
+  "high": 730000,
   "top": [
    {
     "parcel": "110-0002-0029-00",
@@ -9807,22 +9839,22 @@
     "price": 530000
    },
    {
-    "parcel": "110-0002-0036-00",
-    "address": "3852 DAKOTA AVE",
-    "sqft": 4128,
-    "built": 1906,
-    "date": "06/02/2026",
-    "price": 550000
+    "parcel": "110-0002-0033-00",
+    "address": "1008 MARION AVE",
+    "sqft": 4101,
+    "built": 1908,
+    "date": "11/16/2026",
+    "price": 730000
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "2314-Henrianne-Ct-Cincinnati-OH-45225": {
-  "arv": 164000,
-  "comps": 5,
-  "ppsf": 147,
+  "arv": 169000,
+  "comps": 4,
+  "ppsf": 151,
   "low": 56310,
   "high": 155000,
   "top": [
@@ -9852,7 +9884,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "4417-Colerain-Ave-Cincinnati-OH-45223": {
@@ -9892,9 +9924,9 @@
   "found": true
  },
  "1013-Rapid-Ave-Cincinnati-OH-45205": {
-  "arv": 165000,
-  "comps": 17,
-  "ppsf": 100,
+  "arv": 7485000,
+  "comps": 14,
+  "ppsf": 4520,
   "low": 41495,
   "high": 10500000,
   "top": [
@@ -9924,7 +9956,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "2031-Quebec-Rd-Cincinnati-OH-45214": {
@@ -10000,8 +10032,8 @@
   "found": true
  },
  "1423-Elkton-Pl-Cincinnati-OH-45224": {
-  "arv": 286000,
-  "comps": 36,
+  "arv": 285000,
+  "comps": 40,
   "ppsf": 197,
   "low": 90000,
   "high": 10500000,
@@ -10023,16 +10055,16 @@
     "price": 415000
    },
    {
-    "parcel": "247-0001-0133-00",
-    "address": "1581 WITTEKIND TE",
-    "sqft": 1504,
-    "built": 1928,
-    "date": "09/14/2026",
-    "price": 330000
+    "parcel": "247-0003-0047-00",
+    "address": "1433 TEAKWOOD AVE",
+    "sqft": 1573,
+    "built": 1952,
+    "date": "12/02/2026",
+    "price": 351275
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "6221-Bona-Vista-Pl-Cincinnati-OH-45213": {
@@ -10108,10 +10140,10 @@
   "found": true
  },
  "3531-Hudson-Ave-Cincinnati-OH-45207": {
-  "arv": 399000,
-  "comps": 15,
-  "ppsf": 141,
-  "low": 100000,
+  "arv": 403000,
+  "comps": 13,
+  "ppsf": 143,
+  "low": 50000,
   "high": 455000,
   "top": [
    {
@@ -10140,7 +10172,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "1634-Quebec-Rd-Cincinnati-OH-45205": {
@@ -10180,9 +10212,9 @@
   "found": true
  },
  "3272-Midden-Cir-Cincinnati-OH-45238": {
-  "arv": 275000,
-  "comps": 20,
-  "ppsf": 144,
+  "arv": 269000,
+  "comps": 21,
+  "ppsf": 141,
   "low": 110000,
   "high": 300000,
   "top": [
@@ -10212,7 +10244,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "2550-Riverside-Dr-Cincinnati-OH-45202": {
@@ -10252,9 +10284,9 @@
   "found": true
  },
  "6724-Hampton-Dr-Cincinnati-OH-45236": {
-  "arv": 482000,
-  "comps": 10,
-  "ppsf": 203,
+  "arv": 476000,
+  "comps": 12,
+  "ppsf": 201,
   "low": 199900,
   "high": 467000,
   "top": [
@@ -10284,14 +10316,14 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "3726-Brotherton-Rd-Cincinnati-OH-45209": {
-  "arv": 276000,
-  "comps": 7,
-  "ppsf": 464,
-  "low": 78000,
+  "arv": 313000,
+  "comps": 6,
+  "ppsf": 526,
+  "low": 125000,
   "high": 432750,
   "top": [
    {
@@ -10320,7 +10352,7 @@
    }
   ],
   "radiusFt": 5280,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "3835-Vine-St-Cincinnati-OH-45217": {
@@ -10360,9 +10392,9 @@
   "found": true
  },
  "614-Clemmer-Ave-Cincinnati-OH-45219": {
-  "arv": 259000,
-  "comps": 26,
-  "ppsf": 218,
+  "arv": 266000,
+  "comps": 22,
+  "ppsf": 223,
   "low": 68500,
   "high": 349000,
   "top": [
@@ -10392,7 +10424,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "1017-Underwood-Pl-Cincinnati-OH-45204": {
@@ -10504,10 +10536,10 @@
   "found": true
  },
  "1873-Kinney-Ave-Cincinnati-OH-45207": {
-  "arv": 359000,
-  "comps": 47,
+  "arv": 360000,
+  "comps": 44,
   "ppsf": 192,
-  "low": 83735,
+  "low": 70000,
   "high": 535000,
   "top": [
    {
@@ -10536,24 +10568,16 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "3227-Hildreth-Ave-Cincinnati-OH-45211": {
-  "arv": 327000,
-  "comps": 32,
-  "ppsf": 156,
+  "arv": 309000,
+  "comps": 33,
+  "ppsf": 147,
   "low": 90000,
   "high": 325000,
   "top": [
-   {
-    "parcel": "210-0073-0078-00",
-    "address": "3040 DAYTONA AVE",
-    "sqft": 1506,
-    "built": 1916,
-    "date": "12/05/2025",
-    "price": 318500
-   },
    {
     "parcel": "211-0070-0080-00",
     "address": "3127 PENROSE PL",
@@ -10569,16 +10593,24 @@
     "built": 1945,
     "date": "07/07/2026",
     "price": 300000
+   },
+   {
+    "parcel": "212-0065-0095-00",
+    "address": "3223 MANNING AVE",
+    "sqft": 1544,
+    "built": 1940,
+    "date": "04/15/2026",
+    "price": 263900
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "752-Considine-Ave-Cincinnati-OH-45205": {
-  "arv": 11110000,
-  "comps": 36,
-  "ppsf": 7196,
+  "arv": 11097000,
+  "comps": 37,
+  "ppsf": 7187,
   "low": 40000,
   "high": 10500000,
   "top": [
@@ -10608,13 +10640,13 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "3129-West-Tower-Ave-Cincinnati-OH-45238": {
-  "arv": 280000,
-  "comps": 23,
-  "ppsf": 161,
+  "arv": 281000,
+  "comps": 25,
+  "ppsf": 162,
   "low": 70000,
   "high": 297500,
   "top": [
@@ -10644,7 +10676,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "4034-Fawnhill-Ln-Cincinnati-OH-45205": {
@@ -10684,7 +10716,7 @@
   "found": true
  },
  "1491-Reid-Ave-Cincinnati-OH-45224": {
-  "arv": 258000,
+  "arv": 259000,
   "comps": 25,
   "ppsf": 207,
   "low": 50000,
@@ -10707,22 +10739,22 @@
     "price": 415000
    },
    {
-    "parcel": "247-0001-0133-00",
-    "address": "1581 WITTEKIND TE",
-    "sqft": 1504,
-    "built": 1928,
-    "date": "09/14/2026",
-    "price": 330000
+    "parcel": "247-0003-0047-00",
+    "address": "1433 TEAKWOOD AVE",
+    "sqft": 1573,
+    "built": 1952,
+    "date": "12/02/2026",
+    "price": 351275
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "3444-Locust-Ln-Cincinnati-OH-45238": {
-  "arv": 252000,
-  "comps": 35,
-  "ppsf": 186,
+  "arv": 249000,
+  "comps": 38,
+  "ppsf": 184,
   "low": 95000,
   "high": 315000,
   "top": [
@@ -10752,7 +10784,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "4740-Green-Glen-Ln-Cincinnati-OH-45238": {
@@ -10828,9 +10860,9 @@
   "found": true
  },
  "4420-Plainville-Rd-Cincinnati-OH-45227": {
-  "arv": 322000,
-  "comps": 63,
-  "ppsf": 266,
+  "arv": 324000,
+  "comps": 58,
+  "ppsf": 267,
   "low": 90625,
   "high": 515000,
   "top": [
@@ -10860,7 +10892,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "969-Mansion-Ave-Cincinnati-OH-45205": {
@@ -10932,12 +10964,12 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "3828-Llewellyn-Ave-Cincinnati-OH-45223": {
-  "arv": 462000,
-  "comps": 10,
+  "arv": 464000,
+  "comps": 9,
   "ppsf": 211,
   "low": 40000,
   "high": 456000,
@@ -10968,15 +11000,15 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "2631-Grover-Hill-Ave-Cincinnati-OH-45212": {
-  "arv": 397000,
+  "arv": 401000,
   "comps": 29,
-  "ppsf": 247,
-  "low": 110500,
-  "high": 520000,
+  "ppsf": 249,
+  "low": 116300,
+  "high": 500000,
   "top": [
    {
     "parcel": "121-0001-0352-00",
@@ -10987,24 +11019,24 @@
     "price": 378000
    },
    {
-    "parcel": "121-0001-0223-00",
-    "address": "5759 DOERGER LN",
-    "sqft": 1724,
-    "built": 1927,
-    "date": "11/26/2025",
-    "price": 520000
-   },
-   {
     "parcel": "651-0011-0317-00",
     "address": "2530 MOUNDVIEW DR",
     "sqft": 1587,
     "built": 1936,
     "date": "09/03/2026",
     "price": 470000
+   },
+   {
+    "parcel": "121-0001-0039-00",
+    "address": "2728 SILVERLEAF AVE",
+    "sqft": 1277,
+    "built": 1915,
+    "date": "10/22/2026",
+    "price": 360000
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "3337-Hewitt-Crescent-St-Cincinnati-OH-45207": {
@@ -11076,13 +11108,13 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "3604-June-St-Cincinnati-OH-45211": {
-  "arv": 206000,
-  "comps": 34,
-  "ppsf": 198,
+  "arv": 207000,
+  "comps": 36,
+  "ppsf": 199,
   "low": 78000,
   "high": 272000,
   "top": [
@@ -11103,16 +11135,16 @@
     "price": 190000
    },
    {
-    "parcel": "550-0120-0254-00",
-    "address": "4300 DALEHURST DR",
-    "sqft": 792,
-    "built": 1952,
-    "date": "11/21/2025",
-    "price": 175000
+    "parcel": "551-0009-0004-00",
+    "address": "3520 ROBB AVE",
+    "sqft": 1080,
+    "built": 1948,
+    "date": "11/18/2026",
+    "price": 240000
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "131-Brookhaven-Ave-Cincinnati-OH-45215": {
@@ -11184,13 +11216,13 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "1125-Olivia-Ln-Cincinnati-OH-45238": {
-  "arv": 229000,
-  "comps": 44,
-  "ppsf": 154,
+  "arv": 241000,
+  "comps": 40,
+  "ppsf": 162,
   "low": 55000,
   "high": 10500000,
   "top": [
@@ -11220,7 +11252,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "279-Helen-St-Cincinnati-OH-45219": {
@@ -11296,9 +11328,9 @@
   "found": true
  },
  "1421-Republic-St-Cincinnati-OH-45202": {
-  "arv": 395000,
-  "comps": 16,
-  "ppsf": 143,
+  "arv": 393000,
+  "comps": 17,
+  "ppsf": 142,
   "low": 30000,
   "high": 490000,
   "top": [
@@ -11328,7 +11360,7 @@
    }
   ],
   "radiusFt": 5280,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "2012-Hewitt-Ave-Cincinnati-OH-45207": {
@@ -11400,13 +11432,13 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "2935-Veazey-Ave-Cincinnati-OH-45238": {
-  "arv": 183000,
-  "comps": 9,
-  "ppsf": 198,
+  "arv": 174000,
+  "comps": 11,
+  "ppsf": 189,
   "low": 68500,
   "high": 243000,
   "top": [
@@ -11436,13 +11468,13 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "3533-Gamble-Ave-Cincinnati-OH-45211": {
   "arv": 276000,
-  "comps": 45,
-  "ppsf": 155,
+  "comps": 46,
+  "ppsf": 154,
   "low": 80000,
   "high": 290000,
   "top": [
@@ -11472,7 +11504,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "3217-W-Eighth-St-Cincinnati-OH-45205": {
@@ -11512,10 +11544,10 @@
   "found": true
  },
  "1103-Purcell-Ave-Cincinnati-OH-45205": {
-  "arv": 251000,
-  "comps": 13,
-  "ppsf": 120,
-  "low": 40000,
+  "arv": 277000,
+  "comps": 12,
+  "ppsf": 133,
+  "low": 46000,
   "high": 10500000,
   "top": [
    {
@@ -11544,7 +11576,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "118-Hunsford-St-Cincinnati-OH-45216": {
@@ -11620,13 +11652,13 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "2883-West-Tower-Ave-Cincinnati-OH-45238": {
-  "arv": 330000,
-  "comps": 22,
-  "ppsf": 183,
+  "arv": 328000,
+  "comps": 24,
+  "ppsf": 182,
   "low": 70000,
   "high": 355000,
   "top": [
@@ -11656,7 +11688,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "3040-Boudinot-Ave-Cincinnati-OH-45238": {
@@ -11732,10 +11764,10 @@
   "found": true
  },
  "240-Strader-Ave-Cincinnati-OH-45226": {
-  "arv": 406000,
-  "comps": 13,
-  "ppsf": 259,
-  "low": 145000,
+  "arv": 403000,
+  "comps": 14,
+  "ppsf": 257,
+  "low": 135000,
   "high": 645000,
   "top": [
    {
@@ -11764,7 +11796,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "3325-Ninann-Ct-Cincinnati-OH-45211": {
@@ -11800,7 +11832,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "3864-Odin-Ave-Cincinnati-OH-45213": {
@@ -11840,9 +11872,9 @@
   "found": true
  },
  "107-W-Sixty-Fifth-St-Cincinnati-OH-45216": {
-  "arv": 189000,
-  "comps": 36,
-  "ppsf": 121,
+  "arv": 194000,
+  "comps": 37,
+  "ppsf": 125,
   "low": 34000,
   "high": 10500000,
   "top": [
@@ -11872,12 +11904,12 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "4956-Shirley-Pl-Cincinnati-OH-45238": {
-  "arv": 219000,
-  "comps": 31,
+  "arv": 218000,
+  "comps": 32,
   "ppsf": 166,
   "low": 70000,
   "high": 297500,
@@ -11908,7 +11940,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "835-Blair-Ave-Cincinnati-OH-45229": {
@@ -11984,9 +12016,9 @@
   "found": true
  },
  "5608-Abbottsford-St-Cincinnati-OH-45212": {
-  "arv": 322000,
-  "comps": 35,
-  "ppsf": 249,
+  "arv": 326000,
+  "comps": 36,
+  "ppsf": 252,
   "low": 95000,
   "high": 416449,
   "top": [
@@ -12016,7 +12048,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "7011-Britton-Ave-Cincinnati-OH-45227": {
@@ -12024,9 +12056,9 @@
   "found": false
  },
  "5300-Ponderosa-Dr-Cincinnati-OH-45239": {
-  "arv": 337000,
-  "comps": 17,
-  "ppsf": 178,
+  "arv": 332000,
+  "comps": 18,
+  "ppsf": 175,
   "low": 149500,
   "high": 318000,
   "top": [
@@ -12056,7 +12088,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "6934-Britton-Ave-Cincinnati-OH-45227": {
@@ -12168,10 +12200,10 @@
   "found": true
  },
  "2647-Foran-Dr-Cincinnati-OH-45238": {
-  "arv": 259000,
-  "comps": 30,
-  "ppsf": 212,
-  "low": 110000,
+  "arv": 252000,
+  "comps": 34,
+  "ppsf": 207,
+  "low": 102100,
   "high": 315000,
   "top": [
    {
@@ -12200,13 +12232,13 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "3121-West-Tower-Ave-Cincinnati-OH-45238": {
-  "arv": 238000,
-  "comps": 31,
-  "ppsf": 193,
+  "arv": 235000,
+  "comps": 32,
+  "ppsf": 191,
   "low": 70000,
   "high": 325000,
   "top": [
@@ -12236,7 +12268,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "2826-Werk-Rd-Cincinnati-OH-45211": {
@@ -12312,9 +12344,9 @@
   "found": true
  },
  "2171-Sohn-St-Cincinnati-OH-45219": {
-  "arv": 336000,
-  "comps": 28,
-  "ppsf": 187,
+  "arv": 340000,
+  "comps": 25,
+  "ppsf": 189,
   "low": 57500,
   "high": 389000,
   "top": [
@@ -12344,7 +12376,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "912-Livingston-St-Cincinnati-OH-45214": {
@@ -12380,7 +12412,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "2040-Hewitt-Ave-Cincinnati-OH-45207": {
@@ -12420,9 +12452,9 @@
   "found": true
  },
  "3418-Evanston-Ave-Cincinnati-OH-45207": {
-  "arv": 401000,
-  "comps": 33,
-  "ppsf": 183,
+  "arv": 399000,
+  "comps": 35,
+  "ppsf": 182,
   "low": 40000,
   "high": 930000,
   "top": [
@@ -12452,7 +12484,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "922-Fairbanks-Ave-Cincinnati-OH-45205": {
@@ -12488,24 +12520,16 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "5345-Plumridge-Dr-Cincinnati-OH-45238": {
-  "arv": 328000,
-  "comps": 33,
-  "ppsf": 185,
+  "arv": 332000,
+  "comps": 29,
+  "ppsf": 188,
   "low": 130000,
   "high": 380000,
   "top": [
-   {
-    "parcel": "540-0051-0651-00",
-    "address": "5226 LOCUST AVE",
-    "sqft": 1516,
-    "built": 1999,
-    "date": "11/14/2025",
-    "price": 350000
-   },
    {
     "parcel": "540-0060-0591-00",
     "address": "979 BANDANNA DR",
@@ -12521,16 +12545,24 @@
     "built": 1962,
     "date": "01/08/2026",
     "price": 309900
+   },
+   {
+    "parcel": "540-0063-0457-00",
+    "address": "619 GENENBILL DR",
+    "sqft": 1406,
+    "built": 1979,
+    "date": "07/14/2026",
+    "price": 290000
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "5728-North-Way-Cincinnati-OH-45224": {
-  "arv": 229000,
-  "comps": 24,
-  "ppsf": 166,
+  "arv": 238000,
+  "comps": 27,
+  "ppsf": 172,
   "low": 80000,
   "high": 10500000,
   "top": [
@@ -12560,13 +12592,13 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "4931-Heuwerth-Ave-Cincinnati-OH-45238": {
-  "arv": 173000,
-  "comps": 17,
-  "ppsf": 181,
+  "arv": 167000,
+  "comps": 16,
+  "ppsf": 175,
   "low": 80000,
   "high": 221000,
   "top": [
@@ -12579,24 +12611,24 @@
     "price": 221000
    },
    {
-    "parcel": "183-0002-0399-00",
-    "address": "4885 N OVERLOOK AVE",
-    "sqft": 872,
-    "built": 1938,
-    "date": "11/21/2025",
-    "price": 170000
-   },
-   {
     "parcel": "183-0002-0090-00",
     "address": "1429 COVEDALE AVE",
     "sqft": 1079,
     "built": 1950,
     "date": "02/03/2026",
     "price": 205000
+   },
+   {
+    "parcel": "183-0002-0532-00",
+    "address": "4893 N OVERLOOK AVE",
+    "sqft": 918,
+    "built": 1932,
+    "date": "03/06/2026",
+    "price": 167000
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "3857-Weirman-Ave-Cincinnati-OH-45211": {
@@ -12708,11 +12740,11 @@
   "found": true
  },
  "573-Flatt-Ter-Cincinnati-OH-45232": {
-  "arv": 206000,
+  "arv": 201000,
   "comps": 10,
-  "ppsf": 161,
+  "ppsf": 157,
   "low": 90000,
-  "high": 287000,
+  "high": 200000,
   "top": [
    {
     "parcel": "219-0050-0074-00",
@@ -12723,30 +12755,30 @@
     "price": 190000
    },
    {
-    "parcel": "219-0053-0009-00",
-    "address": "4528 CIRCLE AVE",
-    "sqft": 1620,
-    "built": 1912,
-    "date": "11/21/2025",
-    "price": 287000
-   },
-   {
     "parcel": "219-0051-0081-00",
     "address": "717 HAND AVE",
     "sqft": 1240,
     "built": 1910,
     "date": "10/05/2026",
     "price": 200000
+   },
+   {
+    "parcel": "219-0053-0044-00",
+    "address": "4448 STATION AVE",
+    "sqft": 1194,
+    "built": 1927,
+    "date": "11/05/2026",
+    "price": 192000
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "6125-Clephane-Ave-Cincinnati-OH-45227": {
-  "arv": 448000,
-  "comps": 66,
-  "ppsf": 251,
+  "arv": 460000,
+  "comps": 62,
+  "ppsf": 258,
   "low": 90625,
   "high": 659000,
   "top": [
@@ -12776,7 +12808,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "3865-Church-Ln-Cincinnati-OH-45211": {
@@ -12884,13 +12916,13 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "4142-Kirby-Ave-Cincinnati-OH-45223": {
-  "arv": 302000,
-  "comps": 5,
-  "ppsf": 121,
+  "arv": 286000,
+  "comps": 6,
+  "ppsf": 115,
   "low": 97000,
   "high": 337500,
   "top": [
@@ -12920,7 +12952,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "11570-Farmington-Rd-Cincinnati-OH-45240": {
@@ -13028,7 +13060,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "2673-Cornwall-Dr-Cincinnati-OH-45231": {
@@ -13068,9 +13100,9 @@
   "found": true
  },
  "222-Klotter-Ave-Cincinnati-OH-45219": {
-  "arv": 339000,
+  "arv": 358000,
   "comps": 19,
-  "ppsf": 187,
+  "ppsf": 197,
   "low": 30000,
   "high": 385000,
   "top": [
@@ -13100,24 +13132,16 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "1331-Avon-Dr-Cincinnati-OH-45229": {
-  "arv": 242000,
+  "arv": 238000,
   "comps": 13,
-  "ppsf": 154,
+  "ppsf": 151,
   "low": 130000,
-  "high": 471000,
+  "high": 398000,
   "top": [
-   {
-    "parcel": "116-0002-0081-00",
-    "address": "1308 AVON DR",
-    "sqft": 1870,
-    "built": 1929,
-    "date": "12/11/2025",
-    "price": 471000
-   },
    {
     "parcel": "116-0002-0172-00",
     "address": "1331 WESTMINSTER DR",
@@ -13133,16 +13157,24 @@
     "built": 1925,
     "date": "06/11/2026",
     "price": 225000
+   },
+   {
+    "parcel": "116-0002-0164-00",
+    "address": "1326 AVON DR",
+    "sqft": 1344,
+    "built": 1937,
+    "date": "07/09/2026",
+    "price": 206500
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "3318-Queen-City-Ave-Cincinnati-OH-45238": {
-  "arv": 214000,
-  "comps": 28,
-  "ppsf": 209,
+  "arv": 211000,
+  "comps": 30,
+  "ppsf": 206,
   "low": 70000,
   "high": 325000,
   "top": [
@@ -13172,13 +13204,13 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "6056-Red-Bank-Rd-Cincinnati-OH-45213": {
-  "arv": 306000,
-  "comps": 52,
-  "ppsf": 225,
+  "arv": 305000,
+  "comps": 50,
+  "ppsf": 224,
   "low": 38310,
   "high": 415000,
   "top": [
@@ -13208,14 +13240,14 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "1624-Brewster-Ave-Cincinnati-OH-45207": {
-  "arv": 341000,
-  "comps": 43,
-  "ppsf": 181,
-  "low": 83735,
+  "arv": 333000,
+  "comps": 42,
+  "ppsf": 176,
+  "low": 70000,
   "high": 565000,
   "top": [
    {
@@ -13244,14 +13276,14 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "1620-Brewster-Ave-Cincinnati-OH-45207": {
-  "arv": 354000,
-  "comps": 42,
-  "ppsf": 181,
-  "low": 83735,
+  "arv": 349000,
+  "comps": 41,
+  "ppsf": 179,
+  "low": 70000,
   "high": 565000,
   "top": [
    {
@@ -13280,12 +13312,12 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "3322-Queen-City-Ave-Cincinnati-OH-45238": {
   "arv": 182000,
-  "comps": 16,
+  "comps": 17,
   "ppsf": 214,
   "low": 70000,
   "high": 228600,
@@ -13316,13 +13348,13 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "3314-Queen-City-Ave-Cincinnati-OH-45238": {
-  "arv": 235000,
-  "comps": 35,
-  "ppsf": 193,
+  "arv": 229000,
+  "comps": 39,
+  "ppsf": 189,
   "low": 70000,
   "high": 325000,
   "top": [
@@ -13352,7 +13384,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "found": true
  },
  "4938-Plainville-Rd-Cincinnati-OH-45227": {
@@ -16989,6 +17021,150 @@
   ],
   "radiusFt": 2640,
   "checked": "2026-12-13",
+  "found": true
+ },
+ "1665-Blue-Rock-St-Cincinnati-OH-45223": {
+  "arv": 415000,
+  "comps": 39,
+  "ppsf": 212,
+  "low": 40000,
+  "high": 474000,
+  "top": [
+   {
+    "parcel": "195-0028-0272-00",
+    "address": "1749 JESTER ST",
+    "sqft": 1565,
+    "built": 1902,
+    "date": "02/09/2026",
+    "price": 397000
+   },
+   {
+    "parcel": "195-0028-0185-00",
+    "address": "1743 HANFIELD ST",
+    "sqft": 1798,
+    "built": 1905,
+    "date": "05/20/2026",
+    "price": 456000
+   },
+   {
+    "parcel": "197-0037-0044-00",
+    "address": "1541 DONALDSON PL",
+    "sqft": 1486,
+    "built": 1919,
+    "date": "05/19/2026",
+    "price": 351971
+   }
+  ],
+  "radiusFt": 2640,
+  "checked": "2026-12-15",
+  "found": true
+ },
+ "4308-St-Lawrence-Ave-Cincinnati-OH-45205": {
+  "arv": 328000,
+  "comps": 19,
+  "ppsf": 139,
+  "low": 50000,
+  "high": 400000,
+  "top": [
+   {
+    "parcel": "179-0079-0116-00",
+    "address": "4411 SCHULTE DR",
+    "sqft": 1966,
+    "built": 1928,
+    "date": "11/10/2026",
+    "price": 370000
+   },
+   {
+    "parcel": "179-0079-0211-00",
+    "address": "4448 FOLEY RD",
+    "sqft": 1938,
+    "built": 1936,
+    "date": "07/24/2026",
+    "price": 300000
+   },
+   {
+    "parcel": "180-0A81-0007-00",
+    "address": "4419 CARNATION AVE",
+    "sqft": 2700,
+    "built": 1911,
+    "date": "03/09/2026",
+    "price": 400000
+   }
+  ],
+  "radiusFt": 2640,
+  "checked": "2026-12-15",
+  "found": true
+ },
+ "3248-Glendora-Ave-Cincinnati-OH-45220": {
+  "arv": 359000,
+  "comps": 4,
+  "ppsf": 177,
+  "low": 60000,
+  "high": 410000,
+  "top": [
+   {
+    "parcel": "104-0004-0116-00",
+    "address": "2913 EDEN AVE",
+    "sqft": 1602,
+    "built": 1921,
+    "date": "11/10/2026",
+    "price": 302689
+   },
+   {
+    "parcel": "104-0004-0124-00",
+    "address": "122 E UNIVERSITY AVE",
+    "sqft": 2371,
+    "built": 1885,
+    "date": "05/11/2026",
+    "price": 410000
+   },
+   {
+    "parcel": "103-0001-0101-00",
+    "address": "3255 GLENDORA AVE",
+    "sqft": 1808,
+    "built": 1911,
+    "date": "03/06/2026",
+    "price": 193820
+   }
+  ],
+  "radiusFt": 2640,
+  "checked": "2026-12-15",
+  "found": true
+ },
+ "6270-Elbrook-Ave-Cincinnati-OH-45237": {
+  "arv": 297000,
+  "comps": 18,
+  "ppsf": 171,
+  "low": 130000,
+  "high": 414000,
+  "top": [
+   {
+    "parcel": "117-0018-0037-00",
+    "address": "2316 LANGDON FARM RD",
+    "sqft": 1920,
+    "built": 1875,
+    "date": "12/17/2025",
+    "price": 414000
+   },
+   {
+    "parcel": "528-0004-0374-00",
+    "address": "6327 STOVER AVE",
+    "sqft": 1231,
+    "built": 1951,
+    "date": "09/30/2026",
+    "price": 242500
+   },
+   {
+    "parcel": "528-0003-0479-00",
+    "address": "2508 ST ALBANS AVE",
+    "sqft": 1326,
+    "built": 1945,
+    "date": "09/02/2026",
+    "price": 253000
+   }
+  ],
+  "radiusFt": 2640,
+  "checked": "2026-12-15",
   "found": true
  }
 }

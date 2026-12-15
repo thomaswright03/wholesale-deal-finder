@@ -6799,5 +6799,44 @@
   "marketValue": 78770,
   "checked": "2026-12-13",
   "found": true
+ },
+ "1665-Blue-Rock-St-Cincinnati-OH-45223": {
+  "tax": 3921,
+  "billed": 2824,
+  "rate": 69.23536,
+  "foreclosure": false,
+  "delinquent": false,
+  "taxYear": "2025 Payable 2026",
+  "parcel": "194-0012-0139-00",
+  "assessed": 56630,
+  "marketValue": 161810,
+  "checked": "2026-12-15",
+  "found": true
+ },
+ "4308-St-Lawrence-Ave-Cincinnati-OH-45205": {
+  "tax": 2333,
+  "billed": 4567,
+  "rate": 69.23536,
+  "foreclosure": false,
+  "delinquent": true,
+  "taxYear": "2025 Payable 2026",
+  "parcel": "179-0077-0209-00",
+  "assessed": 33700,
+  "marketValue": 96280,
+  "checked": "2026-12-15",
+  "found": true
+ },
+ "6270-Elbrook-Ave-Cincinnati-OH-45237": {
+  "tax": 3521,
+  "billed": 3063,
+  "rate": 79.909874,
+  "foreclosure": false,
+  "delinquent": false,
+  "taxYear": "2025 Payable 2026",
+  "parcel": "528-0002-0144-00",
+  "assessed": 44060,
+  "marketValue": 125890,
+  "checked": "2026-12-15",
+  "found": true
  }
 }
