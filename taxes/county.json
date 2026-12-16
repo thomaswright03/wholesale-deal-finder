@@ -6838,5 +6838,113 @@
   "marketValue": 125890,
   "checked": "2026-12-15",
   "found": true
+ },
+ "3304-Glenway-Ave-Cincinnati-OH-45205": {
+  "tax": 2130,
+  "billed": 1217,
+  "rate": 69.23536,
+  "foreclosure": false,
+  "delinquent": false,
+  "taxYear": "2025 Payable 2026",
+  "parcel": "173-0002-0129-00",
+  "assessed": 30770,
+  "marketValue": 87910,
+  "checked": "2026-12-16",
+  "found": true
+ },
+ "3607-Brockton-Dr-Cincinnati-OH-45251": {
+  "tax": 3406,
+  "billed": 2439,
+  "rate": 63.396022,
+  "foreclosure": false,
+  "delinquent": false,
+  "taxYear": "2025 Payable 2026",
+  "parcel": "510-0101-0241-00",
+  "assessed": 53720,
+  "marketValue": 153480,
+  "checked": "2026-12-16",
+  "found": true
+ },
+ "3024-Hyannis-Dr-Cincinnati-OH-45251": {
+  "tax": 2048,
+  "billed": 1972,
+  "rate": 63.396022,
+  "foreclosure": false,
+  "delinquent": false,
+  "taxYear": "2025 Payable 2026",
+  "parcel": "510-0052-0213-00",
+  "assessed": 32300,
+  "marketValue": 92270,
+  "checked": "2026-12-16",
+  "found": true
+ },
+ "2919-Grasselli-Ave-Cincinnati-OH-45211": {
+  "checked": "2026-12-16",
+  "found": false
+ },
+ "8823-Russet-Dr-Cincinnati-OH-45251": {
+  "tax": 2382,
+  "billed": 2174,
+  "rate": 63.396022,
+  "foreclosure": false,
+  "delinquent": false,
+  "taxYear": "2025 Payable 2026",
+  "parcel": "510-0093-0040-00",
+  "assessed": 37580,
+  "marketValue": 107370,
+  "checked": "2026-12-16",
+  "found": true
+ },
+ "700-Jackson-St-Cincinnati-OH-45215": {
+  "tax": 1033,
+  "billed": 966,
+  "rate": 86.463196,
+  "foreclosure": false,
+  "delinquent": false,
+  "taxYear": "2025 Payable 2026",
+  "parcel": "594-0050-0265-00",
+  "assessed": 11950,
+  "marketValue": 34140,
+  "checked": "2026-12-16",
+  "found": true
+ },
+ "2715-Cypress-Way-Cincinnati-OH-45212": {
+  "tax": 4822,
+  "billed": 12558,
+  "rate": 69.23536,
+  "foreclosure": false,
+  "delinquent": true,
+  "taxYear": "2025 Payable 2026",
+  "parcel": "121-0003-0053-00",
+  "assessed": 69640,
+  "marketValue": 198970,
+  "checked": "2026-12-16",
+  "found": true
+ },
+ "6325-Savannah-Ave-Cincinnati-OH-45224": {
+  "tax": 3373,
+  "billed": 2911,
+  "rate": 69.23536,
+  "foreclosure": false,
+  "delinquent": false,
+  "taxYear": "2025 Payable 2026",
+  "parcel": "246-0002-0016-00",
+  "assessed": 48720,
+  "marketValue": 139190,
+  "checked": "2026-12-16",
+  "found": true
+ },
+ "5075-Timberdale-Ct-Cincinnati-OH-45238": {
+  "tax": 4412,
+  "billed": 3802,
+  "rate": 65.590429,
+  "foreclosure": false,
+  "delinquent": false,
+  "taxYear": "2025 Payable 2026",
+  "parcel": "540-0031-0316-00",
+  "assessed": 67260,
+  "marketValue": 192170,
+  "checked": "2026-12-16",
+  "found": true
  }
 }

@@ -5993,9 +5993,9 @@
  },
  "1575-Dixmont-Ave-Cincinnati-OH-45207": {
   "arv": 366000,
-  "comps": 38,
+  "comps": 34,
   "ppsf": 188,
-  "low": 83735,
+  "low": 70000,
   "high": 535000,
   "top": [
    {
@@ -6024,7 +6024,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-16",
   "found": true
  },
  "1769-Westwood-Ave-Cincinnati-OH-45214": {
@@ -13388,8 +13388,8 @@
   "found": true
  },
  "4938-Plainville-Rd-Cincinnati-OH-45227": {
-  "arv": 361000,
-  "comps": 55,
+  "arv": 360000,
+  "comps": 52,
   "ppsf": 263,
   "low": 80000,
   "high": 469000,
@@ -13420,7 +13420,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-15",
+  "checked": "2026-12-16",
   "found": true
  },
  "1398-Adams-Rd-Cincinnati-OH-45231": {
@@ -17165,6 +17165,258 @@
   ],
   "radiusFt": 2640,
   "checked": "2026-12-15",
+  "found": true
+ },
+ "3304-Glenway-Ave-Cincinnati-OH-45205": {
+  "arv": 13116000,
+  "comps": 24,
+  "ppsf": 7021,
+  "low": 30000,
+  "high": 10500000,
+  "top": [
+   {
+    "parcel": "174-0009-0019-00",
+    "address": "1115 ELBERON AVE",
+    "sqft": 1325,
+    "built": 1926,
+    "date": "09/04/2026",
+    "price": 10500000
+   },
+   {
+    "parcel": "174-0009-0069-00",
+    "address": "1020 WOODLAWN AVE",
+    "sqft": 1330,
+    "built": 1900,
+    "date": "09/04/2026",
+    "price": 10500000
+   },
+   {
+    "parcel": "174-0009-0145-00",
+    "address": "1053 FAIRBANKS AVE",
+    "sqft": 1338,
+    "built": 1927,
+    "date": "09/04/2026",
+    "price": 10500000
+   }
+  ],
+  "radiusFt": 2640,
+  "checked": "2026-12-16",
+  "found": true
+ },
+ "3607-Brockton-Dr-Cincinnati-OH-45251": {
+  "arv": 289000,
+  "comps": 14,
+  "ppsf": 190,
+  "low": 218000,
+  "high": 325000,
+  "top": [
+   {
+    "parcel": "510-0101-0383-00",
+    "address": "3642 WOODSONG DR",
+    "sqft": 1148,
+    "built": 1965,
+    "date": "11/17/2026",
+    "price": 262000
+   },
+   {
+    "parcel": "510-0092-0035-00",
+    "address": "3687 POOLE RD",
+    "sqft": 1380,
+    "built": 1955,
+    "date": "12/04/2026",
+    "price": 295000
+   },
+   {
+    "parcel": "510-0104-0139-00",
+    "address": "3494 POOLE RD",
+    "sqft": 1296,
+    "built": 1951,
+    "date": "03/24/2026",
+    "price": 262600
+   }
+  ],
+  "radiusFt": 2640,
+  "checked": "2026-12-16",
+  "found": true
+ },
+ "3024-Hyannis-Dr-Cincinnati-OH-45251": {
+  "arv": 150000,
+  "comps": 30,
+  "ppsf": 173,
+  "low": 89900,
+  "high": 195000,
+  "top": [
+   {
+    "parcel": "510-0052-0331-00",
+    "address": "9738 GIBRALTER DR",
+    "sqft": 925,
+    "built": 1959,
+    "date": "09/01/2026",
+    "price": 195000
+   },
+   {
+    "parcel": "510-0052-0373-00",
+    "address": "9775 MARINO DR",
+    "sqft": 925,
+    "built": 1959,
+    "date": "05/15/2026",
+    "price": 185000
+   },
+   {
+    "parcel": "510-0052-0205-00",
+    "address": "3113 LAVERNE DR",
+    "sqft": 864,
+    "built": 1958,
+    "date": "05/29/2026",
+    "price": 170000
+   }
+  ],
+  "radiusFt": 2640,
+  "checked": "2026-12-16",
+  "found": true
+ },
+ "8823-Russet-Dr-Cincinnati-OH-45251": {
+  "arv": 212000,
+  "comps": 3,
+  "ppsf": 239,
+  "low": 245000,
+  "high": 262500,
+  "top": [
+   {
+    "parcel": "510-0064-0079-00",
+    "address": "8940 TRIPOLI DR",
+    "sqft": 1022,
+    "built": 1972,
+    "date": "11/20/2026",
+    "price": 245000
+   },
+   {
+    "parcel": "510-0064-0060-00",
+    "address": "8939 TRIPOLI DR",
+    "sqft": 1073,
+    "built": 1972,
+    "date": "08/17/2026",
+    "price": 255000
+   },
+   {
+    "parcel": "510-0060-0157-00",
+    "address": "2896 REGAL LN",
+    "sqft": 1120,
+    "built": 1983,
+    "date": "03/31/2026",
+    "price": 262500
+   }
+  ],
+  "radiusFt": 2640,
+  "checked": "2026-12-16",
+  "found": true
+ },
+ "700-Jackson-St-Cincinnati-OH-45215": {
+  "arv": 268000,
+  "comps": 25,
+  "ppsf": 243,
+  "low": 30000,
+  "high": 10500000,
+  "top": [
+   {
+    "parcel": "594-0030-0225-00",
+    "address": "1120 MATTHEWS DR",
+    "sqft": 800,
+    "built": 1940,
+    "date": "09/04/2026",
+    "price": 10500000
+   },
+   {
+    "parcel": "594-0050-0128-00",
+    "address": "901 MATTHEWS DR",
+    "sqft": 1151,
+    "built": 1952,
+    "date": "09/04/2026",
+    "price": 10500000
+   },
+   {
+    "parcel": "592-0002-0218-00",
+    "address": "1525 MAPLE AVE",
+    "sqft": 934,
+    "built": 1921,
+    "date": "08/26/2026",
+    "price": 336000
+   }
+  ],
+  "radiusFt": 2640,
+  "checked": "2026-12-16",
+  "found": true
+ },
+ "6325-Savannah-Ave-Cincinnati-OH-45224": {
+  "arv": 289000,
+  "comps": 49,
+  "ppsf": 180,
+  "low": 50000,
+  "high": 390000,
+  "top": [
+   {
+    "parcel": "247-0001-0133-00",
+    "address": "1581 WITTEKIND TE",
+    "sqft": 1504,
+    "built": 1928,
+    "date": "09/14/2026",
+    "price": 330000
+   },
+   {
+    "parcel": "229-0002-0016-00",
+    "address": "6078 OAKWOOD AVE",
+    "sqft": 1266,
+    "built": 1924,
+    "date": "03/20/2026",
+    "price": 275000
+   },
+   {
+    "parcel": "247-0001-0160-00",
+    "address": "6340 HAMILTON AVE",
+    "sqft": 1243,
+    "built": 1947,
+    "date": "12/23/2025",
+    "price": 265000
+   }
+  ],
+  "radiusFt": 2640,
+  "checked": "2026-12-16",
+  "found": true
+ },
+ "5075-Timberdale-Ct-Cincinnati-OH-45238": {
+  "arv": 302000,
+  "comps": 44,
+  "ppsf": 200,
+  "low": 95000,
+  "high": 415000,
+  "top": [
+   {
+    "parcel": "540-0033-0100-00",
+    "address": "4977 FRANCISVIEW DR",
+    "sqft": 1606,
+    "built": 1981,
+    "date": "11/04/2026",
+    "price": 415000
+   },
+   {
+    "parcel": "540-0042-0353-00",
+    "address": "5061 CHANTILLY DR",
+    "sqft": 1107,
+    "built": 1958,
+    "date": "05/13/2026",
+    "price": 272000
+   },
+   {
+    "parcel": "540-0042-0188-00",
+    "address": "5129 BALLANTRAE CT",
+    "sqft": 1064,
+    "built": 1955,
+    "date": "08/04/2026",
+    "price": 250100
+   }
+  ],
+  "radiusFt": 2640,
+  "checked": "2026-12-16",
   "found": true
  }
 }
