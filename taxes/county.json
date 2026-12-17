@@ -6946,5 +6946,48 @@
   "marketValue": 192170,
   "checked": "2026-12-16",
   "found": true
+ },
+ "3733-Llewellyn-Ave-Cincinnati-OH-45223": {
+  "tax": 367,
+  "billed": 332,
+  "rate": 69.23536,
+  "foreclosure": false,
+  "delinquent": false,
+  "taxYear": "2025 Payable 2026",
+  "parcel": "194-0007-0133-00",
+  "assessed": 5300,
+  "marketValue": 15160,
+  "checked": "2026-12-17",
+  "found": true
+ },
+ "122-W-64th-St-Cincinnati-OH-45216": {
+  "checked": "2026-12-17",
+  "found": false
+ },
+ "2145-Freeman-Ave-Cincinnati-OH-45214": {
+  "tax": 4725,
+  "billed": 4186,
+  "rate": 69.23536,
+  "foreclosure": false,
+  "delinquent": false,
+  "taxYear": "2025 Payable 2026",
+  "parcel": "132-0001-0136-00",
+  "assessed": 68250,
+  "marketValue": 195000,
+  "checked": "2026-12-17",
+  "found": true
+ },
+ "3058-Urwiler-Ave-Cincinnati-OH-45211": {
+  "tax": 4180,
+  "billed": 3762,
+  "rate": 69.23536,
+  "foreclosure": false,
+  "delinquent": false,
+  "taxYear": "2025 Payable 2026",
+  "parcel": "210-0074-0084-00",
+  "assessed": 60380,
+  "marketValue": 172500,
+  "checked": "2026-12-17",
+  "found": true
  }
 }

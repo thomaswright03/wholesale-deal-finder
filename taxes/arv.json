@@ -11364,20 +11364,12 @@
   "found": true
  },
  "2012-Hewitt-Ave-Cincinnati-OH-45207": {
-  "arv": 309000,
-  "comps": 47,
-  "ppsf": 218,
-  "low": 70590,
+  "arv": 302000,
+  "comps": 41,
+  "ppsf": 213,
+  "low": 78000,
   "high": 487000,
   "top": [
-   {
-    "parcel": "053-0004-0204-00",
-    "address": "3011 PAUL ST",
-    "sqft": 1102,
-    "built": 1920,
-    "date": "11/24/2025",
-    "price": 349000
-   },
    {
     "parcel": "054-0003-0014-00",
     "address": "1943 HEWITT AVE",
@@ -11393,10 +11385,18 @@
     "built": 1928,
     "date": "03/04/2026",
     "price": 445000
+   },
+   {
+    "parcel": "054-0002-0058-00",
+    "address": "1978 FAIRFAX AVE",
+    "sqft": 1556,
+    "built": 1890,
+    "date": "11/02/2026",
+    "price": 420000
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-17",
   "found": true
  },
  "9161-Trelawney-Ct-Cincinnati-OH-45251": {
@@ -17417,6 +17417,114 @@
   ],
   "radiusFt": 2640,
   "checked": "2026-12-16",
+  "found": true
+ },
+ "2145-Freeman-Ave-Cincinnati-OH-45214": {
+  "arv": 391000,
+  "comps": 9,
+  "ppsf": 202,
+  "low": 30000,
+  "high": 385000,
+  "top": [
+   {
+    "parcel": "097-0002-0212-00",
+    "address": "457 LLOYD PL",
+    "sqft": 1748,
+    "built": 1926,
+    "date": "03/19/2026",
+    "price": 360000
+   },
+   {
+    "parcel": "100-0001-0244-00",
+    "address": "2382 RAVINE ST",
+    "sqft": 1754,
+    "built": 1912,
+    "date": "04/02/2026",
+    "price": 355000
+   },
+   {
+    "parcel": "096-0003-0068-00",
+    "address": "441 KLOTTER AVE",
+    "sqft": 1910,
+    "built": 1894,
+    "date": "02/27/2026",
+    "price": 385000
+   }
+  ],
+  "radiusFt": 2640,
+  "checked": "2026-12-17",
+  "found": true
+ },
+ "2715-Cypress-Way-Cincinnati-OH-45212": {
+  "arv": 336000,
+  "comps": 36,
+  "ppsf": 266,
+  "low": 95000,
+  "high": 470000,
+  "top": [
+   {
+    "parcel": "121-0001-0263-00",
+    "address": "5731 DOERGER LN",
+    "sqft": 1113,
+    "built": 1928,
+    "date": "06/18/2026",
+    "price": 340000
+   },
+   {
+    "parcel": "121-0001-0352-00",
+    "address": "5758 GLENGATE LN",
+    "sqft": 1243,
+    "built": 1948,
+    "date": "07/14/2026",
+    "price": 378000
+   },
+   {
+    "parcel": "651-0011-0317-00",
+    "address": "2530 MOUNDVIEW DR",
+    "sqft": 1587,
+    "built": 1936,
+    "date": "09/03/2026",
+    "price": 470000
+   }
+  ],
+  "radiusFt": 2640,
+  "checked": "2026-12-17",
+  "found": true
+ },
+ "3058-Urwiler-Ave-Cincinnati-OH-45211": {
+  "arv": 272000,
+  "comps": 8,
+  "ppsf": 111,
+  "low": 162400,
+  "high": 300000,
+  "top": [
+   {
+    "parcel": "551-0005-0033-00",
+    "address": "3820 DELMAR AVE",
+    "sqft": 2046,
+    "built": 1907,
+    "date": "06/16/2026",
+    "price": 260000
+   },
+   {
+    "parcel": "211-0071-0051-00",
+    "address": "3458 CHEVIOT AVE",
+    "sqft": 2180,
+    "built": 1910,
+    "date": "05/19/2026",
+    "price": 243000
+   },
+   {
+    "parcel": "211-0071-0127-00",
+    "address": "3231 DARWIN PL",
+    "sqft": 2695,
+    "built": 1927,
+    "date": "06/04/2026",
+    "price": 300000
+   }
+  ],
+  "radiusFt": 2640,
+  "checked": "2026-12-17",
   "found": true
  }
 }
