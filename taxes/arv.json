@@ -6388,9 +6388,9 @@
   "found": true
  },
  "939-Venetian-Ter-Cincinnati-OH-45224": {
-  "arv": 276000,
-  "comps": 15,
-  "ppsf": 184,
+  "arv": 279000,
+  "comps": 17,
+  "ppsf": 186,
   "low": 105000,
   "high": 354000,
   "top": [
@@ -6403,24 +6403,24 @@
     "price": 354000
    },
    {
+    "parcel": "237-0001-0153-00",
+    "address": "6136 TAHITI DR",
+    "sqft": 1260,
+    "built": 1956,
+    "date": "11/24/2026",
+    "price": 250000
+   },
+   {
     "parcel": "237-0001-0062-00",
     "address": "6123 KINGSFORD DR",
     "sqft": 1319,
     "built": 1950,
     "date": "06/01/2026",
     "price": 250000
-   },
-   {
-    "parcel": "237-0001-0184-00",
-    "address": "6045 TAHITI DR",
-    "sqft": 1377,
-    "built": 1959,
-    "date": "06/30/2026",
-    "price": 255500
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-18",
   "found": true
  },
  "3144-Durrell-Ave-Cincinnati-OH-45207": {
@@ -13424,9 +13424,9 @@
   "found": true
  },
  "1398-Adams-Rd-Cincinnati-OH-45231": {
-  "arv": 226000,
-  "comps": 26,
-  "ppsf": 180,
+  "arv": 223000,
+  "comps": 27,
+  "ppsf": 177,
   "low": 50507,
   "high": 385000,
   "top": [
@@ -13456,7 +13456,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-15",
+  "checked": "2026-12-18",
   "found": true
  },
  "839-Ridgeway-Ave-Cincinnati-OH-45229": {
@@ -13532,9 +13532,9 @@
   "found": true
  },
  "1263-Manss-Ave-Cincinnati-OH-45205": {
-  "arv": 179000,
-  "comps": 22,
-  "ppsf": 100,
+  "arv": 2616000,
+  "comps": 20,
+  "ppsf": 1453,
   "low": 41495,
   "high": 10500000,
   "top": [
@@ -13564,7 +13564,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-17",
+  "checked": "2026-12-18",
   "found": true
  },
  "4228-Red-Bud-Pl-Cincinnati-OH-45229": {
@@ -13636,7 +13636,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-17",
+  "checked": "2026-12-18",
   "found": true
  },
  "43-Parkway-Ave-Cincinnati-OH-45216": {
@@ -17525,6 +17525,402 @@
   ],
   "radiusFt": 2640,
   "checked": "2026-12-17",
+  "found": true
+ },
+ "125-Hereford-St-Cincinnati-OH-45216": {
+  "arv": 339000,
+  "comps": 23,
+  "ppsf": 233,
+  "low": 77000,
+  "high": 370000,
+  "top": [
+   {
+    "parcel": "592-0011-0138-00",
+    "address": "26 W MILLS AVE",
+    "sqft": 1044,
+    "built": 1938,
+    "date": "04/27/2026",
+    "price": 352000
+   },
+   {
+    "parcel": "592-0011-0058-00",
+    "address": "20 SHERRY RD",
+    "sqft": 1147,
+    "built": 1937,
+    "date": "10/28/2026",
+    "price": 359900
+   },
+   {
+    "parcel": "592-0013-0137-00",
+    "address": "350 RIDGEWAY AVE",
+    "sqft": 1063,
+    "built": 1939,
+    "date": "06/10/2026",
+    "price": 305000
+   }
+  ],
+  "radiusFt": 2640,
+  "checked": "2026-12-18",
+  "found": true
+ },
+ "3733-Llewellyn-Ave-Cincinnati-OH-45223": {
+  "arv": 147000,
+  "comps": 4,
+  "ppsf": 248,
+  "low": 82987,
+  "high": 199000,
+  "top": [
+   {
+    "parcel": "221-0020-0011-00",
+    "address": "4220 FERGUS ST",
+    "sqft": 768,
+    "built": 1870,
+    "date": "06/15/2026",
+    "price": 199000
+   },
+   {
+    "parcel": "195-0033-0003-00",
+    "address": "4304 LEEPER ST",
+    "sqft": 736,
+    "built": 1882,
+    "date": "06/30/2026",
+    "price": 180000
+   },
+   {
+    "parcel": "195-0031-0154-00",
+    "address": "4321 HAYS AVE",
+    "sqft": 730,
+    "built": 1918,
+    "date": "10/26/2026",
+    "price": 85000
+   }
+  ],
+  "radiusFt": 5280,
+  "checked": "2026-12-18",
+  "found": true
+ },
+ "122-W-Sixty-Fourth-St-Cincinnati-OH-45216": {
+  "arv": 126000,
+  "comps": 27,
+  "ppsf": 108,
+  "low": 34000,
+  "high": 10500000,
+  "top": [
+   {
+    "parcel": "661-0002-0357-00",
+    "address": "211 LINDEN ST",
+    "sqft": 1438,
+    "built": 1890,
+    "date": "09/04/2026",
+    "price": 10500000
+   },
+   {
+    "parcel": "241-0003-0134-00",
+    "address": "6710 VINE ST",
+    "sqft": 1456,
+    "built": 1880,
+    "date": "09/04/2026",
+    "price": 10500000
+   },
+   {
+    "parcel": "241-0002-0082-00",
+    "address": "120 W SIXTY-FIFTH ST",
+    "sqft": 1516,
+    "built": 1885,
+    "date": "09/04/2026",
+    "price": 10500000
+   }
+  ],
+  "radiusFt": 2640,
+  "checked": "2026-12-18",
+  "found": true
+ },
+ "6725-Lebanon-St-Cincinnati-OH-45216": {
+  "arv": 183000,
+  "comps": 37,
+  "ppsf": 125,
+  "low": 34000,
+  "high": 10500000,
+  "top": [
+   {
+    "parcel": "661-0002-0357-00",
+    "address": "211 LINDEN ST",
+    "sqft": 1438,
+    "built": 1890,
+    "date": "09/04/2026",
+    "price": 10500000
+   },
+   {
+    "parcel": "241-0003-0134-00",
+    "address": "6710 VINE ST",
+    "sqft": 1456,
+    "built": 1880,
+    "date": "09/04/2026",
+    "price": 10500000
+   },
+   {
+    "parcel": "241-0002-0082-00",
+    "address": "120 W SIXTY-FIFTH ST",
+    "sqft": 1516,
+    "built": 1885,
+    "date": "09/04/2026",
+    "price": 10500000
+   }
+  ],
+  "radiusFt": 2640,
+  "checked": "2026-12-18",
+  "found": true
+ },
+ "1627-Gilsey-Ave-Cincinnati-OH-45205": {
+  "arv": 9658000,
+  "comps": 47,
+  "ppsf": 8312,
+  "low": 56000,
+  "high": 10500000,
+  "top": [
+   {
+    "parcel": "204-0016-0090-00",
+    "address": "3804 W LIBERTY ST",
+    "sqft": 1055,
+    "built": 1924,
+    "date": "09/04/2026",
+    "price": 10500000
+   },
+   {
+    "parcel": "204-0A15-0203-00",
+    "address": "3770 W LIBERTY ST",
+    "sqft": 1066,
+    "built": 1929,
+    "date": "09/04/2026",
+    "price": 10500000
+   },
+   {
+    "parcel": "204-0016-0132-00",
+    "address": "1424 MANSS AVE",
+    "sqft": 1072,
+    "built": 1924,
+    "date": "09/04/2026",
+    "price": 10500000
+   }
+  ],
+  "radiusFt": 2640,
+  "checked": "2026-12-18",
+  "found": true
+ },
+ "253-Goodrich-Ln-Cincinnati-OH-45233": {
+  "arv": 190000,
+  "comps": 3,
+  "ppsf": 190,
+  "low": 220000,
+  "high": 240400,
+  "top": [
+   {
+    "parcel": "166-0004-0070-00",
+    "address": "6860 HOME CITY AVE",
+    "sqft": 1189,
+    "built": 1976,
+    "date": "12/30/2025",
+    "price": 240400
+   },
+   {
+    "parcel": "166-0003-0018-00",
+    "address": "6735 HOME CITY AVE",
+    "sqft": 1232,
+    "built": 1895,
+    "date": "12/30/2025",
+    "price": 220000
+   },
+   {
+    "parcel": "166-0003-0023-00",
+    "address": "6751 HOME CITY AVE",
+    "sqft": 1296,
+    "built": 1938,
+    "date": "08/05/2026",
+    "price": 230000
+   }
+  ],
+  "radiusFt": 2640,
+  "checked": "2026-12-18",
+  "found": true
+ },
+ "5129-Broerman-Ave-Cincinnati-OH-45217": {
+  "arv": 241000,
+  "comps": 18,
+  "ppsf": 174,
+  "low": 75000,
+  "high": 265000,
+  "top": [
+   {
+    "parcel": "582-0012-0070-00",
+    "address": "4402 SCHRODER DR",
+    "sqft": 1118,
+    "built": 1957,
+    "date": "12/19/2025",
+    "price": 265000
+   },
+   {
+    "parcel": "582-0010-0057-00",
+    "address": "4606 HEGER DR",
+    "sqft": 1134,
+    "built": 1970,
+    "date": "10/07/2026",
+    "price": 241500
+   },
+   {
+    "parcel": "582-0009-0173-00",
+    "address": "316 MCCLELLAND AVE",
+    "sqft": 1278,
+    "built": 1916,
+    "date": "05/05/2026",
+    "price": 257000
+   }
+  ],
+  "radiusFt": 2640,
+  "checked": "2026-12-18",
+  "found": true
+ },
+ "715-Neave-St-Cincinnati-OH-45204": {
+  "arv": 428000,
+  "comps": 9,
+  "ppsf": 275,
+  "low": 37370,
+  "high": 10500000,
+  "top": [
+   {
+    "parcel": "175-0015-0112-00",
+    "address": "2517 WARSAW AVE",
+    "sqft": 1290,
+    "built": 1915,
+    "date": "09/04/2026",
+    "price": 10500000
+   },
+   {
+    "parcel": "175-0016-0195-00",
+    "address": "927 CHATEAU AVE",
+    "sqft": 1354,
+    "built": 1924,
+    "date": "09/04/2026",
+    "price": 10500000
+   },
+   {
+    "parcel": "149-0012-0026-00",
+    "address": "2392 MARYLAND AVE",
+    "sqft": 1216,
+    "built": 1890,
+    "date": "02/25/2026",
+    "price": 335000
+   }
+  ],
+  "radiusFt": 2640,
+  "checked": "2026-12-18",
+  "found": true
+ },
+ "8720-Indianwoods-Dr-Cincinnati-OH-45251": {
+  "arv": 320000,
+  "comps": 13,
+  "ppsf": 173,
+  "low": 227500,
+  "high": 499900,
+  "top": [
+   {
+    "parcel": "510-0201-0039-00",
+    "address": "8617 LIVINGSTON RD",
+    "sqft": 2292,
+    "built": 1968,
+    "date": "12/03/2026",
+    "price": 499900
+   },
+   {
+    "parcel": "510-0101-0463-00",
+    "address": "3890 BROCKTON DR",
+    "sqft": 2154,
+    "built": 1993,
+    "date": "08/06/2026",
+    "price": 460000
+   },
+   {
+    "parcel": "510-0101-0481-00",
+    "address": "9111 COBBLECHASE CT",
+    "sqft": 2120,
+    "built": 1995,
+    "date": "03/30/2026",
+    "price": 450000
+   }
+  ],
+  "radiusFt": 2640,
+  "checked": "2026-12-18",
+  "found": true
+ },
+ "6938-Allet-Ave-Cincinnati-OH-45239": {
+  "arv": 318000,
+  "comps": 26,
+  "ppsf": 173,
+  "low": 91000,
+  "high": 400000,
+  "top": [
+   {
+    "parcel": "510-0083-0579-00",
+    "address": "7210 ROLLING OAKS CT",
+    "sqft": 1799,
+    "built": 2011,
+    "date": "06/08/2026",
+    "price": 400000
+   },
+   {
+    "parcel": "550-0082-0303-00",
+    "address": "6184 SEILER DR",
+    "sqft": 1377,
+    "built": 1965,
+    "date": "04/28/2026",
+    "price": 305000
+   },
+   {
+    "parcel": "510-0081-0683-00",
+    "address": "3219 BANNING RD",
+    "sqft": 1489,
+    "built": 1949,
+    "date": "03/04/2026",
+    "price": 305000
+   }
+  ],
+  "radiusFt": 2640,
+  "checked": "2026-12-18",
+  "found": true
+ },
+ "1215-Beech-Ave-Cincinnati-OH-45205": {
+  "arv": 9940000,
+  "comps": 59,
+  "ppsf": 7473,
+  "low": 50000,
+  "high": 10500000,
+  "top": [
+   {
+    "parcel": "204-0016-0090-00",
+    "address": "3804 W LIBERTY ST",
+    "sqft": 1055,
+    "built": 1924,
+    "date": "09/04/2026",
+    "price": 10500000
+   },
+   {
+    "parcel": "204-0A15-0203-00",
+    "address": "3770 W LIBERTY ST",
+    "sqft": 1066,
+    "built": 1929,
+    "date": "09/04/2026",
+    "price": 10500000
+   },
+   {
+    "parcel": "204-0016-0132-00",
+    "address": "1424 MANSS AVE",
+    "sqft": 1072,
+    "built": 1924,
+    "date": "09/04/2026",
+    "price": 10500000
+   }
+  ],
+  "radiusFt": 2640,
+  "checked": "2026-12-18",
   "found": true
  }
 }
