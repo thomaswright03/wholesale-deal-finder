@@ -7123,5 +7123,112 @@
   "marketValue": 89030,
   "checked": "2026-12-18",
   "found": true
+ },
+ "1810-Dalewood-Pl-Cincinnati-OH-45237": {
+  "tax": 1987,
+  "billed": 1769,
+  "rate": 69.23536,
+  "foreclosure": false,
+  "delinquent": false,
+  "taxYear": "2025 Payable 2026",
+  "parcel": "119-0002-0180-00",
+  "assessed": 28700,
+  "marketValue": 82000,
+  "checked": "2026-12-19",
+  "found": true
+ },
+ "3611-W-Eighth-St-Cincinnati-OH-45205": {
+  "checked": "2026-12-19",
+  "found": false
+ },
+ "2209-Varelman-Ave-Cincinnati-OH-45212": {
+  "tax": 3745,
+  "billed": 3107,
+  "rate": 58.131811,
+  "foreclosure": false,
+  "delinquent": false,
+  "taxYear": "2025 Payable 2026",
+  "parcel": "651-0003-0422-00",
+  "assessed": 64420,
+  "marketValue": 184060,
+  "checked": "2026-12-19",
+  "found": true
+ },
+ "4768-Ebenezer-Rd-Cincinnati-OH-45248": {
+  "tax": 3022,
+  "billed": 2592,
+  "rate": 57.454502,
+  "foreclosure": false,
+  "delinquent": false,
+  "taxYear": "2025 Payable 2026",
+  "parcel": "550-0231-0010-00",
+  "assessed": 52590,
+  "marketValue": 150250,
+  "checked": "2026-12-19",
+  "found": true
+ },
+ "4009-Saint-Johns-Ter-Cincinnati-OH-45236": {
+  "checked": "2026-12-19",
+  "found": false
+ },
+ "1112-Garden-St-Cincinnati-OH-45214": {
+  "tax": 1513,
+  "billed": 1395,
+  "rate": 69.23536,
+  "foreclosure": false,
+  "delinquent": false,
+  "taxYear": "2025 Payable 2026",
+  "parcel": "184-0005-0033-00",
+  "assessed": 21860,
+  "marketValue": 62450,
+  "checked": "2026-12-19",
+  "found": true
+ },
+ "5140-W-Kemper-Rd-Cincinnati-OH-45252": {
+  "tax": 2099,
+  "billed": 2154,
+  "rate": 63.396022,
+  "foreclosure": false,
+  "delinquent": false,
+  "taxYear": "2025 Payable 2026",
+  "parcel": "510-0160-0107-00",
+  "assessed": 33110,
+  "marketValue": 94620,
+  "checked": "2026-12-19",
+  "found": true
+ },
+ "2909-Highland-Ave-Cincinnati-OH-45219": {
+  "checked": "2026-12-19",
+  "found": false
+ },
+ "2522-Glenway-Ave-Cincinnati-OH-45204": {
+  "tax": 2911,
+  "billed": 2579,
+  "rate": 69.23536,
+  "foreclosure": false,
+  "delinquent": false,
+  "taxYear": "2025 Payable 2026",
+  "parcel": "149-0015-0014-00",
+  "assessed": 42040,
+  "marketValue": 120090,
+  "checked": "2026-12-19",
+  "found": true
+ },
+ "5724-Juliemarie-Ct-Cincinnati-OH-45239": {
+  "checked": "2026-12-19",
+  "found": false
+ },
+ "1618-Gilsey-Ave-Cincinnati-OH-45205": {
+  "tax": 3735,
+  "billed": 2588,
+  "rate": 69.23536,
+  "foreclosure": false,
+  "delinquent": false,
+  "taxYear": "2025 Payable 2026",
+  "parcel": "181-0001-0137-00",
+  "assessed": 53950,
+  "marketValue": 154130,
+  "checked": "2026-12-19",
+  "found": true
  }
 }
