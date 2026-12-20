@@ -980,17 +980,6 @@
       "tier": "B"
     },
     {
-      "address": "3607 Brockton Dr, Cincinnati, OH 45251",
-      "street": "3607 Brockton Dr",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45251",
-      "folder": "photos/3607-Brockton-Dr-Cincinnati-OH-45251",
-      "hasPhotos": false,
-      "rated": false,
-      "tier": "B"
-    },
-    {
       "address": "1779 Elmore St, Cincinnati, OH 45223",
       "street": "1779 Elmore St",
       "city": "Cincinnati",
@@ -1222,6 +1211,17 @@
       "tier": "B"
     },
     {
+      "address": "2340 Harrison Ave, Cincinnati, OH 45211",
+      "street": "2340 Harrison Ave",
+      "city": "Cincinnati",
+      "state": "OH",
+      "zip": "45211",
+      "folder": "photos/2340-Harrison-Ave-Cincinnati-OH-45211",
+      "hasPhotos": false,
+      "rated": false,
+      "tier": "B"
+    },
+    {
       "address": "2484 Montana Ave, Cincinnati, OH 45211",
       "street": "2484 Montana Ave",
       "city": "Cincinnati",
@@ -1310,17 +1310,6 @@
       "tier": "B"
     },
     {
-      "address": "8823 Russet Dr, Cincinnati, OH 45251",
-      "street": "8823 Russet Dr",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45251",
-      "folder": "photos/8823-Russet-Dr-Cincinnati-OH-45251",
-      "hasPhotos": false,
-      "rated": false,
-      "tier": "B"
-    },
-    {
       "address": "1803 Lawn Ave, Cincinnati, OH 45237",
       "street": "1803 Lawn Ave",
       "city": "Cincinnati",
@@ -1404,17 +1393,6 @@
       "state": "OH",
       "zip": "45231",
       "folder": "photos/1398-Adams-Rd-Cincinnati-OH-45231",
-      "hasPhotos": false,
-      "rated": false,
-      "tier": "B"
-    },
-    {
-      "address": "876 Beech Ave, Cincinnati, OH 45205",
-      "street": "876 Beech Ave",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45205",
-      "folder": "photos/876-Beech-Ave-Cincinnati-OH-45205",
       "hasPhotos": false,
       "rated": false,
       "tier": "B"

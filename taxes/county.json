@@ -7230,5 +7230,44 @@
   "marketValue": 154130,
   "checked": "2026-12-19",
   "found": true
+ },
+ "924-Mcpherson-Ave-Cincinnati-OH-45205": {
+  "tax": 1607,
+  "billed": 762,
+  "rate": 69.23536,
+  "foreclosure": false,
+  "delinquent": false,
+  "taxYear": "2025 Payable 2026",
+  "parcel": "175-0018-0040-00",
+  "assessed": 23210,
+  "marketValue": 66300,
+  "checked": "2026-12-20",
+  "found": true
+ },
+ "2340-Harrison-Ave-Cincinnati-OH-45211": {
+  "tax": 4784,
+  "billed": 4809,
+  "rate": 82.840948,
+  "foreclosure": false,
+  "delinquent": false,
+  "taxYear": "2025 Payable 2026",
+  "parcel": "207-0053-0086-00",
+  "assessed": 57750,
+  "marketValue": 165000,
+  "checked": "2026-12-20",
+  "found": true
+ },
+ "2431-Losantiville-Ave-Cincinnati-OH-45237": {
+  "tax": 2993,
+  "billed": 1879,
+  "rate": 79.909874,
+  "foreclosure": false,
+  "delinquent": false,
+  "taxYear": "2025 Payable 2026",
+  "parcel": "528-0003-0177-00",
+  "assessed": 37450,
+  "marketValue": 106990,
+  "checked": "2026-12-20",
+  "found": true
  }
 }
