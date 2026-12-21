@@ -463,17 +463,6 @@
       "tier": "A"
     },
     {
-      "address": "229 Dorchester Ave, Cincinnati, OH 45219",
-      "street": "229 Dorchester Ave",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45219",
-      "folder": "photos/229-Dorchester-Ave-Cincinnati-OH-45219",
-      "hasPhotos": false,
-      "rated": false,
-      "tier": "A"
-    },
-    {
       "address": "409 Whiteman St, Cincinnati, OH 45214",
       "street": "409 Whiteman St",
       "city": "Cincinnati",
@@ -1233,17 +1222,6 @@
       "tier": "B"
     },
     {
-      "address": "1741 Gellenbeck St, Cincinnati, OH 45205",
-      "street": "1741 Gellenbeck St",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45205",
-      "folder": "photos/1741-Gellenbeck-St-Cincinnati-OH-45205",
-      "hasPhotos": false,
-      "rated": false,
-      "tier": "B"
-    },
-    {
       "address": "1263 Manss Ave, Cincinnati, OH 45205",
       "street": "1263 Manss Ave",
       "city": "Cincinnati",
@@ -1437,17 +1415,6 @@
       "state": "OH",
       "zip": "45225",
       "folder": "photos/2159-Baltimore-Ave-Cincinnati-OH-45225",
-      "hasPhotos": false,
-      "rated": false,
-      "tier": "B"
-    },
-    {
-      "address": "904 Wells St, Cincinnati, OH 45205",
-      "street": "904 Wells St",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45205",
-      "folder": "photos/904-Wells-St-Cincinnati-OH-45205",
       "hasPhotos": false,
       "rated": false,
       "tier": "B"
