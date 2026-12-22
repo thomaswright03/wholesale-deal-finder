@@ -7269,5 +7269,70 @@
   "marketValue": 106990,
   "checked": "2026-12-20",
   "found": true
+ },
+ "736-Daphne-Ct-Cincinnati-OH-45240": {
+  "tax": 4767,
+  "billed": 4234,
+  "rate": 65.929018,
+  "foreclosure": false,
+  "delinquent": false,
+  "taxYear": "2025 Payable 2026",
+  "parcel": "591-0005-0253-00",
+  "assessed": 72300,
+  "marketValue": 206580,
+  "checked": "2026-12-22",
+  "found": true
+ },
+ "1120-Franklin-Ave-Cincinnati-OH-45237": {
+  "tax": 2876,
+  "billed": 2561,
+  "rate": 69.23536,
+  "foreclosure": false,
+  "delinquent": false,
+  "taxYear": "2025 Payable 2026",
+  "parcel": "118-0002-0075-00",
+  "assessed": 41540,
+  "marketValue": 118680,
+  "checked": "2026-12-22",
+  "found": true
+ },
+ "1536-Manss-Ave-Cincinnati-OH-45205": {
+  "tax": 1890,
+  "billed": 1687,
+  "rate": 69.23536,
+  "foreclosure": false,
+  "delinquent": false,
+  "taxYear": "2025 Payable 2026",
+  "parcel": "204-0017-0026-00",
+  "assessed": 27300,
+  "marketValue": 77990,
+  "checked": "2026-12-22",
+  "found": true
+ },
+ "5314-Fenwick-Ave-Cincinnati-OH-45212": {
+  "tax": 3989,
+  "billed": 2794,
+  "rate": 58.131811,
+  "foreclosure": false,
+  "delinquent": false,
+  "taxYear": "2025 Payable 2026",
+  "parcel": "651-0011-0003-00",
+  "assessed": 68620,
+  "marketValue": 196050,
+  "checked": "2026-12-22",
+  "found": true
+ },
+ "1229-Madeleine-Cir-Cincinnati-OH-45231": {
+  "tax": 2127,
+  "billed": 1955,
+  "rate": 65.032572,
+  "foreclosure": false,
+  "delinquent": false,
+  "taxYear": "2025 Payable 2026",
+  "parcel": "590-0331-0123-00",
+  "assessed": 32710,
+  "marketValue": 93460,
+  "checked": "2026-12-22",
+  "found": true
  }
 }
