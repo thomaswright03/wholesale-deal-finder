@@ -17922,5 +17922,545 @@
   "radiusFt": 2640,
   "checked": "2026-12-18",
   "found": true
+ },
+ "6662-Iris-Ave-Cincinnati-OH-45213": {
+  "arv": 337000,
+  "comps": 40,
+  "ppsf": 228,
+  "low": 38310,
+  "high": 490000,
+  "top": [
+   {
+    "parcel": "602-0007-0238-00",
+    "address": "3830 S BROADLAWN CR",
+    "sqft": 1291,
+    "built": 1949,
+    "date": "02/20/2026",
+    "price": 372000
+   },
+   {
+    "parcel": "602-0007-0158-00",
+    "address": "3814 N BROADLAWN CR",
+    "sqft": 1178,
+    "built": 1942,
+    "date": "04/27/2026",
+    "price": 321000
+   },
+   {
+    "parcel": "128-0005-0005-00",
+    "address": "6311 IRIS AVE",
+    "sqft": 1841,
+    "built": 1939,
+    "date": "06/30/2026",
+    "price": 490000
+   }
+  ],
+  "radiusFt": 2640,
+  "checked": "2026-12-23",
+  "found": true
+ },
+ "1810-Dalewood-Pl-Cincinnati-OH-45237": {
+  "arv": 209000,
+  "comps": 40,
+  "ppsf": 155,
+  "low": 45000,
+  "high": 520000,
+  "top": [
+   {
+    "parcel": "651-0006-0081-00",
+    "address": "5203 ROLSTON AVE",
+    "sqft": 1664,
+    "built": 1915,
+    "date": "07/22/2026",
+    "price": 520000
+   },
+   {
+    "parcel": "119-0001-0148-00",
+    "address": "1933 NORTHCUTT AVE",
+    "sqft": 960,
+    "built": 1927,
+    "date": "03/24/2026",
+    "price": 275000
+   },
+   {
+    "parcel": "119-0002-0169-00",
+    "address": "1740 DALEWOOD PL",
+    "sqft": 1022,
+    "built": 1935,
+    "date": "06/29/2026",
+    "price": 237000
+   }
+  ],
+  "radiusFt": 2640,
+  "checked": "2026-12-23",
+  "found": true
+ },
+ "1112-Garden-St-Cincinnati-OH-45214": {
+  "arv": 249000,
+  "comps": 11,
+  "ppsf": 200,
+  "low": 92500,
+  "high": 310000,
+  "top": [
+   {
+    "parcel": "097-0002-0207-00",
+    "address": "456 FAIRVIEW PL",
+    "sqft": 1145,
+    "built": 1925,
+    "date": "09/01/2026",
+    "price": 310000
+   },
+   {
+    "parcel": "097-0002-0224-00",
+    "address": "450 LLOYD PL",
+    "sqft": 1307,
+    "built": 1925,
+    "date": "02/09/2026",
+    "price": 309000
+   },
+   {
+    "parcel": "097-0002-0187-00",
+    "address": "2317 MURIEL CT",
+    "sqft": 1046,
+    "built": 1923,
+    "date": "01/28/2026",
+    "price": 210000
+   }
+  ],
+  "radiusFt": 2640,
+  "checked": "2026-12-23",
+  "found": true
+ },
+ "1618-Gilsey-Ave-Cincinnati-OH-45205": {
+  "arv": 222000,
+  "comps": 18,
+  "ppsf": 92,
+  "low": 41495,
+  "high": 10500000,
+  "top": [
+   {
+    "parcel": "181-0001-0118-00",
+    "address": "1617 ILIFF AVE",
+    "sqft": 1706,
+    "built": 1910,
+    "date": "09/04/2026",
+    "price": 10500000
+   },
+   {
+    "parcel": "204-0016-0149-00",
+    "address": "1427 MANSS AVE",
+    "sqft": 1904,
+    "built": 1888,
+    "date": "09/04/2026",
+    "price": 10500000
+   },
+   {
+    "parcel": "181-0001-0154-00",
+    "address": "1629 GILSEY AVE",
+    "sqft": 2108,
+    "built": 1910,
+    "date": "08/14/2026",
+    "price": 210000
+   }
+  ],
+  "radiusFt": 2640,
+  "checked": "2026-12-23",
+  "found": true
+ },
+ "2522-Glenway-Ave-Cincinnati-OH-45204": {
+  "arv": 207000,
+  "comps": 12,
+  "ppsf": 92,
+  "low": 32000,
+  "high": 10500000,
+  "top": [
+   {
+    "parcel": "175-0017-0033-00",
+    "address": "950 ELBERON AVE",
+    "sqft": 2031,
+    "built": 1885,
+    "date": "09/04/2026",
+    "price": 10500000
+   },
+   {
+    "parcel": "177-0034-0163-00",
+    "address": "3422 BASSETT RD",
+    "sqft": 1664,
+    "built": 1961,
+    "date": "11/19/2026",
+    "price": 180000
+   },
+   {
+    "parcel": "173-0001-0058-00",
+    "address": "3200 GLENWAY AVE",
+    "sqft": 2103,
+    "built": 1909,
+    "date": "02/27/2026",
+    "price": 205000
+   }
+  ],
+  "radiusFt": 5280,
+  "checked": "2026-12-23",
+  "found": true
+ },
+ "2431-Losantiville-Ave-Cincinnati-OH-45237": {
+  "arv": 422000,
+  "comps": 31,
+  "ppsf": 237,
+  "low": 90000,
+  "high": 537500,
+  "top": [
+   {
+    "parcel": "526-0030-0107-00",
+    "address": "6750 ELBROOK AVE",
+    "sqft": 1575,
+    "built": 1953,
+    "date": "04/24/2026",
+    "price": 520000
+   },
+   {
+    "parcel": "520-0281-0196-00",
+    "address": "2722 RIDGEWOOD AVE",
+    "sqft": 1502,
+    "built": 1941,
+    "date": "07/13/2026",
+    "price": 480000
+   },
+   {
+    "parcel": "526-0030-0131-00",
+    "address": "2311 SECTION RD",
+    "sqft": 1532,
+    "built": 1959,
+    "date": "02/09/2026",
+    "price": 470000
+   }
+  ],
+  "radiusFt": 2640,
+  "checked": "2026-12-23",
+  "found": true
+ },
+ "924-Mcpherson-Ave-Cincinnati-OH-45205": {
+  "arv": 11076000,
+  "comps": 43,
+  "ppsf": 7524,
+  "low": 55000,
+  "high": 10500000,
+  "top": [
+   {
+    "parcel": "175-0017-0109-00",
+    "address": "922 ELBERON AVE",
+    "sqft": 1098,
+    "built": 1929,
+    "date": "09/04/2026",
+    "price": 10500000
+   },
+   {
+    "parcel": "174-0008-0012-00",
+    "address": "1136 WELLS ST",
+    "sqft": 1108,
+    "built": 1932,
+    "date": "09/04/2026",
+    "price": 10500000
+   },
+   {
+    "parcel": "174-0008-0013-00",
+    "address": "1134 WELLS ST",
+    "sqft": 1108,
+    "built": 1932,
+    "date": "09/04/2026",
+    "price": 10500000
+   }
+  ],
+  "radiusFt": 2640,
+  "checked": "2026-12-23",
+  "found": true
+ },
+ "5140-W-Kemper-Rd-Cincinnati-OH-45252": {
+  "arv": 346000,
+  "comps": 4,
+  "ppsf": 193,
+  "low": 80000,
+  "high": 445000,
+  "top": [
+   {
+    "parcel": "510-0150-0176-00",
+    "address": "4875 W KEMPER RD",
+    "sqft": 1869,
+    "built": 1996,
+    "date": "12/09/2026",
+    "price": 445000
+   },
+   {
+    "parcel": "510-0160-0195-00",
+    "address": "5285 YEATMAN RD",
+    "sqft": 2119,
+    "built": 1978,
+    "date": "05/15/2026",
+    "price": 377500
+   },
+   {
+    "parcel": "510-0160-0082-00",
+    "address": "5250 YEATMAN RD",
+    "sqft": 1344,
+    "built": 1865,
+    "date": "10/14/2026",
+    "price": 110000
+   }
+  ],
+  "radiusFt": 2640,
+  "checked": "2026-12-23",
+  "found": true
+ },
+ "4768-Ebenezer-Rd-Cincinnati-OH-45248": {
+  "arv": 228000,
+  "comps": 13,
+  "ppsf": 237,
+  "low": 60000,
+  "high": 295000,
+  "top": [
+   {
+    "parcel": "550-0234-0030-00",
+    "address": "6435 LOUESE LN",
+    "sqft": 900,
+    "built": 1961,
+    "date": "11/10/2026",
+    "price": 250000
+   },
+   {
+    "parcel": "550-0232-0127-00",
+    "address": "4190 EBENEZER RD",
+    "sqft": 884,
+    "built": 1949,
+    "date": "06/09/2026",
+    "price": 210000
+   },
+   {
+    "parcel": "550-0193-0020-00",
+    "address": "5073 VALLEY RIDGE RD",
+    "sqft": 1243,
+    "built": 1937,
+    "date": "04/17/2026",
+    "price": 295000
+   }
+  ],
+  "radiusFt": 5280,
+  "checked": "2026-12-23",
+  "found": true
+ },
+ "2209-Varelman-Ave-Cincinnati-OH-45212": {
+  "arv": 300000,
+  "comps": 73,
+  "ppsf": 235,
+  "low": 75000,
+  "high": 520000,
+  "top": [
+   {
+    "parcel": "651-0002-0250-00",
+    "address": "5405 CARTHAGE AVE",
+    "sqft": 1159,
+    "built": 1921,
+    "date": "07/22/2026",
+    "price": 520000
+   },
+   {
+    "parcel": "117-0018-0008-00",
+    "address": "2410 LANGDON FARM RD",
+    "sqft": 1000,
+    "built": 1949,
+    "date": "02/18/2026",
+    "price": 341000
+   },
+   {
+    "parcel": "651-0003-0078-00",
+    "address": "2225 GLENSIDE AVE",
+    "sqft": 1045,
+    "built": 1937,
+    "date": "07/29/2026",
+    "price": 309900
+   }
+  ],
+  "radiusFt": 2640,
+  "checked": "2026-12-23",
+  "found": true
+ },
+ "1120-Franklin-Ave-Cincinnati-OH-45237": {
+  "arv": 221000,
+  "comps": 19,
+  "ppsf": 131,
+  "low": 62000,
+  "high": 324000,
+  "top": [
+   {
+    "parcel": "117-0004-0161-00",
+    "address": "1132 FENMORE DR",
+    "sqft": 1820,
+    "built": 1930,
+    "date": "07/17/2026",
+    "price": 324000
+   },
+   {
+    "parcel": "131-0006-0217-00",
+    "address": "1231 CAROLINA AVE",
+    "sqft": 1481,
+    "built": 1911,
+    "date": "05/27/2026",
+    "price": 235000
+   },
+   {
+    "parcel": "131-0006-0221-00",
+    "address": "1217 CAROLINA AVE",
+    "sqft": 1524,
+    "built": 1912,
+    "date": "07/15/2026",
+    "price": 232500
+   }
+  ],
+  "radiusFt": 2640,
+  "checked": "2026-12-23",
+  "found": true
+ },
+ "736-Daphne-Ct-Cincinnati-OH-45240": {
+  "arv": 372000,
+  "comps": 15,
+  "ppsf": 167,
+  "low": 182500,
+  "high": 332000,
+  "top": [
+   {
+    "parcel": "591-0010-0091-00",
+    "address": "11131 HANOVER RD",
+    "sqft": 1599,
+    "built": 1966,
+    "date": "03/02/2026",
+    "price": 332000
+   },
+   {
+    "parcel": "591-0010-0179-00",
+    "address": "736 EVANGELINE RD",
+    "sqft": 1616,
+    "built": 1968,
+    "date": "07/31/2026",
+    "price": 322500
+   },
+   {
+    "parcel": "591-0006-0139-00",
+    "address": "746 CONVERSE DR",
+    "sqft": 1648,
+    "built": 1958,
+    "date": "07/29/2026",
+    "price": 285000
+   }
+  ],
+  "radiusFt": 2640,
+  "checked": "2026-12-23",
+  "found": true
+ },
+ "1536-Manss-Ave-Cincinnati-OH-45205": {
+  "arv": 8833000,
+  "comps": 34,
+  "ppsf": 9686,
+  "low": 65000,
+  "high": 10500000,
+  "top": [
+   {
+    "parcel": "179-0074-0193-00",
+    "address": "1214 GILSEY AVE",
+    "sqft": 680,
+    "built": 1895,
+    "date": "09/04/2026",
+    "price": 10500000
+   },
+   {
+    "parcel": "181-0002-0039-00",
+    "address": "4012 HEYWARD ST",
+    "sqft": 788,
+    "built": 1922,
+    "date": "09/04/2026",
+    "price": 10500000
+   },
+   {
+    "parcel": "204-0016-0142-00",
+    "address": "1437 MANSS AVE",
+    "sqft": 813,
+    "built": 1916,
+    "date": "09/04/2026",
+    "price": 10500000
+   }
+  ],
+  "radiusFt": 2640,
+  "checked": "2026-12-23",
+  "found": true
+ },
+ "5314-Fenwick-Ave-Cincinnati-OH-45212": {
+  "arv": 412000,
+  "comps": 56,
+  "ppsf": 224,
+  "low": 38000,
+  "high": 10500000,
+  "top": [
+   {
+    "parcel": "651-0008-0153-00",
+    "address": "5124 CARTHAGE AVE",
+    "sqft": 1518,
+    "built": 1900,
+    "date": "09/04/2026",
+    "price": 10500000
+   },
+   {
+    "parcel": "651-0003-0027-00",
+    "address": "2121 DALE RD",
+    "sqft": 1400,
+    "built": 1966,
+    "date": "10/05/2026",
+    "price": 379900
+   },
+   {
+    "parcel": "651-0003-0271-00",
+    "address": "2226 DREX AVE",
+    "sqft": 1437,
+    "built": 1927,
+    "date": "06/12/2026",
+    "price": 385000
+   }
+  ],
+  "radiusFt": 2640,
+  "checked": "2026-12-23",
+  "found": true
+ },
+ "5024-Casa-Loma-Blvd-Cincinnati-OH-45238": {
+  "arv": 236000,
+  "comps": 34,
+  "ppsf": 161,
+  "low": 70000,
+  "high": 297500,
+  "top": [
+   {
+    "parcel": "248-0001-0104-00",
+    "address": "3020 VEAZEY AVE",
+    "sqft": 1400,
+    "built": 1938,
+    "date": "01/02/2026",
+    "price": 297500
+   },
+   {
+    "parcel": "248-0003-0171-00",
+    "address": "2385 NOVA AVE",
+    "sqft": 1084,
+    "built": 1930,
+    "date": "10/05/2026",
+    "price": 220000
+   },
+   {
+    "parcel": "550-0041-0268-00",
+    "address": "5154 LEONA DR",
+    "sqft": 1392,
+    "built": 1937,
+    "date": "01/26/2026",
+    "price": 267500
+   }
+  ],
+  "radiusFt": 2640,
+  "checked": "2026-12-23",
+  "found": true
  }
 }

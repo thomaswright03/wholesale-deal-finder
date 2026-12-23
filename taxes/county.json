@@ -7334,5 +7334,31 @@
   "marketValue": 93460,
   "checked": "2026-12-22",
   "found": true
+ },
+ "6662-Iris-Ave-Cincinnati-OH-45213": {
+  "tax": 4896,
+  "billed": 4362,
+  "rate": 69.23536,
+  "foreclosure": false,
+  "delinquent": false,
+  "taxYear": "2025 Payable 2026",
+  "parcel": "128-0001-0180-00",
+  "assessed": 70710,
+  "marketValue": 202000,
+  "checked": "2026-12-23",
+  "found": true
+ },
+ "5024-Casa-Loma-Blvd-Cincinnati-OH-45238": {
+  "tax": 3134,
+  "billed": 2756,
+  "rate": 67.056141,
+  "foreclosure": false,
+  "delinquent": false,
+  "taxYear": "2025 Payable 2026",
+  "parcel": "550-0042-0225-00",
+  "assessed": 46730,
+  "marketValue": 133500,
+  "checked": "2026-12-23",
+  "found": true
  }
 }

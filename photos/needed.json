@@ -23,6 +23,17 @@
       "tier": "A"
     },
     {
+      "address": "924 Mcpherson Ave, Cincinnati, OH 45205",
+      "street": "924 Mcpherson Ave",
+      "city": "Cincinnati",
+      "state": "OH",
+      "zip": "45205",
+      "folder": "photos/924-Mcpherson-Ave-Cincinnati-OH-45205",
+      "hasPhotos": false,
+      "rated": false,
+      "tier": "A"
+    },
+    {
       "address": "238 Helen St, Cincinnati, OH 45219",
       "street": "238 Helen St",
       "city": "Cincinnati",
@@ -95,6 +106,17 @@
       "state": "OH",
       "zip": "45227",
       "folder": "photos/4310-Conant-St-Cincinnati-OH-45227",
+      "hasPhotos": false,
+      "rated": false,
+      "tier": "A"
+    },
+    {
+      "address": "5314 Fenwick Ave, Cincinnati, OH 45212",
+      "street": "5314 Fenwick Ave",
+      "city": "Cincinnati",
+      "state": "OH",
+      "zip": "45212",
+      "folder": "photos/5314-Fenwick-Ave-Cincinnati-OH-45212",
       "hasPhotos": false,
       "rated": false,
       "tier": "A"
@@ -276,6 +298,17 @@
       "tier": "A"
     },
     {
+      "address": "5140 W Kemper Rd, Cincinnati, OH 45252",
+      "street": "5140 W Kemper Rd",
+      "city": "Cincinnati",
+      "state": "OH",
+      "zip": "45252",
+      "folder": "photos/5140-W-Kemper-Rd-Cincinnati-OH-45252",
+      "hasPhotos": false,
+      "rated": false,
+      "tier": "A"
+    },
+    {
       "address": "3144 Durrell Ave, Cincinnati, OH 45207",
       "street": "3144 Durrell Ave",
       "city": "Cincinnati",
@@ -293,6 +326,17 @@
       "state": "OH",
       "zip": "45209",
       "folder": "photos/3726-Brotherton-Rd-Cincinnati-OH-45209",
+      "hasPhotos": false,
+      "rated": false,
+      "tier": "A"
+    },
+    {
+      "address": "2431 Losantiville Ave, Cincinnati, OH 45237",
+      "street": "2431 Losantiville Ave",
+      "city": "Cincinnati",
+      "state": "OH",
+      "zip": "45237",
+      "folder": "photos/2431-Losantiville-Ave-Cincinnati-OH-45237",
       "hasPhotos": false,
       "rated": false,
       "tier": "A"
@@ -991,23 +1035,23 @@
       "tier": "B"
     },
     {
-      "address": "3058 Urwiler Ave, Cincinnati, OH 45211",
-      "street": "3058 Urwiler Ave",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45211",
-      "folder": "photos/3058-Urwiler-Ave-Cincinnati-OH-45211",
-      "hasPhotos": false,
-      "rated": false,
-      "tier": "B"
-    },
-    {
       "address": "3736 High Point Ave, Cincinnati, OH 45211",
       "street": "3736 High Point Ave",
       "city": "Cincinnati",
       "state": "OH",
       "zip": "45211",
       "folder": "photos/3736-High-Point-Ave-Cincinnati-OH-45211",
+      "hasPhotos": false,
+      "rated": false,
+      "tier": "B"
+    },
+    {
+      "address": "3058 Urwiler Ave, Cincinnati, OH 45211",
+      "street": "3058 Urwiler Ave",
+      "city": "Cincinnati",
+      "state": "OH",
+      "zip": "45211",
+      "folder": "photos/3058-Urwiler-Ave-Cincinnati-OH-45211",
       "hasPhotos": false,
       "rated": false,
       "tier": "B"
@@ -1079,23 +1123,23 @@
       "tier": "B"
     },
     {
-      "address": "329 Stanley Ave, Cincinnati, OH 45226",
-      "street": "329 Stanley Ave",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45226",
-      "folder": "photos/329-Stanley-Ave-Cincinnati-OH-45226",
-      "hasPhotos": false,
-      "rated": false,
-      "tier": "B"
-    },
-    {
       "address": "5300 Ponderosa Dr, Cincinnati, OH 45239",
       "street": "5300 Ponderosa Dr",
       "city": "Cincinnati",
       "state": "OH",
       "zip": "45239",
       "folder": "photos/5300-Ponderosa-Dr-Cincinnati-OH-45239",
+      "hasPhotos": false,
+      "rated": false,
+      "tier": "B"
+    },
+    {
+      "address": "329 Stanley Ave, Cincinnati, OH 45226",
+      "street": "329 Stanley Ave",
+      "city": "Cincinnati",
+      "state": "OH",
+      "zip": "45226",
+      "folder": "photos/329-Stanley-Ave-Cincinnati-OH-45226",
       "hasPhotos": false,
       "rated": false,
       "tier": "B"
@@ -1123,17 +1167,6 @@
       "tier": "B"
     },
     {
-      "address": "122 W Sixty Fourth St, Cincinnati, OH 45216",
-      "street": "122 W Sixty Fourth St",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45216",
-      "folder": "photos/122-W-Sixty-Fourth-St-Cincinnati-OH-45216",
-      "hasPhotos": false,
-      "rated": false,
-      "tier": "B"
-    },
-    {
       "address": "3487 Harvey Ave, Cincinnati, OH 45229",
       "street": "3487 Harvey Ave",
       "city": "Cincinnati",
@@ -1145,23 +1178,23 @@
       "tier": "B"
     },
     {
-      "address": "1626 Brewster Ave, Cincinnati, OH 45207",
-      "street": "1626 Brewster Ave",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45207",
-      "folder": "photos/1626-Brewster-Ave-Cincinnati-OH-45207",
-      "hasPhotos": true,
-      "rated": true,
-      "tier": "B"
-    },
-    {
       "address": "1616 Brewster Ave, Cincinnati, OH 45207",
       "street": "1616 Brewster Ave",
       "city": "Cincinnati",
       "state": "OH",
       "zip": "45207",
       "folder": "photos/1616-Brewster-Ave-Cincinnati-OH-45207",
+      "hasPhotos": true,
+      "rated": true,
+      "tier": "B"
+    },
+    {
+      "address": "1626 Brewster Ave, Cincinnati, OH 45207",
+      "street": "1626 Brewster Ave",
+      "city": "Cincinnati",
+      "state": "OH",
+      "zip": "45207",
+      "folder": "photos/1626-Brewster-Ave-Cincinnati-OH-45207",
       "hasPhotos": true,
       "rated": true,
       "tier": "B"
@@ -1195,6 +1228,17 @@
       "state": "OH",
       "zip": "45211",
       "folder": "photos/2919-Grasselli-Ave-Cincinnati-OH-45211",
+      "hasPhotos": false,
+      "rated": false,
+      "tier": "B"
+    },
+    {
+      "address": "122 W Sixty Fourth St, Cincinnati, OH 45216",
+      "street": "122 W Sixty Fourth St",
+      "city": "Cincinnati",
+      "state": "OH",
+      "zip": "45216",
+      "folder": "photos/122-W-Sixty-Fourth-St-Cincinnati-OH-45216",
       "hasPhotos": false,
       "rated": false,
       "tier": "B"
@@ -1596,28 +1640,6 @@
       "tier": "C"
     },
     {
-      "address": "1215 Beech Ave, Cincinnati, OH 45205",
-      "street": "1215 Beech Ave",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45205",
-      "folder": "photos/1215-Beech-Ave-Cincinnati-OH-45205",
-      "hasPhotos": false,
-      "rated": false,
-      "tier": "C"
-    },
-    {
-      "address": "2082 Harrison Ave, Cincinnati, OH 45214",
-      "street": "2082 Harrison Ave",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45214",
-      "folder": "photos/2082-Harrison-Ave-Cincinnati-OH-45214",
-      "hasPhotos": true,
-      "rated": true,
-      "tier": "C"
-    },
-    {
       "address": "3318 Gamble Ave, Cincinnati, OH 45211",
       "street": "3318 Gamble Ave",
       "city": "Cincinnati",
@@ -1662,6 +1684,17 @@
       "tier": "C"
     },
     {
+      "address": "2082 Harrison Ave, Cincinnati, OH 45214",
+      "street": "2082 Harrison Ave",
+      "city": "Cincinnati",
+      "state": "OH",
+      "zip": "45214",
+      "folder": "photos/2082-Harrison-Ave-Cincinnati-OH-45214",
+      "hasPhotos": true,
+      "rated": true,
+      "tier": "C"
+    },
+    {
       "address": "715 Neave St, Cincinnati, OH 45204",
       "street": "715 Neave St",
       "city": "Cincinnati",
@@ -1673,12 +1706,12 @@
       "tier": "C"
     },
     {
-      "address": "2212 Ravine St, Cincinnati, OH 45219",
-      "street": "2212 Ravine St",
+      "address": "974 Burton Ave, Cincinnati, OH 45229",
+      "street": "974 Burton Ave",
       "city": "Cincinnati",
       "state": "OH",
-      "zip": "45219",
-      "folder": "photos/2212-Ravine-St-Cincinnati-OH-45219",
+      "zip": "45229",
+      "folder": "photos/974-Burton-Ave-Cincinnati-OH-45229",
       "hasPhotos": false,
       "rated": false,
       "tier": "C"
@@ -1690,6 +1723,17 @@
       "state": "OH",
       "zip": "45227",
       "folder": "photos/4719-Castle-Pl-Cincinnati-OH-45227",
+      "hasPhotos": false,
+      "rated": false,
+      "tier": "C"
+    },
+    {
+      "address": "2212 Ravine St, Cincinnati, OH 45219",
+      "street": "2212 Ravine St",
+      "city": "Cincinnati",
+      "state": "OH",
+      "zip": "45219",
+      "folder": "photos/2212-Ravine-St-Cincinnati-OH-45219",
       "hasPhotos": false,
       "rated": false,
       "tier": "C"
