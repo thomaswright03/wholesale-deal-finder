@@ -867,7 +867,7 @@
   "arv": 265000,
   "comps": 27,
   "ppsf": 248,
-  "low": 80000,
+  "low": 72432,
   "high": 362500,
   "top": [
    {
@@ -896,7 +896,7 @@
    }
   ],
   "radiusFt": 2640,
-  "checked": "2026-11-14",
+  "checked": "2026-12-24",
   "found": true
  },
  "4719-Highridge-Ave-Cincinnati-OH-45238": {

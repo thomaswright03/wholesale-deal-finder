@@ -7360,5 +7360,44 @@
   "marketValue": 133500,
   "checked": "2026-12-23",
   "found": true
+ },
+ "5022-Oberlin-Blvd-Cincinnati-OH-45237": {
+  "tax": 4126,
+  "billed": 5802,
+  "rate": 69.23536,
+  "foreclosure": false,
+  "delinquent": false,
+  "taxYear": "2025 Payable 2026",
+  "parcel": "117-0004-0049-00",
+  "assessed": 59600,
+  "marketValue": 170280,
+  "checked": "2026-12-24",
+  "found": true
+ },
+ "6-Escalon-St-Cincinnati-OH-45216": {
+  "tax": 2267,
+  "billed": 1959,
+  "rate": 69.23536,
+  "foreclosure": false,
+  "delinquent": false,
+  "taxYear": "2025 Payable 2026",
+  "parcel": "242-0003-0030-00",
+  "assessed": 32740,
+  "marketValue": 93550,
+  "checked": "2026-12-24",
+  "found": true
+ },
+ "6801-Betts-Ave-Cincinnati-OH-45239": {
+  "tax": 1583,
+  "billed": 1457,
+  "rate": 57.494109,
+  "foreclosure": false,
+  "delinquent": false,
+  "taxYear": "2025 Payable 2026",
+  "parcel": "595-0005-0662-00",
+  "assessed": 27530,
+  "marketValue": 78660,
+  "checked": "2026-12-24",
+  "found": true
  }
 }

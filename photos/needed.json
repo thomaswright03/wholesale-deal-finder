@@ -1673,17 +1673,6 @@
       "tier": "C"
     },
     {
-      "address": "3765 Iona Ave, Cincinnati, OH 45213",
-      "street": "3765 Iona Ave",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45213",
-      "folder": "photos/3765-Iona-Ave-Cincinnati-OH-45213",
-      "hasPhotos": false,
-      "rated": false,
-      "tier": "C"
-    },
-    {
       "address": "2082 Harrison Ave, Cincinnati, OH 45214",
       "street": "2082 Harrison Ave",
       "city": "Cincinnati",
@@ -1692,6 +1681,17 @@
       "folder": "photos/2082-Harrison-Ave-Cincinnati-OH-45214",
       "hasPhotos": true,
       "rated": true,
+      "tier": "C"
+    },
+    {
+      "address": "3765 Iona Ave, Cincinnati, OH 45213",
+      "street": "3765 Iona Ave",
+      "city": "Cincinnati",
+      "state": "OH",
+      "zip": "45213",
+      "folder": "photos/3765-Iona-Ave-Cincinnati-OH-45213",
+      "hasPhotos": false,
+      "rated": false,
       "tier": "C"
     },
     {
