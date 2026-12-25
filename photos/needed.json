@@ -45,17 +45,6 @@
       "tier": "A"
     },
     {
-      "address": "2539 Ingleside Ave, Cincinnati, OH 45206",
-      "street": "2539 Ingleside Ave",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45206",
-      "folder": "photos/2539-Ingleside-Ave-Cincinnati-OH-45206",
-      "hasPhotos": false,
-      "rated": false,
-      "tier": "A"
-    },
-    {
       "address": "2507 Addison St, Cincinnati, OH 45214",
       "street": "2507 Addison St",
       "city": "Cincinnati",
@@ -221,17 +210,6 @@
       "tier": "A"
     },
     {
-      "address": "125 Hereford St, Cincinnati, OH 45216",
-      "street": "125 Hereford St",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45216",
-      "folder": "photos/125-Hereford-St-Cincinnati-OH-45216",
-      "hasPhotos": false,
-      "rated": false,
-      "tier": "A"
-    },
-    {
       "address": "1091 Elda Ln, Cincinnati, OH 45224",
       "street": "1091 Elda Ln",
       "city": "Cincinnati",
@@ -293,17 +271,6 @@
       "state": "OH",
       "zip": "45212",
       "folder": "photos/2715-Cypress-Way-Cincinnati-OH-45212",
-      "hasPhotos": false,
-      "rated": false,
-      "tier": "A"
-    },
-    {
-      "address": "5140 W Kemper Rd, Cincinnati, OH 45252",
-      "street": "5140 W Kemper Rd",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45252",
-      "folder": "photos/5140-W-Kemper-Rd-Cincinnati-OH-45252",
       "hasPhotos": false,
       "rated": false,
       "tier": "A"
@@ -414,17 +381,6 @@
       "state": "OH",
       "zip": "45205",
       "folder": "photos/541-Enright-Ave-Cincinnati-OH-45205",
-      "hasPhotos": false,
-      "rated": false,
-      "tier": "A"
-    },
-    {
-      "address": "2784 Losantiville Ave, Cincinnati, OH 45213",
-      "street": "2784 Losantiville Ave",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45213",
-      "folder": "photos/2784-Losantiville-Ave-Cincinnati-OH-45213",
       "hasPhotos": false,
       "rated": false,
       "tier": "A"
@@ -694,17 +650,6 @@
       "tier": "B"
     },
     {
-      "address": "222 Klotter Ave, Cincinnati, OH 45219",
-      "street": "222 Klotter Ave",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45219",
-      "folder": "photos/222-Klotter-Ave-Cincinnati-OH-45219",
-      "hasPhotos": false,
-      "rated": false,
-      "tier": "B"
-    },
-    {
       "address": "2145 Freeman Ave, Cincinnati, OH 45214",
       "street": "2145 Freeman Ave",
       "city": "Cincinnati",
@@ -867,17 +812,6 @@
       "folder": "photos/2909-Ruehlmann-Pl-Cincinnati-OH-45211",
       "hasPhotos": false,
       "rated": false,
-      "tier": "B"
-    },
-    {
-      "address": "4526 Clearview Ave, Cincinnati, OH 45205",
-      "street": "4526 Clearview Ave",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45205",
-      "folder": "photos/4526-Clearview-Ave-Cincinnati-OH-45205",
-      "hasPhotos": true,
-      "rated": true,
       "tier": "B"
     },
     {
@@ -1332,17 +1266,6 @@
       "tier": "B"
     },
     {
-      "address": "1803 Lawn Ave, Cincinnati, OH 45237",
-      "street": "1803 Lawn Ave",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45237",
-      "folder": "photos/1803-Lawn-Ave-Cincinnati-OH-45237",
-      "hasPhotos": false,
-      "rated": false,
-      "tier": "B"
-    },
-    {
       "address": "2314 Henrianne Ct, Cincinnati, OH 45225",
       "street": "2314 Henrianne Ct",
       "city": "Cincinnati",
@@ -1406,17 +1329,6 @@
       "folder": "photos/2326-Gladstone-Ave-Cincinnati-OH-45202",
       "hasPhotos": true,
       "rated": true,
-      "tier": "B"
-    },
-    {
-      "address": "1398 Adams Rd, Cincinnati, OH 45231",
-      "street": "1398 Adams Rd",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45231",
-      "folder": "photos/1398-Adams-Rd-Cincinnati-OH-45231",
-      "hasPhotos": false,
-      "rated": false,
       "tier": "B"
     },
     {
@@ -1673,17 +1585,6 @@
       "tier": "C"
     },
     {
-      "address": "2082 Harrison Ave, Cincinnati, OH 45214",
-      "street": "2082 Harrison Ave",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45214",
-      "folder": "photos/2082-Harrison-Ave-Cincinnati-OH-45214",
-      "hasPhotos": true,
-      "rated": true,
-      "tier": "C"
-    },
-    {
       "address": "3765 Iona Ave, Cincinnati, OH 45213",
       "street": "3765 Iona Ave",
       "city": "Cincinnati",
@@ -1692,6 +1593,17 @@
       "folder": "photos/3765-Iona-Ave-Cincinnati-OH-45213",
       "hasPhotos": false,
       "rated": false,
+      "tier": "C"
+    },
+    {
+      "address": "2082 Harrison Ave, Cincinnati, OH 45214",
+      "street": "2082 Harrison Ave",
+      "city": "Cincinnati",
+      "state": "OH",
+      "zip": "45214",
+      "folder": "photos/2082-Harrison-Ave-Cincinnati-OH-45214",
+      "hasPhotos": true,
+      "rated": true,
       "tier": "C"
     },
     {
@@ -1758,17 +1670,6 @@
       "folder": "photos/845-Charlotte-St-Cincinnati-OH-45214",
       "hasPhotos": false,
       "rated": false,
-      "tier": "C"
-    },
-    {
-      "address": "532 York St, Cincinnati, OH 45214",
-      "street": "532 York St",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45214",
-      "folder": "photos/532-York-St-Cincinnati-OH-45214",
-      "hasPhotos": true,
-      "rated": true,
       "tier": "C"
     },
     {

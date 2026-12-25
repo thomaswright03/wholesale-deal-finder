@@ -7399,5 +7399,18 @@
   "marketValue": 78660,
   "checked": "2026-12-24",
   "found": true
+ },
+ "3122-Harry-Lee-Ln-Cincinnati-OH-45239": {
+  "tax": 3035,
+  "billed": 2696,
+  "rate": 63.396022,
+  "foreclosure": false,
+  "delinquent": false,
+  "taxYear": "2025 Payable 2026",
+  "parcel": "510-0071-0284-00",
+  "assessed": 47880,
+  "marketValue": 136790,
+  "checked": "2026-12-25",
+  "found": true
  }
 }
