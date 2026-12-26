@@ -100,28 +100,6 @@
       "tier": "A"
     },
     {
-      "address": "5314 Fenwick Ave, Cincinnati, OH 45212",
-      "street": "5314 Fenwick Ave",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45212",
-      "folder": "photos/5314-Fenwick-Ave-Cincinnati-OH-45212",
-      "hasPhotos": false,
-      "rated": false,
-      "tier": "A"
-    },
-    {
-      "address": "6507 Britton Ave, Cincinnati, OH 45227",
-      "street": "6507 Britton Ave",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45227",
-      "folder": "photos/6507-Britton-Ave-Cincinnati-OH-45227",
-      "hasPhotos": false,
-      "rated": false,
-      "tier": "A"
-    },
-    {
       "address": "3414 Brotherton Rd, Cincinnati, OH 45209",
       "street": "3414 Brotherton Rd",
       "city": "Cincinnati",
@@ -590,17 +568,6 @@
       "state": "OH",
       "zip": "45211",
       "folder": "photos/2949-Mignon-Ave-Cincinnati-OH-45211",
-      "hasPhotos": false,
-      "rated": false,
-      "tier": "A"
-    },
-    {
-      "address": "1229 Madeleine Cir, Cincinnati, OH 45231",
-      "street": "1229 Madeleine Cir",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45231",
-      "folder": "photos/1229-Madeleine-Cir-Cincinnati-OH-45231",
       "hasPhotos": false,
       "rated": false,
       "tier": "A"
@@ -1134,17 +1101,6 @@
       "tier": "B"
     },
     {
-      "address": "1624 Brewster Ave, Cincinnati, OH 45207",
-      "street": "1624 Brewster Ave",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45207",
-      "folder": "photos/1624-Brewster-Ave-Cincinnati-OH-45207",
-      "hasPhotos": false,
-      "rated": false,
-      "tier": "B"
-    },
-    {
       "address": "4683 Hamilton Ave, Cincinnati, OH 45223",
       "street": "4683 Hamilton Ave",
       "city": "Cincinnati",
@@ -1208,17 +1164,6 @@
       "folder": "photos/2484-Montana-Ave-Cincinnati-OH-45211",
       "hasPhotos": true,
       "rated": true,
-      "tier": "B"
-    },
-    {
-      "address": "1263 Manss Ave, Cincinnati, OH 45205",
-      "street": "1263 Manss Ave",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45205",
-      "folder": "photos/1263-Manss-Ave-Cincinnati-OH-45205",
-      "hasPhotos": false,
-      "rated": false,
       "tier": "B"
     },
     {
@@ -1547,17 +1492,6 @@
       "state": "OH",
       "zip": "45204",
       "folder": "photos/660-Steiner-Ave-Cincinnati-OH-45204",
-      "hasPhotos": false,
-      "rated": false,
-      "tier": "C"
-    },
-    {
-      "address": "3318 Gamble Ave, Cincinnati, OH 45211",
-      "street": "3318 Gamble Ave",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45211",
-      "folder": "photos/3318-Gamble-Ave-Cincinnati-OH-45211",
       "hasPhotos": false,
       "rated": false,
       "tier": "C"
